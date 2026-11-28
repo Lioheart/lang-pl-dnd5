@@ -1282,7 +1282,7 @@
       "NoActorWarning": "Nie wybrano postaci jako celu ataku. Wybierz token lub otwórz jego kartę postaci.",
       "Resolve": "Rozstrzygnij atak",
       "Result": {
-        "Damaged": "{link} otrzymał obrażenia w ataku.",
+        "Damaged": "Uszkodzono w ataku: {link}",
         "Deaths": {
           "one": "<strong>{deaths}</strong> obrońca został zabity w ataku na Bastion!",
           "other": "<strong>{deaths}</strong> obrońców zostało zabitych w ataku na Bastion!",
