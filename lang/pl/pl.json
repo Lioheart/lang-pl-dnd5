@@ -3142,7 +3142,7 @@
   "DND5E.FACILITY": {
     "Action": {
       "DeleteDefender": "Usuń obrońcę",
-      "DeleteOccupant": "Usuń lokatora",
+      "DeleteOccupant": "Usuń mieszkańca",
       "RemoveCraft": "Usuń wytwarzanie"
     },
     "AvailableFacility": {
