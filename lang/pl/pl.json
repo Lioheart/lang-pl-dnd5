@@ -3235,7 +3235,7 @@
         "stock": {
           "stocked": {
             "hint": "Odpowiednie dla struktur, które nie przechowują towarów o zmiennej ilości, tylko są uważane albo za w pełni zaopatrzone, albo za puste.",
-            "label": "Zaopatrzony"
+            "label": "Zaopatrzona"
           },
           "value": {
             "label": "Wartość"
