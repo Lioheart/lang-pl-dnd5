@@ -1305,7 +1305,7 @@
     },
     "FIELDS": {
       "button": {
-        "hint": "Wyświetl przycisk rozpoczynania tur bastionu w głównym interfejsie gry.",
+        "hint": "Wyświetl przycisk rozpoczynania tur Bastionu w głównym interfejsie gry.",
         "label": "Pokaż przycisk tury Bastionu"
       },
       "duration": {
