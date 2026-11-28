@@ -3187,7 +3187,7 @@
         }
       },
       "disabled": {
-        "hint": "Nieaktywne struktury nie mogą przyjmować rozkazów oraz zostaną naprawione na początku następnej tury.",
+        "hint": "Uszkodzone struktury nie mogą przyjmować rozkazów i zostaną naprawione na początku następnej tury.",
         "label": "Wyłączone"
       },
       "enlargeable": {
