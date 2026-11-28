@@ -3264,7 +3264,7 @@
     "Orders": {
       "Label": "Rozkazy",
       "build": {
-        "inf": "Zbuduj",
+        "inf": "Budowa",
         "present": "Budowanie"
       },
       "change": {
