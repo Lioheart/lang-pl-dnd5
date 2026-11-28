@@ -1300,8 +1300,8 @@
       "Hint": "Różne opcje konfiguracji systemu Bastionów zgodne z DMG 2024."
     },
     "Confirm": {
-      "Advance": "Spowoduje to przyspieszenie postępu rozkazów we wszystkich strukturach bastionu o {duration}, wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom oraz naprawę wszystkich wyłączonych struktur. Czy chcesz kontynuować?",
-      "Maintain": "Spowoduje to wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom bastionu oraz naprawę wszystkich wyłączonych struktur. Czy chcesz kontynuować?"
+      "Advance": "Spowoduje to przyspieszenie postępu rozkazów we wszystkich strukturach Bastionu o {duration}, wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom oraz naprawę wszystkich wyłączonych struktur. Czy chcesz kontynuować?",
+      "Maintain": "Spowoduje to wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom Bastionu oraz naprawę wszystkich wyłączonych struktur. Czy chcesz kontynuować?"
     },
     "FIELDS": {
       "button": {
@@ -1309,14 +1309,14 @@
         "label": "Pokaż przycisk tury Bastionu"
       },
       "duration": {
-        "label": "Czas trwania tury bastionu (dni)"
+        "label": "Czas trwania tury Bastionu (dni)"
       },
       "enabled": {
-        "hint": "Po włączeniu tej opcji postacie graczy będą miały dostęp do nowej karty bastionu na swoich kartach postaci po osiągnięciu 5. poziomu i będą mogły budować struktury oraz dodawać do nich rozkazy.",
-        "label": "Włącz funkcjonalność bastionu"
+        "hint": "Po włączeniu tej opcji postacie graczy będą miały dostęp do nowej karty Bastionu na swoich kartach postaci po osiągnięciu 5. poziomu i będą mogły budować struktury oraz dodawać do nich rozkazy.",
+        "label": "Włącz funkcjonalność Bastionu"
       },
       "reminder": {
-        "hint": "Wyświetlaj na czacie przypomnienie, gdy na podstawie upływu czasu powinna nastąpić kolejna tura bastionu.",
+        "hint": "Wyświetlaj na czacie przypomnienie, gdy na podstawie upływu czasu powinna nastąpić kolejna tura Bastionu.",
         "label": "Automatyczne przypomnienie o turze"
       }
     },
@@ -1327,9 +1327,9 @@
     },
     "Label": "Bastion",
     "Reminder": {
-      "Elapsed": "Od ostatniej tury bastionu minęło {time}.",
-      "Triggered": "Nastąpiła tura bastionu.",
-      "Unknown": "Od ostatniej tury bastionu minęło już trochę czasu."
+      "Elapsed": "Od ostatniej tury Bastionu minęło {time}.",
+      "Triggered": "Nastąpiła tura Bastionu.",
+      "Unknown": "Od ostatniej tury Bastionu minęło już trochę czasu."
     },
     "Summary": {
       "Gold": "{value} ({claimed})",
