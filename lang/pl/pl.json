@@ -1334,7 +1334,7 @@
     "Summary": {
       "Gold": "{value} ({claimed})",
       "NoOrders": "W tej turze nie wydano żadnych rozkazów dla struktur specjalnych.",
-      "Order": "{link} zrealizował rozkaz <strong>{order}</strong>."
+      "Order": "Zrealizowano rozkaz <strong>{order}</strong>: {link}."
     },
     "Trade": {
       "Cancel": "Anuluj oczekującą transakcję",
