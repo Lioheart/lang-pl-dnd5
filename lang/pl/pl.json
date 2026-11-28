@@ -3148,7 +3148,7 @@
     "AvailableFacility": {
       "basic": {
         "build": "Zbuduj strukturę",
-        "free": "Pusta struktura"
+        "free": "Darmowa struktura"
       },
       "special": {
         "free": "Dodaj strukturę"
@@ -3196,7 +3196,7 @@
       },
       "free": {
         "hint": "Puste struktury nie wliczają się do limitu pomieszczeń specjalnych.",
-        "label": "Pusta struktura"
+        "label": "Darmowa struktura"
       },
       "hirelings": {
         "max": {
