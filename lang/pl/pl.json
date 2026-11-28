@@ -1300,7 +1300,7 @@
       "Hint": "Różne opcje konfiguracji systemu Bastionów zgodne z DMG 2024."
     },
     "Confirm": {
-      "Advance": "Spowoduje to przyspieszenie postępu rozkazów we wszystkich strukturach Bastionu o {duration}, wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom oraz naprawę wszystkich wyłączonych struktur. Czy chcesz kontynuować?",
+      "Advance": "Spowoduje to przyspieszenie postępu rozkazów we wszystkich strukturach Bastionu o {duration}, wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom oraz naprawę wszystkich uszkodzonych struktur. Czy chcesz kontynuować?",
       "Maintain": "Spowoduje to wydanie rozkazu Utrzymanie wszystkim bezczynnym strukturom Bastionu oraz naprawę wszystkich wyłączonych struktur. Czy chcesz kontynuować?"
     },
     "FIELDS": {
