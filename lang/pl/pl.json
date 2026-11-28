@@ -3155,7 +3155,7 @@
       }
     },
     "Build": {
-      "Unbuilt": "Niezbudowany"
+      "Unbuilt": "Niezbudowana"
     },
     "Costs": {
       "Automatic": "Odliczaj automatycznie",
@@ -3177,7 +3177,7 @@
     "FIELDS": {
       "building": {
         "built": {
-          "label": "Zbudowany",
+          "label": "Zbudowana",
           "hint": "Przed użyciem należy zbudować podstawowe struktury."
         }
       },
