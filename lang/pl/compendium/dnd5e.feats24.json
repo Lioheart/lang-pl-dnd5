@@ -148,7 +148,8 @@
                     "name": "Teleportacja",
                     "condition": "Natychmiast po wykonaniu Akcji Ataku",
                     "activationCondition": "Natychmiast po wykonaniu Akcji Ataku",
-                    "target": "Niezajęta przestrzeń"
+                    "target": "Niezajęta przestrzeń",
+                    "targetAffects": "Niezajęta przestrzeń"
                 }
             }
         },
