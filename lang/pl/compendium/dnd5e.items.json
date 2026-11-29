@@ -1109,7 +1109,8 @@
             "activities": {
                 "fRkGCqgiCHP528xk": {
                     "condition": "Podczas rzucania czaru za pomocą Kryształowej kuli",
-                    "activationCondition": "Podczas rzucania czaru za pomocą Kryształowej kuli"
+                    "activationCondition": "Podczas rzucania czaru za pomocą Kryształowej kuli",
+                    "duration": "Dopóki czar Wizja jest aktywny"
                 }
             }
         },
@@ -1119,7 +1120,8 @@
             "activities": {
                 "5OrwGscvIsTh4piO": {
                     "condition": "Podczas rzucania czaru za pomocą Kryształowej kuli",
-                    "activationCondition": "Podczas rzucania czaru za pomocą Kryształowej kuli"
+                    "activationCondition": "Podczas rzucania czaru za pomocą Kryształowej kuli",
+                    "duration": "Dopóki czar Wizja jest aktywny"
                 }
             }
         },
@@ -1783,6 +1785,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1793,6 +1796,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1803,6 +1807,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1813,6 +1818,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1823,6 +1829,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1833,6 +1840,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1843,6 +1851,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1853,6 +1862,7 @@
             "activities": {
                 "save": {
                     "target": "Gigant",
+                    "targetAffects": "Giganci",
                     "damageOnSave": "pełne"
                 }
             }
@@ -1977,7 +1987,8 @@
                     "name": "Obrażenia przy wyrzuceniu 20",
                     "condition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
                     "activationCondition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
-                    "target": "Nie jest konstruktem ani nieumarłym"
+                    "target": "Nie jest konstruktem ani nieumarłym",
+                    "targetAffects": "Nie jest konstruktem ani nieumarłym"
                 }
             }
         },
@@ -2215,7 +2226,8 @@
             "description": "<p><em>(Wymaga zestrojenia przez paladyna)</em></p>\n<p>Zyskujesz premię +3 do testów ataku i rzutów na obrażenia zadawane za pomocą tej magicznej broni. Kiedy trafisz nim czarta lub nieumarłego, ten otrzymuje dodatkowe 2k10 obrażeń od światłości.</p>\n<p>Gdy trzymasz wyciągnięty miecz, tworzy on wokół ciebie aurę o promieniu 3 metrów. Ty i wszystkie przyjazne ci stworzenia znajdujące się w obrębie tej aury otrzymujecie ułatwienie w rzutach obronnych przeciw czarom i innym magicznym efektom. Jeśli masz 17 lub więcej poziomów w klasie paladyna, promień aury wzrasta do 9 metrów.</p>",
             "activities": {
                 "damage": {
-                    "target": "Czart lub nieumarły"
+                    "target": "Czart lub nieumarły",
+                    "targetAffects": "Czart lub nieumarły"
                 }
             }
         },
@@ -2224,7 +2236,8 @@
             "description": "<p><em>(Wymaga zestrojenia przez paladyna)</em></p>\n<p>Zyskujesz premię +3 do testów ataku i rzutów na obrażenia zadawane za pomocą tej magicznej broni. Kiedy trafisz nim czarta lub nieumarłego, ten otrzymuje dodatkowe 2k10 obrażeń od światłości.</p>\n<p>Gdy trzymasz wyciągnięty miecz, tworzy on wokół ciebie aurę o promieniu 3 metrów. Ty i wszystkie przyjazne ci stworzenia znajdujące się w obrębie tej aury otrzymujecie ułatwienie w rzutach obronnych przeciw czarom i innym magicznym efektom. Jeśli masz 17 lub więcej poziomów w klasie paladyna, promień aury wzrasta do 9 metrów.</p>",
             "activities": {
                 "damage": {
-                    "target": "Czart lub nieumarły"
+                    "target": "Czart lub nieumarły",
+                    "targetAffects": "Czart lub nieumarły"
                 }
             }
         },
@@ -2233,7 +2246,8 @@
             "description": "<p><em>(Wymaga zestrojenia przez paladyna)</em></p>\n<p>Zyskujesz premię +3 do testów ataku i rzutów na obrażenia zadawane za pomocą tej magicznej broni. Kiedy trafisz nim czarta lub nieumarłego, ten otrzymuje dodatkowe 2k10 obrażeń od światłości.</p>\n<p>Gdy trzymasz wyciągnięty miecz, tworzy on wokół ciebie aurę o promieniu 3 metrów. Ty i wszystkie przyjazne ci stworzenia znajdujące się w obrębie tej aury otrzymujecie ułatwienie w rzutach obronnych przeciw czarom i innym magicznym efektom. Jeśli masz 17 lub więcej poziomów w klasie paladyna, promień aury wzrasta do 9 metrów.</p>",
             "activities": {
                 "damage": {
-                    "target": "Czart lub nieumarły"
+                    "target": "Czart lub nieumarły",
+                    "targetAffects": "Czart lub nieumarły"
                 }
             }
         },
@@ -2242,7 +2256,8 @@
             "description": "<p><em>(Wymaga zestrojenia przez paladyna)</em></p>\n<p>Zyskujesz premię +3 do testów ataku i rzutów na obrażenia zadawane za pomocą tej magicznej broni. Kiedy trafisz nim czarta lub nieumarłego, ten otrzymuje dodatkowe 2k10 obrażeń od światłości.</p>\n<p>Gdy trzymasz wyciągnięty miecz, tworzy on wokół ciebie aurę o promieniu 3 metrów. Ty i wszystkie przyjazne ci stworzenia znajdujące się w obrębie tej aury otrzymujecie ułatwienie w rzutach obronnych przeciw czarom i innym magicznym efektom. Jeśli masz 17 lub więcej poziomów w klasie paladyna, promień aury wzrasta do 9 metrów.</p>",
             "activities": {
                 "damage": {
-                    "target": "Czart lub nieumarły"
+                    "target": "Czart lub nieumarły",
+                    "targetAffects": "Czart lub nieumarły"
                 }
             }
         },
@@ -2251,7 +2266,8 @@
             "description": "<p><em>(Wymaga zestrojenia przez paladyna)</em></p>\n<p>Zyskujesz premię +3 do testów ataku i rzutów na obrażenia zadawane za pomocą tej magicznej broni. Kiedy trafisz nim czarta lub nieumarłego, ten otrzymuje dodatkowe 2k10 obrażeń od światłości.</p>\n<p>Gdy trzymasz wyciągnięty miecz, tworzy on wokół ciebie aurę o promieniu 3 metrów. Ty i wszystkie przyjazne ci stworzenia znajdujące się w obrębie tej aury otrzymujecie ułatwienie w rzutach obronnych przeciw czarom i innym magicznym efektom. Jeśli masz 17 lub więcej poziomów w klasie paladyna, promień aury wzrasta do 9 metrów.</p>",
             "activities": {
                 "damage": {
-                    "target": "Czart lub nieumarły"
+                    "target": "Czart lub nieumarły",
+                    "targetAffects": "Czart lub nieumarły"
                 }
             }
         },
@@ -2689,7 +2705,8 @@
                     "name": "Obrażenia przy wyrzuceniu 20",
                     "condition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
                     "activationCondition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
-                    "target": "Nie jest konstruktem ani nieumarłym"
+                    "target": "Nie jest konstruktem ani nieumarłym",
+                    "targetAffects": "Nie jest konstruktem ani nieumarłym"
                 }
             }
         },
@@ -3063,12 +3080,7 @@
         },
         "Net": {
             "name": "Sieć",
-            "description": "<p>Te gęsto tkane włókna są wzmocnione do użycia w walce, aby uwięzić i zaplątać nawet najbardziej niebezpiecznych wrogów, czyniąc ich podatnymi na atak inną bronią.</p>\n<p><strong>Specjalna.</strong> Duże lub mniejsze stworzenie trafione przez sieć jest unieruchomione, dopóki nie zostanie uwolnione. Sieć nie działa na stworzenia bezkształtne ani na stworzenia Wielkie lub większe. Stworzenie może użyć swojej akcji, aby wykonać test Siły o ST 10, uwalniając siebie lub inne stworzenie w swoim zasięgu w przypadku sukcesu. Zadanie sieci 5 punktów obrażeń (KP 10) również uwalnia stworzenie bez szkody dla niego, kończąc efekt i niszcząc sieć. Kiedy używasz akcji, akcji dodatkowej lub reakcji na atak siecią, możesz wykonać tylko jeden atak, niezależnie od liczby ataków na turę, które normalnie możesz wykonać.</p>",
-            "activities": {
-                "save": {
-                    "damageOnSave": "połowa"
-                }
-            }
+            "description": "<p>Te gęsto tkane włókna są wzmocnione do użycia w walce, aby uwięzić i zaplątać nawet najbardziej niebezpiecznych wrogów, czyniąc ich podatnymi na atak inną bronią.</p>\n<p><strong>Specjalna.</strong> Duże lub mniejsze stworzenie trafione przez sieć jest unieruchomione, dopóki nie zostanie uwolnione. Sieć nie działa na stworzenia bezkształtne ani na stworzenia Wielkie lub większe. Stworzenie może użyć swojej akcji, aby wykonać test Siły o ST 10, uwalniając siebie lub inne stworzenie w swoim zasięgu w przypadku sukcesu. Zadanie sieci 5 punktów obrażeń (KP 10) również uwalnia stworzenie bez szkody dla niego, kończąc efekt i niszcząc sieć. Kiedy używasz akcji, akcji dodatkowej lub reakcji na atak siecią, możesz wykonać tylko jeden atak, niezależnie od liczby ataków na turę, które normalnie możesz wykonać.</p>"
         },
         "Net +1": {
             "name": "Sieć +1",
@@ -4078,7 +4090,8 @@
                     "name": "Obrażenia przy wyrzuceniu 20",
                     "condition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
                     "activationCondition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
-                    "target": "Nie jest konstruktem ani nieumarłym"
+                    "target": "Nie jest konstruktem ani nieumarłym",
+                    "targetAffects": "Nie jest konstruktem ani nieumarłym"
                 }
             }
         },
@@ -4154,7 +4167,8 @@
             "description": "<p><em>(Wymaga zestrojenia)</em></p>\n<p>Ten pierścień jest połączony ze Sferą Żywiołów Powietrza.</p>\n<p>Gdy nosisz ten pierścień, masz ułatwienie w testach ataku przeciwko @UUID[Compendium.dnd5e.monsters.Actor.banHjKDMCegbUwYE]{żywiołakom powietrza}, a one mają utrudnienie w testach ataku przeciwko tobie. Ponadto masz dostęp do zdolności związanych z połączoną sferą.</p>\n<p>Pierścień ma 5 ładunków. Każdego dnia o świcie odzyskuje 1k4 + 1 zużytych ładunków. Czary rzucane za pomocą pierścienia mają ST rzutu obronnego 17.</p>\n<p><strong>Pierścień władzy nad żywiołem powietrza</strong>. Możesz wydać 2 ładunki pierścienia, aby rzucić czar @UUID[Compendium.dnd5e.spells.Item.eEpy1ONlXumKS1mp]{dominacja nad potworem} na żywiołaka powietrza. Dodatkowo, gdy spadasz, obniżasz się z szybkością 18 metrów na rundę i nie otrzymujesz obrażeń od upadku. Rozumiesz język powietrzny i potrafisz w nim mówić.</p>\n<p>Jeśli pomagasz zabić żywiołaka powietrza, będąc zestrojonym z pierścieniem, zyskujesz dostęp do następujących dodatkowych zdolności:</p>\n<ul>\n<li>Masz odporność na obrażenia od elektryczności.</li>\n<li>Twoja szybkość latania jest równa twojej szybkości chodzenia i możesz unosić się w powietrzu.</li>\n<li>Możesz rzucić następujące czary z pierścienia, wydając wymaganą liczbę ładunków: @UUID[Compendium.dnd5e.spells.Item.QbTxN5dWIbYZ4jLU]{Łańcuch błyskawic} (3 ładunki), @UUID[Compendium.dnd5e.spells.Item.FSMy6VAjDnXY9vWz]{Poryw wiatru} (2 ładunki) lub @UUID[Compendium.dnd5e.spells.Item.ew6GA8dJy2spQmFW]{Ściana wichru} (1 ładunek).</li>\n</ul>",
             "activities": {
                 "bHxilWVcS6pXWF14": {
-                    "target": "Tylko na żywiołakach powietrza"
+                    "target": "Tylko na żywiołakach powietrza",
+                    "targetAffects": "Tylko na żywiołakach powietrza"
                 }
             }
         },
@@ -4186,7 +4200,8 @@
             "description": "<p><em>(Wymaga zestrojenia)</em></p>\n<p>Ten pierścień jest połączony ze Sferą Żywiołów Ziemi.</p>\n<p>Gdy nosisz ten pierścień, masz ułatwienie w testach ataku przeciwko @UUID[Compendium.dnd5e.monsters.Actor.sApYLZj9PTZ40wJr]{żywiołakom ziemi}, a one mają utrudnienie w testach ataku przeciwko tobie. Ponadto masz dostęp do zdolności związanych z połączoną sferą.</p>\n<p>Pierścień ma 5 ładunków. Każdego dnia o świcie odzyskuje 1k4 + 1 zużytych ładunków. Czary rzucane za pomocą pierścienia mają ST rzutu obronnego 17.</p>\n<p><strong>Pierścień władzy nad żywiołem ziemi</strong>. Możesz wydać 2 ładunki pierścienia, aby rzucić czar @UUID[Compendium.dnd5e.spells.Item.eEpy1ONlXumKS1mp]{dominacja nad potworem} na żywiołaka ziemi. Ponadto możesz poruszać się po trudnym terenie, który składa się z gruzu, skał lub ziemi, jak gdyby był to normalny teren. Rozumiesz język ziemny i potrafisz w nim mówić.</p>\n<p>Jeśli pomagasz zabić żywiołaka ziemi, będąc zestrojonym z pierścieniem, zyskujesz dostęp do następujących dodatkowych zdolności:</p>\n<ul>\n<li>Masz odporność na obrażenia od kwasu.</li>\n<li>Możesz poruszać się w litej skale lub ziemi tak, jakby były trudnym terenem. Jeśli zakończysz w nich swoją turę, zostajesz wypchnięty do najbliższego wolnego miejsca, które ostatnio zajmowałeś.</li>\n<li>Możesz rzucić następujące czary z pierścienia, wydając wymaganą liczbę ładunków: @UUID[Compendium.dnd5e.spells.Item.QvGcdRUSNRKEQJlK]{Kamienny kształt} (2 ładunki), @UUID[Compendium.dnd5e.spells.Item.ReMbjfeOKoSj3O79]{Kamienna skóra} (3 ładunki) lub @UUID[Compendium.dnd5e.spells.Item.NmoRmM1mhuM3pqnY]{Ściana kamienia} (3 ładunki).</li>\n</ul>",
             "activities": {
                 "2BmS0duA6cOAkzUW": {
-                    "target": "Tylko na żywiołakach ziemi"
+                    "target": "Tylko na żywiołakach ziemi",
+                    "targetAffects": "Tylko na żywiołakach ziemi"
                 }
             }
         },
@@ -4208,7 +4223,8 @@
             "description": "<p><em>(Wymaga zestrojenia)</em></p>\n<p>Ten pierścień jest połączony ze Sferą Żywiołów Ognia.</p>\n<p>Gdy nosisz ten pierścień, masz ułatwienie w testach ataku przeciwko @UUID[Compendium.dnd5e.monsters.Actor.8SMQl75HLjhuSeau]{żywiołakom ognia}, a one mają utrudnienie w testach ataku przeciwko tobie. Ponadto masz dostęp do zdolności związanych z połączoną sferą.</p>\n<p>Pierścień ma 5 ładunków. Każdego dnia o świcie odzyskuje 1k4 + 1 zużytych ładunków. Czary rzucane za pomocą pierścienia mają ST rzutu obronnego 17.</p>\n<p><strong>Pierścień władzy nad żywiołem ognia</strong>. Możesz wydać 2 ładunki pierścienia, aby rzucić czar @UUID[Compendium.dnd5e.spells.Item.eEpy1ONlXumKS1mp]{dominacja nad potworem} na żywiołaka ognia. Ponadto masz odporność na obrażenia od ognia. Rozumiesz język płomienny i potrafisz w nim mówić.</p>\n<p>Jeśli pomagasz zabić żywiołaka ognia, będąc zestrojonym z pierścieniem, zyskujesz dostęp do następujących dodatkowych zdolności:</p>\n<ul>\n<li>Jesteś niepodatny na obrażenia od ognia.</li>\n<li>Możesz rzucić następujące czary z pierścienia, wydając wymaganą liczbę ładunków: @UUID[Compendium.dnd5e.spells.Item.5SuJewoa1CRWaj1F]{Płonące dłonie} (1 ładunek), @UUID[Compendium.dnd5e.spells.Item.ztgcdrWPshKRpFd0]{Kula ognia} (2 ładunki) lub @UUID[Compendium.dnd5e.spells.Item.X3DrXgxjwI2dvkD6]{Ściana ognia} (3 ładunki).</li>\n</ul>",
             "activities": {
                 "dxaE4B2S9PJ692hU": {
-                    "target": "Tylko na żywiołakach ognia"
+                    "target": "Tylko na żywiołakach ognia",
+                    "targetAffects": "Tylko na żywiołakach ognia"
                 }
             }
         },
@@ -4357,7 +4373,8 @@
             "description": "<p><em>(Wymaga zestrojenia)</em></p>\n<p>Kiedy nosisz ten pierścień, możesz bez ograniczeń rzucać z niego czar @UUID[Compendium.dnd5e.spells.Item.HQfd7jJyULIoGxrZ]{telekineza}, ale możesz nim oddziaływać tylko na obiekty, które nie są noszone ani trzymane.</p>",
             "activities": {
                 "cast": {
-                    "target": "Nie noszone, ani trzymane"
+                    "target": "Nie noszone, ani trzymane",
+                    "targetAffects": "Nie noszone, ani trzymane"
                 }
             }
         },
@@ -4397,7 +4414,8 @@
             "description": "<p><em>(Wymaga zestrojenia)</em></p>\n<p>Ten pierścień jest połączony ze Sferą Żywiołów Wody.</p>\n<p>Gdy nosisz ten pierścień, masz ułatwienie w testach ataku przeciwko @UUID[Compendium.dnd5e.monsters.Actor.namJz755U1EhvEJa]{żywiołakom wody}, a one mają utrudnienie w testach ataku przeciwko tobie. Ponadto masz dostęp do zdolności związanych z połączoną sferą.</p>\n<p>Pierścień ma 5 ładunków. Każdego dnia o świcie odzyskuje 1k4 + 1 zużytych ładunków. Czary rzucane za pomocą pierścienia mają ST rzutu obronnego 17.</p>\n<p><strong>Pierścień władzy nad żywiołem wody</strong>. Możesz wydać 2 ładunki pierścienia, aby rzucić czar @UUID[Compendium.dnd5e.spells.Item.eEpy1ONlXumKS1mp]{dominacja nad potworem} na żywiołaka wody. Ponadto możesz stać na płynnych powierzchniach i chodzić po nich, jak po twardym podłożu. Rozumiesz język wodny i potrafisz w nim mówić.</p>\n<p>Jeśli pomagasz zabić żywiołaka wody, będąc zestrojonym z pierścieniem, zyskujesz dostęp do następujących dodatkowych zdolności:</p>\n<ul>\n<li>Możesz oddychać pod wodą, a twoja szybkość pływania jest równa twojej szybkości chodzenia.</li>\n<li>Możesz rzucić następujące czary z pierścienia, wydając wymaganą liczbę ładunków: @UUID[Compendium.dnd5e.spells.Item.a3XtAO5n2GrqiAh5]{Stworzenie lub zniszczenie wody} (1 ładunek), @UUID[Compendium.dnd5e.spells.Item.7fFHlBk3UNX8gPKL]{Kontrola wody} (3 ładunki), @UUID[Compendium.dnd5e.spells.Item.WN2LWEljYU6QqnRH]{Burza lodu} (2 ładunki) lub @UUID[Compendium.dnd5e.spells.Item.fzZnVKLmBMo2f5up]{Ściana lodu} (3 ładunki).</li>\n</ul>",
             "activities": {
                 "UXQJwXpxp8Jg9y5Y": {
-                    "target": "Tylko na żywiołakach wody"
+                    "target": "Tylko na żywiołakach wody",
+                    "targetAffects": "Tylko na żywiołakach wody"
                 }
             },
             "effects": {
@@ -4606,7 +4624,8 @@
                     "name": "Obrażenia przy wyrzuceniu 20",
                     "condition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
                     "activationCondition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
-                    "target": "Nie jest konstruktem ani nieumarłym"
+                    "target": "Nie jest konstruktem ani nieumarłym",
+                    "targetAffects": "Nie jest konstruktem ani nieumarłym"
                 }
             }
         },
@@ -4730,7 +4749,8 @@
                     "name": "Obrażenia przy wyrzuceniu 20",
                     "condition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
                     "activationCondition": "Kiedy atakujesz istotę i wyrzucisz 20 w teście ataku",
-                    "target": "Nie jest konstruktem ani nieumarłym"
+                    "target": "Nie jest konstruktem ani nieumarłym",
+                    "targetAffects": "Nie jest konstruktem ani nieumarłym"
                 }
             }
         },
