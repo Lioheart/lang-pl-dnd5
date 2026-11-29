@@ -120,6 +120,7 @@
             "activities": {
                 "save": {
                     "target": "That you can see",
+                    "targetAffects": "That you can see",
                     "damageOnSave": "half"
                 }
             },
@@ -345,6 +346,27 @@
             "name": "Bard",
             "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrdBard000000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbBard000000000]{Class Details}</em></p><h3>Becoming a Bard …</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Bard Traits table.</p></li><li><p>Gain the Bard's level 1 features, which are listed in the Bard Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Bard Traits table: Hit Point Die, proficiency in one skill of your choice, proficiency with one Musical Instrument of your choice, and training with Light armor.</p></li><li><p>Gain the Bard's level 1 features, which are listed in the Bard Features table. See the multiclassing rules in chapter 2 to determine your available spell slots.</p></li></ul>",
             "advancement": {
+                "e0FUZL9SxuBimLv3": {
+                    "title": "Class Features"
+                },
+                "eHieMgibvVLqVjY8": {
+                    "title": "Class Features"
+                },
+                "L3wEIpgyQxfW3Cbu": {
+                    "title": "Class Features"
+                },
+                "hqCCMUsYBCaBxjd1": {
+                    "title": "Class Features"
+                },
+                "GXUFneKrn7jWh8FI": {
+                    "title": "Class Features"
+                },
+                "9n9yDwqtG7foinNB": {
+                    "title": "Class Features"
+                },
+                "G2PRnWVCjP5c3Cm7": {
+                    "title": "Class Features"
+                },
                 "A5T1rsj28aK7qQdm": {
                     "title": "Prepared Spells"
                 },
@@ -444,13 +466,15 @@
                     "name": "Divine Strike",
                     "condition": "When you hit a creature with an attack roll using a weapon",
                     "activationCondition": "When you hit a creature with an attack roll using a weapon",
-                    "target": "When you a hit a creature with an attack roll using a weapon once per turn"
+                    "target": "When you a hit a creature with an attack roll using a weapon once per turn",
+                    "targetAffects": "When you a hit a creature with an attack roll using a weapon once per turn"
                 },
                 "Improved Divine Strike": {
                     "name": "Improved Divine Strike",
                     "condition": "When you hit a creature with an attack roll using a weapon",
                     "activationCondition": "When you hit a creature with an attack roll using a weapon",
-                    "target": "When you a hit a creature with an attack roll using a weapon once per turn"
+                    "target": "When you a hit a creature with an attack roll using a weapon once per turn",
+                    "targetAffects": "When you a hit a creature with an attack roll using a weapon once per turn"
                 }
             }
         },
@@ -554,11 +578,42 @@
         },
         "Champion": {
             "name": "Champion",
-            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Pursue Physical Excellence in Combat</p></div><p>A Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champions combine rigorous training with physical excellence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFighter000000.JournalEntryPage.oIre3TldjyfnGzQr]{Subclass Details}</em></p>"
+            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Pursue Physical Excellence in Combat</p></div><p>A Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champions combine rigorous training with physical excellence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFighter000000.JournalEntryPage.oIre3TldjyfnGzQr]{Subclass Details}</em></p>",
+            "advancement": {
+                "1uBHnM7yyltYiGYr": {
+                    "title": "Subclass Features"
+                },
+                "WS2baKDHOKdTHvn4": {
+                    "title": "Subclass Features"
+                },
+                "ifmHcVXF9ZqyVhXa": {
+                    "title": "Subclass Features"
+                },
+                "DNwHuSG5CFe5o94z": {
+                    "title": "Subclass Features"
+                },
+                "nAg9H5fvgytySqaf": {
+                    "title": "Subclass Features"
+                }
+            }
         },
         "Circle of the Land": {
             "name": "Circle of the Land",
-            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Celebrate Connection to the Natural World</p></div><p>The Circle of the Land comprises mystics and sages who safeguard ancient knowledge and rites. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of their communities.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000.JournalEntryPage.Ysgeru1iCA7CCe3x]{Subclass Details}</em></p>"
+            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Celebrate Connection to the Natural World</p></div><p>The Circle of the Land comprises mystics and sages who safeguard ancient knowledge and rites. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of their communities.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000.JournalEntryPage.Ysgeru1iCA7CCe3x]{Subclass Details}</em></p>",
+            "advancement": {
+                "amRVULpFLpOQ2gPC": {
+                    "title": "Subclass Features"
+                },
+                "9l1ICcnaGx27bdOp": {
+                    "title": "Subclass Features"
+                },
+                "tQpnSPCulIWNV3ZV": {
+                    "title": "Subclass Features"
+                },
+                "tdzTZSOWJgyhnk5X": {
+                    "title": "Subclass Features"
+                }
+            }
         },
         "Circle of the Land Spells": {
             "name": "Circle of the Land Spells",
@@ -624,7 +679,18 @@
         },
         "College of Lore": {
             "name": "College of Lore",
-            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Plumb the Depths of Magical Knowledge</p></div><p>Bards of the College of Lore collect spells and secrets from diverse sources, such as scholarly tomes, mystical rites, and peasant tales. The college's members gather in libraries and universities to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbBard000000000.JournalEntryPage.AK8mgYdk1zOiIU0w]{Subclass Details}</em></p>"
+            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Plumb the Depths of Magical Knowledge</p></div><p>Bards of the College of Lore collect spells and secrets from diverse sources, such as scholarly tomes, mystical rites, and peasant tales. The college's members gather in libraries and universities to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbBard000000000.JournalEntryPage.AK8mgYdk1zOiIU0w]{Subclass Details}</em></p>",
+            "advancement": {
+                "0Wn8ilqxVDetcEJb": {
+                    "title": "Subclass Features"
+                },
+                "yiYMrVRwPpGHPk0N": {
+                    "title": "Subclass Features"
+                },
+                "P34BmKnqAYXUdYol": {
+                    "title": "Subclass Features"
+                }
+            }
         },
         "Contact Patron": {
             "name": "Contact Patron",
@@ -686,6 +752,7 @@
                     "condition": "When you deal Snack Attack damage",
                     "activationCondition": "When you deal Snack Attack damage",
                     "target": "Larger or smaller",
+                    "targetAffects": "Larger or smaller",
                     "damageOnSave": "half"
                 },
                 "Withdraw": {
@@ -774,6 +841,7 @@
                     "condition": "If you reduce the damage to 0",
                     "activationCondition": "If you reduce the damage to 0",
                     "target": "Isn't behind Total Cover",
+                    "targetAffects": "Isn't behind Total Cover",
                     "range": "5 feet for melee attacks or 60 feet for ranged attacks",
                     "damageOnSave": "none"
                 },
@@ -782,6 +850,7 @@
                     "condition": "If you reduce the damage to 0",
                     "activationCondition": "If you reduce the damage to 0",
                     "target": "Isn't behind Total Cover",
+                    "targetAffects": "Isn't behind Total Cover",
                     "range": "5 feet for melee attacks or 60 feet for ranged attacks",
                     "damageOnSave": "none"
                 }
@@ -1007,6 +1076,27 @@
             "name": "Druid",
             "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbdrdDruid00000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000]{Class Details}</em></p><h3>Becoming a Druid …</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Druid Traits table.</p></li><li><p>Gain the Druid's level 1 features, which are listed in the Druid Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Druid Traits table: Hit Point Die and training with Light armor and Shields.</p></li><li><p>Gain the Druid's level 1 features, which are listed in the Druid Features table. See the multiclassing rules in chapter 2 to determine your available spell slots.</p></li></ul>",
             "advancement": {
+                "P65WodekLKSPQLGZ": {
+                    "title": "Class Features"
+                },
+                "hmO24ovOBpmXAb4U": {
+                    "title": "Class Features"
+                },
+                "J2JpbQEZhVD3Dnjz": {
+                    "title": "Class Features"
+                },
+                "2G5tFifGdMns95Jw": {
+                    "title": "Class Features"
+                },
+                "uNjxqZQ9lZuOKmU7": {
+                    "title": "Class Features"
+                },
+                "3DZ1Olv41g5BzP4z": {
+                    "title": "Class Features"
+                },
+                "K72jypxSpzVJRXDh": {
+                    "title": "Class Features"
+                },
                 "JoHnvnMWRhadHGwf": {
                     "title": "Cantrips"
                 },
@@ -1292,7 +1382,21 @@
         },
         "Evoker": {
             "name": "Evoker",
-            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Create Explosive Elemental Effects</p></div><p>Your studies focus on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some Evokers find employment in military forces, serving as artillery to blast armies from afar. Others use their power to protect others, while some seek their own gain.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWizard0000000.JournalEntryPage.F5Nlk4mkB1nUUaob]{Subclass Details}</em></p>"
+            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Create Explosive Elemental Effects</p></div><p>Your studies focus on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some Evokers find employment in military forces, serving as artillery to blast armies from afar. Others use their power to protect others, while some seek their own gain.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWizard0000000.JournalEntryPage.F5Nlk4mkB1nUUaob]{Subclass Details}</em></p>",
+            "advancement": {
+                "NElqwo5qeP2KjewN": {
+                    "title": "Subclass Features"
+                },
+                "MnGUHDUfl1pqbwJK": {
+                    "title": "Subclass Features"
+                },
+                "vyrvNKiCAYyJcR9l": {
+                    "title": "Subclass Features"
+                },
+                "GeBj8GgEaEGUkxxL": {
+                    "title": "Subclass Features"
+                }
+            }
         },
         "Extended Spell": {
             "name": "Extended Spell",
@@ -1362,7 +1466,21 @@
         },
         "Fiend Patron": {
             "name": "Fiend Patron",
-            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Make a Deal with the Lower Planes</p></div><p>Your pact draws on the Lower Planes, the realms of perdition. You might forge a bargain with a demon lord such as Demogorgon or Orcus; an archdevil such as Asmodeus; or a pit fiend, balor, yugoloth, or night hag that is especially mighty. That patron's aims are evil—the corruption or destruction of all things, ultimately including you—and your path is defined by the extent to which you strive against those aims.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.4km6CWhHArWi0klF]{Subclass Details}</em></p>"
+            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Make a Deal with the Lower Planes</p></div><p>Your pact draws on the Lower Planes, the realms of perdition. You might forge a bargain with a demon lord such as Demogorgon or Orcus; an archdevil such as Asmodeus; or a pit fiend, balor, yugoloth, or night hag that is especially mighty. That patron's aims are evil—the corruption or destruction of all things, ultimately including you—and your path is defined by the extent to which you strive against those aims.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.4km6CWhHArWi0klF]{Subclass Details}</em></p>",
+            "advancement": {
+                "EyDjHPlaiU9pcKWc": {
+                    "title": "Subclass Features"
+                },
+                "pkjDsDeyI1xHOSDb": {
+                    "title": "Subclass Features"
+                },
+                "hEHLXeuzpfLUyPbb": {
+                    "title": "Subclass Features"
+                },
+                "BXdX73NWYsGIrZyc": {
+                    "title": "Subclass Features"
+                }
+            }
         },
         "Fiend Spells": {
             "name": "Fiend Spells",
@@ -1443,6 +1561,27 @@
             "name": "Fighter",
             "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbftrFighter000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFighter000000]{Class Details}</em></p><h3>Becoming a Fighter …</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Fighter Traits table.</p></li><li><p>Gain the Fighter's level 1 features, which are listed in the Fighter Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Fighter Traits table: Hit Point Die, proficiency with Martial weapons, and training with Light and Medium armor and Shields.</p></li><li><p>Gain the Fighter's level 1 features, which are listed in the Fighter Features table.</p></li></ul>",
             "advancement": {
+                "15eBHWfn4f7qB8mA": {
+                    "title": "Class Features"
+                },
+                "T2FovyKDjcIGMPCW": {
+                    "title": "Class Features"
+                },
+                "9UkcNtQ0HwJhmwKQ": {
+                    "title": "Class Features"
+                },
+                "wKoM6KOIKl1HWVpR": {
+                    "title": "Class Features"
+                },
+                "gxbvTuKFKDsuzCmp": {
+                    "title": "Class Features"
+                },
+                "pUT3XfEF6U1xeY18": {
+                    "title": "Class Features"
+                },
+                "knLMZh9N1O50qEcV": {
+                    "title": "Class Features"
+                },
                 "yEH3vVRip4nzxnN9": {
                     "title": "Second Wind"
                 },
@@ -1525,7 +1664,8 @@
             "activities": {
                 "Gaze of Two Minds": {
                     "name": "Gaze of Two Minds",
-                    "target": "Touch"
+                    "target": "Touch",
+                    "targetAffects": "Touch"
                 }
             }
         },
@@ -1752,7 +1892,8 @@
             "activities": {
                 "Resistance": {
                     "name": "Resistance",
-                    "target": "Your familiar"
+                    "target": "Your familiar",
+                    "targetAffects": "Your familiar"
                 },
                 "Find Familiar": {
                     "name": "Find Familiar",
@@ -1768,7 +1909,8 @@
                 "Quick Attack": {
                     "name": "Quick Attack",
                     "chatFlavor": "The familiar takes the Attack action",
-                    "target": "the familiar"
+                    "target": "the familiar",
+                    "targetAffects": "the familiar"
                 }
             },
             "effects": {
@@ -2562,11 +2704,13 @@
                 "Turn Undead": {
                     "name": "Turn Undead",
                     "target": "Undead of your choice",
+                    "targetAffects": "Undead of your choice",
                     "damageOnSave": "half"
                 },
                 "Sear Undead": {
                     "name": "Sear Undead",
                     "target": "Undead of your choice",
+                    "targetAffects": "Undead of your choice",
                     "damageOnSave": "none"
                 }
             },
@@ -2829,7 +2973,8 @@
             "requirements": "Life Domain",
             "activities": {
                 "heal": {
-                    "target": "Blooed creatures"
+                    "target": "Blooed creatures",
+                    "targetAffects": "Blooed creatures"
                 }
             }
         },
@@ -3113,6 +3258,36 @@
             "name": "Rogue",
             "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbrgeRogue00000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbRogue00000000]{Class Details}</em></p><h3>Becoming a Rogue …</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Rogue Traits table.</p></li><li><p>Gain the Rogue's level 1 features, which are listed in the Rogue Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Rogue Traits table: Hit Point Die, proficiency in one skill of your choice from the Rogue's skill list, proficiency with Thieves' Tools, and training with Light armor.</p></li><li><p>Gain the Rogue's level 1 features, which are listed in the Rogue Features table.</p></li></ul>",
             "advancement": {
+                "4lvoA3fvGLv15lyc": {
+                    "title": "Class Features"
+                },
+                "MWgIb29krlDy6YW6": {
+                    "title": "Class Features"
+                },
+                "py3wJiuRo9A5PlZb": {
+                    "title": "Class Features"
+                },
+                "hsOIIBWwSrWJvTuc": {
+                    "title": "Class Features"
+                },
+                "6lgPpApxgrLKsNdH": {
+                    "title": "Class Features"
+                },
+                "G8gk2pfQ2FIn6lX9": {
+                    "title": "Class Features"
+                },
+                "bUBIV36rJZHw5GKr": {
+                    "title": "Class Features"
+                },
+                "mC2Y1MpLlQ7uSnvk": {
+                    "title": "Class Features"
+                },
+                "n1IVdZzKh3PPG915": {
+                    "title": "Class Features"
+                },
+                "Rb7qWhNRuua2brG0": {
+                    "title": "Class Features"
+                },
                 "4uOxepnMxb2TYDY4": {
                     "title": "Sneak Attack"
                 },
@@ -3576,7 +3751,21 @@
         },
         "Thief": {
             "name": "Thief",
-            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Hunt for Treasure as a Classic Adventurer</p></div><p>A mix of burglar, treasure hunter, and explorer, you are the epitome of an adventurer. In addition to improving your agility and stealth, you gain abilities useful for delving into ruins and getting maximum benefit from the magic items you find there.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbRogue00000000.JournalEntryPage.BiqRuwpBfYi32N2p]{Subclass Details}</em></p>"
+            "description": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Hunt for Treasure as a Classic Adventurer</p></div><p>A mix of burglar, treasure hunter, and explorer, you are the epitome of an adventurer. In addition to improving your agility and stealth, you gain abilities useful for delving into ruins and getting maximum benefit from the magic items you find there.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbRogue00000000.JournalEntryPage.BiqRuwpBfYi32N2p]{Subclass Details}</em></p>",
+            "advancement": {
+                "52x82ltPXCgmrh1K": {
+                    "title": "Subclass Features"
+                },
+                "MlEcUhyGRGitfiUJ": {
+                    "title": "Subclass Features"
+                },
+                "aNcqA4J0puHsYiyv": {
+                    "title": "Subclass Features"
+                },
+                "Q45sJX4IS3NbsrtV": {
+                    "title": "Subclass Features"
+                }
+            }
         },
         "Thief's Reflexes": {
             "name": "Thief's Reflexes",
@@ -3725,6 +3914,21 @@
             "name": "Warlock",
             "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbwlkWarlock000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000]{Class Details}</em></p><h3>Becoming a Warlock …</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Warlock Traits table.</p></li><li><p>Gain the Warlock's level 1 features, which are listed in the Warlock Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Warlock Traits table: Hit Point Die and training with Light armor.</p></li><li><p>Gain the Warlock's level 1 features, which are listed in the Warlock Features table. See the @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{multiclassing rules} to determine your available spell slots.</p></li></ul>",
             "advancement": {
+                "yjm7B73po6OV5DPi": {
+                    "title": "Class Features"
+                },
+                "IUkGspfJYbVXFLjw": {
+                    "title": "Class Features"
+                },
+                "sDYsem2WwWHtRGj9": {
+                    "title": "Class Features"
+                },
+                "T6SDpQI1L8qivGUw": {
+                    "title": "Class Features"
+                },
+                "E698BngQ7tgxYG9T": {
+                    "title": "Class Features"
+                },
                 "bwCLOdauuzoHofil": {
                     "hint": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Warlock levels 8, 12, and 16."
                 },
@@ -3863,6 +4067,21 @@
             "name": "Wizard",
             "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbwzdWizard0000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWizard0000000]{Class Details}</em></p><h3>Becoming a Wizard …</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Wizard Traits table.</p></li><li><p>Gain the Wizard's level 1 features, which are listed in the Wizard Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the Hit Point Die from the Core Wizard Traits table.</p></li><li><p>Gain the Wizard's level 1 features, which are listed in the Wizard Features table. See the @UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{multiclassing rules} to determine your available spell slots.</p></li></ul>",
             "advancement": {
+                "2whBHO3s8fBYBEWi": {
+                    "title": "Class Features"
+                },
+                "JTCSb4dfm8Auy6WD": {
+                    "title": "Class Features"
+                },
+                "tQSiUAW1DhfY3Idi": {
+                    "title": "Class Features"
+                },
+                "rZqSZS149KxDBwjI": {
+                    "title": "Class Features"
+                },
+                "ssLPH7qn9DUncfJ1": {
+                    "title": "Class Features"
+                },
                 "EvuUhx2TrDAsAxgN": {
                     "title": "Prepared Spells"
                 },

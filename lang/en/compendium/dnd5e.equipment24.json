@@ -192,6 +192,7 @@
                 "Throw Acid": {
                     "name": "Throw Acid",
                     "target": "You can see",
+                    "targetAffects": "You can see",
                     "damageOnSave": "none"
                 }
             }
@@ -203,6 +204,7 @@
                 "1st and 2nd Command": {
                     "name": "1st and 2nd Command",
                     "target": "folded boat",
+                    "targetAffects": "folded boat",
                     "profiles": {
                         "First Command Word (Rowboat)": {
                             "name": "First Command Word (Rowboat)"
@@ -214,7 +216,8 @@
                 },
                 "3rd Command": {
                     "name": "3rd Command",
-                    "target": "unfolded Rowboat or Keelboat"
+                    "target": "unfolded Rowboat or Keelboat",
+                    "targetAffects": "unfolded Rowboat or Keelboat"
                 }
             }
         },
@@ -239,6 +242,7 @@
                 "Elemental Compulsion": {
                     "name": "Elemental Compulsion",
                     "target": "Elemental",
+                    "targetAffects": "Elemental",
                     "damageOnSave": "half"
                 }
             },
@@ -283,6 +287,7 @@
                     "condition": "when the specified creature type is damaged by this ammunition",
                     "activationCondition": "when the specified creature type is damaged by this ammunition",
                     "target": "specific creature type",
+                    "targetAffects": "specific creature type",
                     "damageOnSave": "half"
                 },
                 "Ammunition of Slaying": {
@@ -565,7 +570,8 @@
                     "condition": "an attacker makes a ranged attack roll against a target within 5 feet of you",
                     "activationCondition": "an attacker makes a ranged attack roll against a target within 5 feet of you",
                     "chatFlavor": "You become the target of the ranged attack.",
-                    "target": "attack roll made against target"
+                    "target": "attack roll made against target",
+                    "targetAffects": "attack roll made against target"
                 }
             },
             "effects": {
@@ -616,7 +622,8 @@
                     "condition": "Upon discovering the bag.",
                     "activationCondition": "Upon discovering the bag.",
                     "chatFlavor": "3d4 dry beans found in bag.",
-                    "target": "Held Bag of Beans"
+                    "target": "Held Bag of Beans",
+                    "targetAffects": "Held Bag of Beans"
                 },
                 "Dump Beans": {
                     "name": "Dump Beans",
@@ -628,7 +635,8 @@
                     "name": "Plant Bean",
                     "condition": "Object interaction",
                     "activationCondition": "Object interaction",
-                    "target": "Dirt or sand"
+                    "target": "Dirt or sand",
+                    "targetAffects": "Dirt or sand"
                 }
             }
         },
@@ -851,7 +859,8 @@
             "description": "<div><p><em>Wondrous Item, Rare</em></p></div><p>While this bowl is filled with water and you are within 5 feet of it, you can take a Magic action to summon a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmWaterElemental]{Water Elemental}</strong>. The elemental appears in an unoccupied space as close to the bowl as possible, understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative count. The elemental disappears after 1 hour, when it dies, or when you dismiss it as a Bonus Action. The bowl can't be used this way again until the next dawn.</p><p>The bowl is about 1 foot in diameter and half as deep. It holds about 3 gallons.</p>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space as close to the bowl as possible"
+                    "target": "unoccupied space as close to the bowl as possible",
+                    "targetAffects": "unoccupied space as close to the bowl as possible"
                 }
             }
         },
@@ -883,7 +892,8 @@
             "activities": {
                 "Summon Warriors": {
                     "name": "Summon Warriors",
-                    "target": "unoccupied spaces"
+                    "target": "unoccupied spaces",
+                    "targetAffects": "unoccupied spaces"
                 }
             },
             "effects": {
@@ -898,7 +908,8 @@
             "description": "<div><p><em>Wondrous Item, Rare</em></p></div><p>While you are within 5 feet of this brazier, you can take a Magic action to summon a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmFireElemental0]{Fire Elemental}</strong>. The elemental appears in an unoccupied space as close to the brazier as possible, understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative count. The elemental disappears after 1 hour, when it dies, or when you dismiss it as a Bonus Action. The brazier can't be used this way again until the next dawn.</p>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space as close to the brazier as possible"
+                    "target": "unoccupied space as close to the brazier as possible",
+                    "targetAffects": "unoccupied space as close to the brazier as possible"
                 }
             }
         },
@@ -922,7 +933,8 @@
             "description": "<p><em>See @UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurine of Wondrous Power}</em></p><p>This bronze statuette is of a griffon rampant. It can become a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmGriffon0000000]{Griffon}</strong> for up to 6 hours. Once it has been used, it can't be used again until 5 days have passed.</p><section class=\"secret\" id=\"secret-CyXRwZfsh4tOiRUf\"><p><strong>Foundry Note</strong></p><p>This item's limited uses represent the 5 days required before the figurine can be used again.</p></section>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -932,7 +944,8 @@
             "activities": {
                 "Summon Warriors": {
                     "name": "Summon Warriors",
-                    "target": "unoccupied spaces"
+                    "target": "unoccupied spaces",
+                    "targetAffects": "unoccupied spaces"
                 }
             },
             "effects": {
@@ -962,6 +975,7 @@
                 "Send Alone or Recall": {
                     "name": "Send Alone or Recall",
                     "target": "the Broom of Flying",
+                    "targetAffects": "the Broom of Flying",
                     "range": "a familiar destination you have named"
                 }
             },
@@ -1055,19 +1069,23 @@
             "activities": {
                 "Activate (3 by 5 ft.)": {
                     "name": "Activate (3 by 5 ft.)",
-                    "target": "The Carpet of Flying"
+                    "target": "The Carpet of Flying",
+                    "targetAffects": "The Carpet of Flying"
                 },
                 "Activate (4 by 6 ft.)": {
                     "name": "Activate (4 by 6 ft.)",
-                    "target": "The Carpet of Flying"
+                    "target": "The Carpet of Flying",
+                    "targetAffects": "The Carpet of Flying"
                 },
                 "Activate (5 by 7 ft.)": {
                     "name": "Activate (5 by 7 ft.)",
-                    "target": "The Carpet of Flying"
+                    "target": "The Carpet of Flying",
+                    "targetAffects": "The Carpet of Flying"
                 },
                 "Activate (6 by 9 ft.)": {
                     "name": "Activate (6 by 9 ft.)",
-                    "target": "The Carpet of Flying"
+                    "target": "The Carpet of Flying",
+                    "targetAffects": "The Carpet of Flying"
                 }
             }
         },
@@ -1093,7 +1111,8 @@
             "description": "<div><p><em>Wondrous Item, Rare</em></p></div><p>While gently swinging this censer, you can take a Magic action to summon an <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmAirElemental00]{Air Elemental}</strong>. The elemental appears in an unoccupied space as close to the censer as possible, understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative count. The elemental disappears after 1 hour, when it dies, or when you dismiss it as a Bonus Action. The censer can't be used this way again until the next dawn.</p>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space as close to the brazier as possible"
+                    "target": "unoccupied space as close to the brazier as possible",
+                    "targetAffects": "unoccupied space as close to the brazier as possible"
                 }
             }
         },
@@ -1106,7 +1125,8 @@
             "activities": {
                 "Wrap Chain Check": {
                     "name": "Wrap Chain Check",
-                    "target": "Has the Grappled, Incapacitated, or Restrained condition"
+                    "target": "Has the Grappled, Incapacitated, or Restrained condition",
+                    "targetAffects": "Has the Grappled, Incapacitated, or Restrained condition"
                 },
                 "Escape Check": {
                     "name": "Escape Check"
@@ -1203,7 +1223,9 @@
                     "name": "Grip Edges",
                     "condition": "in an area of Dim Light or Darkness",
                     "activationCondition": "in an area of Dim Light or Darkness",
-                    "target": "edges of the cloak"
+                    "duration": "fail to grip the cloak’s edges while flying in this way, or if you are no longer in Dim Light or Darkness",
+                    "target": "edges of the cloak",
+                    "targetAffects": "edges of the cloak"
                 },
                 "cast": {
                     "condition": "in an area of Dim Light or Darkness",
@@ -1275,7 +1297,8 @@
                 "Card Effect: Start": {
                     "name": "Card Effect: Start",
                     "condition": "The next time you enter combat against one or more Hostile creatures",
-                    "activationCondition": "The next time you enter combat against one or more Hostile creatures"
+                    "activationCondition": "The next time you enter combat against one or more Hostile creatures",
+                    "duration": "length of that combat"
                 },
                 "Card Effect: Resolve": {
                     "name": "Card Effect: Resolve",
@@ -1366,7 +1389,8 @@
             "activities": {
                 "Coat Blade with Poison": {
                     "name": "Coat Blade with Poison",
-                    "target": "The Dagger of Venom"
+                    "target": "The Dagger of Venom",
+                    "targetAffects": "The Dagger of Venom"
                 },
                 "Poison Save": {
                     "name": "Poison Save",
@@ -1388,13 +1412,15 @@
             "description": "<div><p><em>Weapon (@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Greatsword}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Longsword}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepRapier0000]{Rapier}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Scimitar}, or @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Shortsword}), Very Rare (Requires Attunement)</em></p></div><p>You can take a Bonus Action to toss this magic weapon into the air. When you do so, the weapon begins to hover, flies up to 30 feet, and attacks one creature of your choice within 5 feet of itself. The weapon uses your attack roll and adds your ability modifier to damage rolls.</p><p>While the weapon hovers, you can take a Bonus Action to cause it to fly up to 30 feet to another spot within 30 feet of you. As part of the same Bonus Action, you can cause the weapon to attack one creature within 5 feet of the weapon.</p><p>After the hovering weapon attacks for the fourth time, it flies back to you and tries to return to your hand. If you have no hand free, the weapon falls to the ground in your space. If the weapon has no unobstructed path to you, it moves as close to you as it can and then falls to the ground. It also ceases to hover if you grasp it or are more than 30 feet away from it.</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
             "activities": {
                 "Activate Sword: Stength": {
-                    "name": "Activate Sword: Stength"
+                    "name": "Activate Sword: Stength",
+                    "duration": "Until the sword has made four attacks while hovering"
                 },
                 "Dancing Sword": {
                     "name": "Dancing Sword"
                 },
                 "Activate Sword: Dexterity": {
-                    "name": "Activate Sword: Dexterity"
+                    "name": "Activate Sword: Dexterity",
+                    "duration": "Until the sword has made four attacks while hovering"
                 }
             },
             "effects": {
@@ -1413,17 +1439,20 @@
                 "Splash": {
                     "name": "Splash",
                     "chatFlavor": "1 gallon of water",
-                    "target": "The Decanter of Endless Water"
+                    "target": "The Decanter of Endless Water",
+                    "targetAffects": "The Decanter of Endless Water"
                 },
                 "Fountain": {
                     "name": "Fountain",
                     "chatFlavor": "5 gallon of water",
-                    "target": "The Decanter of Endless Water"
+                    "target": "The Decanter of Endless Water",
+                    "targetAffects": "The Decanter of Endless Water"
                 },
                 "Geyser": {
                     "name": "Geyser",
                     "chatFlavor": "30 gallons; save vs &Reference[prone]",
                     "target": "One creature or object of your choice in the Line",
+                    "targetAffects": "One creature or object of your choice in the Line",
                     "damageOnSave": "none"
                 }
             }
@@ -1435,7 +1464,8 @@
                 "Count Number of Cards": {
                     "name": "Count Number of Cards",
                     "chatFlavor": "You find the deck missing some cards.",
-                    "target": "The Deck of Illusions"
+                    "target": "The Deck of Illusions",
+                    "targetAffects": "The Deck of Illusions"
                 },
                 "Draw Card": {
                     "name": "Draw Card"
@@ -1503,14 +1533,16 @@
             "activities": {
                 "Place Shackles": {
                     "name": "Place Shackles",
-                    "target": "Small to Large creature with the Incapacitated condition"
+                    "target": "Small to Large creature with the Incapacitated condition",
+                    "targetAffects": "Small to Large creature with the Incapacitated condition"
                 },
                 "Attempt Escape": {
                     "name": "Attempt Escape",
                     "condition": "is bound by Dimensional Shackles",
                     "activationCondition": "is bound by Dimensional Shackles",
                     "chatFlavor": "Can be attempted once every 30 days",
-                    "target": "Dimensional Shackles binding self"
+                    "target": "Dimensional Shackles binding self",
+                    "targetAffects": "Dimensional Shackles binding self"
                 }
             },
             "effects": {
@@ -1577,7 +1609,8 @@
                 },
                 "Call Dragons": {
                     "name": "Call Dragons",
-                    "target": "Chromatic Dragons"
+                    "target": "Chromatic Dragons",
+                    "targetAffects": "Chromatic Dragons"
                 }
             },
             "effects": {
@@ -1721,6 +1754,7 @@
             "activities": {
                 "Utilize": {
                     "name": "Utilize",
+                    "duration": "up to 2d4 minutes",
                     "roll": "Duration (Minutes)"
                 }
             },
@@ -1740,11 +1774,13 @@
                 },
                 "Sprinkle over Water": {
                     "name": "Sprinkle over Water",
-                    "target": "water"
+                    "target": "water",
+                    "targetAffects": "water"
                 },
                 "Sprinkle on Elemental": {
                     "name": "Sprinkle on Elemental",
                     "target": "Elemental composed mostly of water",
+                    "targetAffects": "Elemental composed mostly of water",
                     "damageOnSave": "half"
                 }
             }
@@ -1804,6 +1840,7 @@
                 "Elemental Compulsion": {
                     "name": "Elemental Compulsion",
                     "target": "Elemental",
+                    "targetAffects": "Elemental",
                     "damageOnSave": "half"
                 }
             },
@@ -1821,7 +1858,8 @@
             "description": "<p><em>See @UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurine of Wondrous Power}</em></p><p>This ebony statuette, carved in the likeness of a horsefly, can become a <strong>@UUID[Compendium.dnd5e.actors24.Actor.dmgGiantFly00000]{Giant Fly}</strong> for up to 12 hours and can be ridden as a mount. Once it has been used, it can't be used again until 2 days have passed.</p><section class=\"secret\" id=\"secret-50TFh1zOfnv1SBKO\"><p><strong>Foundry Note</strong></p><p>This item's limited uses represent the 2 days required before the figurine can be used again.</p></section>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -1839,16 +1877,19 @@
                 },
                 "2—9: Obeys Commands": {
                     "name": "2—9: Obeys Commands",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 },
                 "10: Casts Wish": {
                     "name": "10: Casts Wish",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 },
                 "1: Attacks You": {
                     "name": "1: Attacks You",
                     "chatFlavor": "A Hostile @UUID[Compendium.dnd5e.actors24.Actor.LTomFUTBrkRi0Pj5]{Efreeti} appears",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -1906,19 +1947,23 @@
             "activities": {
                 "Blue Sapphire": {
                     "name": "Blue Sapphire",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 },
                 "Emerald": {
                     "name": "Emerald",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 },
                 "Red Corundum": {
                     "name": "Red Corundum",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 },
                 "Yellow Diamond": {
                     "name": "Yellow Diamond",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 }
             }
         },
@@ -1928,7 +1973,8 @@
             "activities": {
                 "Utilize": {
                     "name": "Utilize",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 }
             }
         },
@@ -1938,7 +1984,8 @@
             "activities": {
                 "Utilize": {
                     "name": "Utilize",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 }
             }
         },
@@ -1948,7 +1995,8 @@
             "activities": {
                 "Utilize": {
                     "name": "Utilize",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 }
             }
         },
@@ -1958,7 +2006,8 @@
             "activities": {
                 "Utilize": {
                     "name": "Utilize",
-                    "target": "unoccupied space as close to the broken gem as possible"
+                    "target": "unoccupied space as close to the broken gem as possible",
+                    "targetAffects": "unoccupied space as close to the broken gem as possible"
                 }
             }
         },
@@ -1996,12 +2045,14 @@
                 "Arrow of Transport": {
                     "name": "Arrow of Transport",
                     "chatFlavor": "Willing target teleported to within 10 feet of you",
-                    "target": "Medium or smaller willing creature or object"
+                    "target": "Medium or smaller willing creature or object",
+                    "targetAffects": "Medium or smaller willing creature or object"
                 },
                 "Energy Ladder": {
                     "name": "Energy Ladder",
                     "chatFlavor": "Creates a magical ladder 60 feet high",
-                    "target": "a wall"
+                    "target": "a wall",
+                    "targetAffects": "a wall"
                 },
                 "Energy Bow": {
                     "name": "Energy Bow"
@@ -2145,7 +2196,8 @@
                     "name": "Card Effect",
                     "condition": "Card's effect occurs upon draw or at any other time before you die",
                     "activationCondition": "Card's effect occurs upon draw or at any other time before you die",
-                    "target": "One event that has occured"
+                    "target": "One event that has occured",
+                    "targetAffects": "One event that has occured"
                 }
             }
         },
@@ -2173,7 +2225,8 @@
             "description": "<p><em>Wondrous Item, Rare, See: @UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Feather Token}</em></p><p>You can take a Magic action to toss the token 5 feet into the air. The token disappears and an enormous, multicolored bird takes its place. The bird has the statistics of a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmRoc00000000000]{Roc}</strong>, but it can't attack. It obeys your simple commands and can carry up to 500 pounds while flying at its maximum speed (16 miles per hour for a maximum of 144 miles per day, with a 1-hour rest for every 3 hours of flying) or 1,000 pounds at half that speed. The bird disappears after flying its maximum distance for a day or if it drops to 0 Hit Points. You can dismiss the bird as a Magic action.</p>",
             "activities": {
                 "Use": {
-                    "name": "Use"
+                    "name": "Use",
+                    "duration": "The bird disappears after flying its maximum distance for a day or if it drops to 0 Hit Points. You can dismiss the bird as a Magic action."
                 }
             }
         },
@@ -2198,7 +2251,8 @@
             "activities": {
                 "Use": {
                     "name": "Use",
-                    "target": "body of water at least 60 feet in diameter"
+                    "target": "body of water at least 60 feet in diameter",
+                    "targetAffects": "body of water at least 60 feet in diameter"
                 }
             }
         },
@@ -2208,7 +2262,8 @@
             "activities": {
                 "Use": {
                     "name": "Use",
-                    "target": "unoccupied space on the ground"
+                    "target": "unoccupied space on the ground",
+                    "targetAffects": "unoccupied space on the ground"
                 }
             }
         },
@@ -2236,6 +2291,7 @@
                 "Elemental Compulsion": {
                     "name": "Elemental Compulsion",
                     "target": "Elemental",
+                    "targetAffects": "Elemental",
                     "damageOnSave": "half"
                 }
             },
@@ -2300,7 +2356,8 @@
                 "Card Effect": {
                     "name": "Card Effect",
                     "condition": "Card's effect occurs immediately upon draw",
-                    "activationCondition": "Card's effect occurs immediately upon draw"
+                    "activationCondition": "Card's effect occurs immediately upon draw",
+                    "duration": "Until either you or the devil dies"
                 }
             },
             "effects": {
@@ -2532,11 +2589,13 @@
             "activities": {
                 "Use First Lion": {
                     "name": "Use First Lion",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 },
                 "Use Second Lion": {
                     "name": "Use Second Lion",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -2555,7 +2614,8 @@
             "activities": {
                 "Pull and Throw": {
                     "name": "Pull and Throw",
-                    "chatFlavor": "Transformed creature determined by GM or table roll"
+                    "chatFlavor": "Transformed creature determined by GM or table roll",
+                    "duration": "Until the next dawn or when creature is reduced to 0 Hit Points."
                 }
             }
         },
@@ -2589,6 +2649,7 @@
                     "name": "Hurl Hammer",
                     "chatFlavor": "On Hit: [[/save ability=con dc=17]] vs Stunned",
                     "target": "Excluding self",
+                    "targetAffects": "Excluding self",
                     "range": "long range of 60 feet"
                 },
                 "Giants' Bane (On Crit)": {
@@ -2653,7 +2714,8 @@
             "activities": {
                 "Stabilize": {
                     "name": "Stabilize",
-                    "target": "Unconscious"
+                    "target": "Unconscious",
+                    "targetAffects": "Unconscious"
                 }
             }
         },
@@ -2666,7 +2728,8 @@
             "activities": {
                 "Diamond Light": {
                     "name": "Diamond Light",
-                    "target": "Undead"
+                    "target": "Undead",
+                    "targetAffects": "Undead"
                 },
                 "Fire Opal Flames": {
                     "name": "Fire Opal Flames"
@@ -2799,7 +2862,8 @@
             "activities": {
                 "Summon Warriors": {
                     "name": "Summon Warriors",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             },
             "effects": {
@@ -2878,11 +2942,13 @@
             "activities": {
                 "Grow Tower": {
                     "name": "Grow Tower",
-                    "target": "The adamantine"
+                    "target": "The adamantine",
+                    "targetAffects": "The adamantine"
                 },
                 "Open Fortress Door": {
                     "name": "Open Fortress Door",
-                    "target": "The tower's door"
+                    "target": "The tower's door",
+                    "targetAffects": "The tower's door"
                 }
             }
         },
@@ -3040,7 +3106,8 @@
             "activities": {
                 "Throw Bands": {
                     "name": "Throw Bands",
-                    "target": "Huge or smaller you can see"
+                    "target": "Huge or smaller you can see",
+                    "targetAffects": "Huge or smaller you can see"
                 },
                 "Break Check": {
                     "name": "Break Check"
@@ -3074,7 +3141,8 @@
             "activities": {
                 "Summon Warriors": {
                     "name": "Summon Warriors",
-                    "target": "unoccupied spaces"
+                    "target": "unoccupied spaces",
+                    "targetAffects": "unoccupied spaces"
                 }
             },
             "effects": {
@@ -3099,20 +3167,27 @@
             "activities": {
                 "Goat of Terror": {
                     "name": "Goat of Terror",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 },
                 "Goat of Traveling": {
                     "name": "Goat of Traveling",
-                    "target": "unoccupied space"
+                    "duration": "24 hours of use (non-contiguous)",
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 },
                 "Revert or Recall Goat of Traveling": {
                     "name": "Revert or Recall Goat of Traveling",
                     "chatFlavor": "Each hour or portion thereof it spends in goat form costs 1 charge.",
-                    "target": "unoccupied space"
+                    "duration": "24 hours of use (non-contiguous)",
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 },
                 "Goat of Travail": {
                     "name": "Goat of Travail",
-                    "target": "unoccupied space"
+                    "duration": "24 hours of use (non-contiguous)",
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -3396,6 +3471,7 @@
                 },
                 "save": {
                     "target": "Fiend or Undead",
+                    "targetAffects": "Fiend or Undead",
                     "damageOnSave": "none"
                 }
             },
@@ -3455,7 +3531,8 @@
             "activities": {
                 "Bind": {
                     "name": "Bind",
-                    "target": "Grappled, Incapacitated, or Restrained"
+                    "target": "Grappled, Incapacitated, or Restrained",
+                    "targetAffects": "Grappled, Incapacitated, or Restrained"
                 },
                 "Escape Check": {
                     "name": "Escape Check"
@@ -3556,7 +3633,8 @@
             "description": "<p><em>See @UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurine of Wondrous Power}</em></p><p>This marble statuette resembles a trumpeting elephant. It can become an <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{Elephant}</strong> for up to 24 hours. Once it has been used, it can't be used again until 7 days have passed.</p><section class=\"secret\" id=\"secret-RHHx3aKcpKsHN2aK\"><p><strong>Foundry Note</strong></p><p>This item's limited uses represent the 7 days required before the figurine can be used again.</p></section>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -3657,6 +3735,7 @@
                     "condition": "when determining the number of cards in this Deck",
                     "activationCondition": "when determining the number of cards in this Deck",
                     "target": "Mysterious Deck",
+                    "targetAffects": "Mysterious Deck",
                     "roll": "Deck Size"
                 },
                 "Draw Cards": {
@@ -3787,7 +3866,8 @@
             "activities": {
                 "summon": {
                     "chatFlavor": "[[/r 1d10cs1]]{10 percent chance} of ignoring your orders.",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -3857,7 +3937,8 @@
             "description": "<p><em>See @UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurine of Wondrous Power}</em></p><p>This onyx statuette of a dog can become a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastiff}</strong> for up to 6 hours. The mastiff has an Intelligence of 8 and can speak Common. It also has Blindsight with a range of 60 feet. Once it has been used, it can't be used again until 7 days have passed.</p><section class=\"secret\" id=\"secret-61PsF1VxjiD2gq06\"><p><strong>Foundry Note</strong></p><p>This item's limited uses represent the 7 days required before the figurine can be used again.</p></section>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             },
             "effects": {
@@ -4189,7 +4270,8 @@
             "activities": {
                 "Call Swarm of Rats": {
                     "name": "Call Swarm of Rats",
-                    "target": "rats"
+                    "target": "rats",
+                    "targetAffects": "rats"
                 },
                 "Sway Rats": {
                     "name": "Sway Rats",
@@ -4211,6 +4293,9 @@
             "name": "Plate Armor of Etherealness",
             "description": "<p><em>Armor (@UUID[Compendium.dnd5e.equipment24.Item.phbarmHalfPlateA]{Half Plate Armor} or @UUID[Compendium.dnd5e.equipment24.Item.phbarmPlateArmor]{Plate Armor}), Legendary (Requires Attunement)</em></p><p>While you're wearing this armor, you can take a Magic action and use a command word to gain the effect of the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplEtherealne]{Etherealness}</em> spell. The spell ends immediately if you remove the armor or take a Magic action to repeat the command word. This property of the armor can't be used again until the next dawn.</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
             "activities": {
+                "cast": {
+                    "duration": "8 hours or if you remove the armor or take a Magic action to repeat the command word."
+                },
                 "Plate Armor of Etherealness": {
                     "name": "Plate Armor of Etherealness"
                 }
@@ -4987,6 +5072,7 @@
             "activities": {
                 "save": {
                     "target": "can see you",
+                    "targetAffects": "can see you",
                     "damageOnSave": "half"
                 },
                 "Display Dazzling Hues": {
@@ -5103,6 +5189,7 @@
                 "Terrify": {
                     "name": "Terrify",
                     "target": "you can see",
+                    "targetAffects": "you can see",
                     "damageOnSave": "none"
                 },
                 "Button 2 Versatile Attack": {
@@ -5143,7 +5230,8 @@
             "activities": {
                 "Transport to Demiplane": {
                     "name": "Transport to Demiplane",
-                    "target": "you can see"
+                    "target": "you can see",
+                    "targetAffects": "you can see"
                 }
             }
         },
@@ -5154,7 +5242,8 @@
                 "Card Effect": {
                     "name": "Card Effect",
                     "condition": "Card's effect occurs immediately upon draw",
-                    "activationCondition": "Card's effect occurs immediately upon draw"
+                    "activationCondition": "Card's effect occurs immediately upon draw",
+                    "duration": "a Wish spell or divine intervention can end the hostility"
                 }
             },
             "effects": {
@@ -5241,7 +5330,8 @@
             "activities": {
                 "Pull and Throw": {
                     "name": "Pull and Throw",
-                    "chatFlavor": "Transformed creature determined by GM or table roll"
+                    "chatFlavor": "Transformed creature determined by GM or table roll",
+                    "duration": "Until the next dawn or when creature is reduced to 0 Hit Points."
                 }
             }
         },
@@ -5345,7 +5435,8 @@
             "description": "<p><em>See @UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurine of Wondrous Power}</em></p><p>This serpentine statuette of an owl can become a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmGiantOwl000000]{Giant Owl}</strong> for up to 8 hours. The owl can communicate telepathically with you at any range if you and it are on the same plane of existence. Once it has been used, it can't be used again until 2 days have passed.</p><section class=\"secret\" id=\"secret-lvDPI4uyHQj4dE5a\"><p><strong>Foundry Note</strong></p><p>This item's limited uses represent the 2 days required before the figurine can be used again.</p></section>",
             "activities": {
                 "summon": {
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -5438,7 +5529,8 @@
             "activities": {
                 "Summon Warriors": {
                     "name": "Summon Warriors",
-                    "target": "unoccupied spaces"
+                    "target": "unoccupied spaces",
+                    "targetAffects": "unoccupied spaces"
                 }
             },
             "effects": {
@@ -5454,7 +5546,8 @@
             "activities": {
                 "cast": {
                     "chatFlavor": "Can target only the Silver Raven",
-                    "target": "The Silver Raven in raven form"
+                    "target": "The Silver Raven in raven form",
+                    "targetAffects": "The Silver Raven in raven form"
                 }
             }
         },
@@ -5465,7 +5558,9 @@
                 "Card Effect": {
                     "name": "Card Effect",
                     "chatFlavor": "Card's effect occurs immediately upon draw",
-                    "target": "nearest unoccupied space"
+                    "duration": "until the avatar drops to 0 Hit Points or you die",
+                    "target": "nearest unoccupied space",
+                    "targetAffects": "nearest unoccupied space"
                 }
             }
         },
@@ -5728,7 +5823,8 @@
             "activities": {
                 "Transform into Snake": {
                     "name": "Transform into Snake",
-                    "target": "Unoccupied"
+                    "target": "Unoccupied",
+                    "targetAffects": "Unoccupied"
                 }
             }
         },
@@ -5977,7 +6073,8 @@
                     "name": "Card Effect",
                     "condition": "Card's effect occurs immediately upon draw",
                     "activationCondition": "Card's effect occurs immediately upon draw",
-                    "target": "all magic items you wear or carry"
+                    "target": "all magic items you wear or carry",
+                    "targetAffects": "all magic items you wear or carry"
                 }
             }
         },
@@ -5987,7 +6084,8 @@
             "activities": {
                 "Pull and Throw": {
                     "name": "Pull and Throw",
-                    "chatFlavor": "Transformed creature determined by GM or table roll"
+                    "chatFlavor": "Transformed creature determined by GM or table roll",
+                    "duration": "Until the next dawn or when creature is reduced to 0 Hit Points."
                 }
             }
         },
@@ -6356,7 +6454,8 @@
             "activities": {
                 "Detect Secret Door/Trap": {
                     "name": "Detect Secret Door/Trap",
-                    "target": "secret doors/traps"
+                    "target": "secret doors/traps",
+                    "targetAffects": "secret doors/traps"
                 }
             }
         },
@@ -6436,6 +6535,7 @@
                 "Elemental Compulsion": {
                     "name": "Elemental Compulsion",
                     "target": "Elemental",
+                    "targetAffects": "Elemental",
                     "damageOnSave": "half"
                 }
             },

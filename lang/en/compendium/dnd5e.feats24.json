@@ -148,7 +148,8 @@
                     "name": "Teleport",
                     "condition": "Immediately after you take the Attack action",
                     "activationCondition": "Immediately after you take the Attack action",
-                    "target": "Unocuppied space"
+                    "target": "Unocuppied space",
+                    "targetAffects": "Unocuppied space"
                 }
             }
         },

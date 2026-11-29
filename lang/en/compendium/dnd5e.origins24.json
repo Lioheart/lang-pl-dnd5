@@ -227,7 +227,8 @@
             "activities": {
                 "Cloud's Jaunt": {
                     "name": "Cloud's Jaunt",
-                    "target": "Unoccupied space"
+                    "target": "Unoccupied space",
+                    "targetAffects": "Unoccupied space"
                 }
             }
         },

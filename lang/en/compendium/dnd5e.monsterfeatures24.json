@@ -200,7 +200,8 @@
             "description": "<p>The [[lookup @name]]{monster} magically animates up to two trees it can see within [[lookup @range.value activity=EceTNjzjKWdrMNAy]] feet of itself. Each tree uses the <strong>Treant</strong> stat block, except it has Intelligence and Charisma scores of 1, it can't speak, and it lacks this action. The tree takes its turn immediately after the treant on the same initiative count, and it obeys the treant. A tree remains animate for 1 day or until it dies, the treant dies, or it is more than 120 feet from the treant. The tree then takes root if possible.</p>",
             "activities": {
                 "summon": {
-                    "target": "Trees it can see within range"
+                    "target": "Trees it can see within range",
+                    "targetAffects": "Trees it can see within range"
                 }
             },
             "effects": {
@@ -216,6 +217,7 @@
             "activities": {
                 "save": {
                     "target": "nonmagical metal",
+                    "targetAffects": "nonmagical metal",
                     "damageOnSave": "half"
                 }
             },
@@ -232,7 +234,8 @@
             "activities": {
                 "Expend Use": {
                     "name": "Expend Use",
-                    "target": "target is visible"
+                    "target": "target is visible",
+                    "targetAffects": "target is visible"
                 }
             }
         },
@@ -246,7 +249,8 @@
             "activities": {
                 "Expend Use": {
                     "name": "Expend Use",
-                    "target": "unoccupied space"
+                    "target": "unoccupied space",
+                    "targetAffects": "unoccupied space"
                 }
             }
         },
@@ -258,7 +262,8 @@
                     "name": "Detach Attempt",
                     "condition": "Action taken by the target or creature within range of it",
                     "activationCondition": "Action taken by the target or creature within range of it",
-                    "target": "attached target"
+                    "target": "attached target",
+                    "targetAffects": "attached target"
                 }
             },
             "effects": {
@@ -311,7 +316,9 @@
             "description": "<p><em>Charisma Saving Throw:</em> DC [[lookup @save.dc.value activity=kWKwiAYgyeKBLMNJ]], one creature the [[lookup @name lowercase]]{monster} can see within [[lookup @range.value activity=kWKwiAYgyeKBLMNJ]] feet.</p><p><em>Failure:</em> [[/damage average]] damage, and the target has the &amp;Reference[Incapacitated apply=false] condition and is transported to a harmless demiplane until the start of the [[lookup @name lowercase]]{monster}'s next turn, at which point it re­appears in an unoccupied space of the [[lookup @name lowercase]]{monster}'s choice within [[lookup @range.value activity=kWKwiAYgyeKBLMNJ]] feet of the [[lookup @name lowercase]]{monster}.</p><p><em>Failure or Success:</em> The [[lookup @name lowercase]]{monster} can't take this action again [[lookup @duration.special activity=kWKwiAYgyeKBLMNJ]].</p>",
             "activities": {
                 "save": {
+                    "duration": "until the start of its next turn",
                     "target": "target is visible",
+                    "targetAffects": "target is visible",
                     "damageOnSave": "none"
                 }
             },
@@ -329,7 +336,8 @@
                 "damage": {
                     "condition": "start of each of its turns",
                     "activationCondition": "start of each of its turns",
-                    "target": "it is grappling or any creature grappling it"
+                    "target": "it is grappling or any creature grappling it",
+                    "targetAffects": "it is grappling or any creature grappling it"
                 }
             }
         },
@@ -389,7 +397,8 @@
                     "name": "Calm Check",
                     "condition": "Action taken by creature's creator",
                     "activationCondition": "Action taken by creature's creator",
-                    "target": "this creature"
+                    "target": "this creature",
+                    "targetAffects": "this creature"
                 }
             },
             "effects": {
@@ -684,7 +693,8 @@
         },
         "Commanding Presence": {
             "name": "Commanding Presence",
-            "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Command}</em> (level 2 version). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>"
+            "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Command}</em> (level 2 version). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+            "chat": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses Spellcasting to cast <em>Command</em> (level 2 version). The [[lookup @name lowercase]]{monster} can’t take this action again until the start of its next turn.</p>"
         },
         "Compression": {
             "name": "Compression",
@@ -722,6 +732,7 @@
             "activities": {
                 "save": {
                     "target": "Large or smaller",
+                    "targetAffects": "Large or smaller",
                     "damageOnSave": "none"
                 },
                 "Escape Check": {
@@ -742,6 +753,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "one living creature",
+                    "targetAffects": "one living creature",
                     "damageOnSave": "none"
                 },
                 "Wisp: Healing": {
@@ -762,6 +774,7 @@
                 "Intelligence Saving Throw": {
                     "name": "Intelligence Saving Throw",
                     "target": "that is Charmed or Grappled",
+                    "targetAffects": "that is Charmed or Grappled",
                     "damageOnSave": "half"
                 }
             }
@@ -861,6 +874,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "in the creature's destination space",
+                    "targetAffects": "in the creature's destination space",
                     "damageOnSave": "half"
                 }
             },
@@ -890,6 +904,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "one Frightened creature",
+                    "targetAffects": "one Frightened creature",
                     "damageOnSave": "none"
                 }
             }
@@ -957,6 +972,7 @@
                 "Expend Use": {
                     "name": "Expend Use",
                     "target": "that isn’t being worn or carried",
+                    "targetAffects": "that isn’t being worn or carried",
                     "range": "touches a nonmagical metal object"
                 }
             }
@@ -1052,6 +1068,7 @@
                     "name": "Save",
                     "chatFlavor": "Failure or Success: The target’s HP max. decreases by an amount equal to the damage taken.",
                     "target": "Charmed by the creature",
+                    "targetAffects": "Charmed by the creature",
                     "damageOnSave": "half"
                 }
             }
@@ -1236,6 +1253,7 @@
             "activities": {
                 "save": {
                     "target": "any enemy that starts its turn in the aura",
+                    "targetAffects": "any enemy that starts its turn in the aura",
                     "damageOnSave": "none"
                 }
             },
@@ -1337,6 +1355,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "Large creature",
+                    "targetAffects": "Large creature",
                     "range": "that isn’t in the air",
                     "damageOnSave": "half"
                 }
@@ -1471,7 +1490,8 @@
                 },
                 "Moving Attack": {
                     "name": "Moving Attack",
-                    "target": "Medium or smaller"
+                    "target": "Medium or smaller",
+                    "targetAffects": "Medium or smaller"
                 }
             },
             "effects": {
@@ -1778,7 +1798,8 @@
             "activities": {
                 "Expend Use": {
                     "name": "Expend Use",
-                    "target": "ferrous metal"
+                    "target": "ferrous metal",
+                    "targetAffects": "ferrous metal"
                 }
             }
         },
@@ -1914,6 +1935,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "Humanoid and Giant",
+                    "targetAffects": "Humanoid and Giant",
                     "damageOnSave": "none"
                 }
             },
@@ -2088,7 +2110,8 @@
             "requirements": "Requires Soul Bag",
             "activities": {
                 "cast": {
-                    "target": "on the Material Plane"
+                    "target": "on the Material Plane",
+                    "targetAffects": "on the Material Plane"
                 }
             }
         },
@@ -2294,6 +2317,7 @@
                 "Second Save": {
                     "name": "Second Save",
                     "target": "Restrained creature",
+                    "targetAffects": "Restrained creature",
                     "damageOnSave": "none"
                 }
             },
@@ -2367,6 +2391,7 @@
             "activities": {
                 "save": {
                     "target": "Humanioid",
+                    "targetAffects": "Humanioid",
                     "damageOnSave": "none"
                 }
             },
@@ -2426,7 +2451,8 @@
             "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} has at least one creature Charmed or Grappled, it uses Consume Memories and regains [[/healing average]].</p>",
             "activities": {
                 "heal": {
-                    "target": "one creature Charmed or Grappled"
+                    "target": "one creature Charmed or Grappled",
+                    "targetAffects": "one creature Charmed or Grappled"
                 }
             }
         },
@@ -2437,6 +2463,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "Grappled creature",
+                    "targetAffects": "Grappled creature",
                     "damageOnSave": "half"
                 }
             }
@@ -2447,7 +2474,8 @@
             "activities": {
                 "Expend Use": {
                     "name": "Expend Use",
-                    "target": "within 10 feet of the triggering creature"
+                    "target": "within 10 feet of the triggering creature",
+                    "targetAffects": "within 10 feet of the triggering creature"
                 }
             }
         },
@@ -2458,6 +2486,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "one Medium or smaller creature",
+                    "targetAffects": "one Medium or smaller creature",
                     "damageOnSave": "none"
                 },
                 "Escape Check": {
@@ -2502,7 +2531,8 @@
             "description": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. If the target is a [[lookup @target.affects.special activity=z58sUDUmqxECJgT3]] creature, it has the &amp;Reference[Prone apply=false] condition.</p>",
             "activities": {
                 "attack": {
-                    "target": "Medium or smaller"
+                    "target": "Medium or smaller",
+                    "targetAffects": "Medium or smaller"
                 }
             },
             "effects": {
@@ -2541,7 +2571,8 @@
                     "name": "Expend Use",
                     "condition": "A creature the goblin can see makes an attack roll against it.",
                     "activationCondition": "A creature the goblin can see makes an attack roll against it.",
-                    "target": "a Small or Medium ally"
+                    "target": "a Small or Medium ally",
+                    "targetAffects": "a Small or Medium ally"
                 }
             }
         },
@@ -2762,7 +2793,8 @@
             "activities": {
                 "Expend Use": {
                     "name": "Expend Use",
-                    "target": "{Size} {monster}-humanoid hybrid form or a {Size} {monster}"
+                    "target": "{Size} {monster}-humanoid hybrid form or a {Size} {monster}",
+                    "targetAffects": "{Size} {monster}-humanoid hybrid form or a {Size} {monster}"
                 }
             }
         },
@@ -2796,7 +2828,8 @@
             "activities": {
                 "Temporary Healing": {
                     "name": "Temporary Healing",
-                    "target": "targets itself or one creature"
+                    "target": "targets itself or one creature",
+                    "targetAffects": "targets itself or one creature"
                 }
             },
             "effects": {
@@ -2860,6 +2893,7 @@
                 "2nd Save": {
                     "name": "2nd Save",
                     "target": "Creatures who failed the first save",
+                    "targetAffects": "Creatures who failed the first save",
                     "damageOnSave": "none"
                 }
             },
@@ -2976,7 +3010,8 @@
                 },
                 "Damage While Poisoned": {
                     "name": "Damage While Poisoned",
-                    "target": "The target that is poisoned"
+                    "target": "The target that is poisoned",
+                    "targetAffects": "The target that is poisoned"
                 }
             },
             "effects": {
@@ -3087,11 +3122,13 @@
                 "Save": {
                     "name": "Save",
                     "target": "one Large or smaller creature Grappled",
+                    "targetAffects": "one Large or smaller creature Grappled",
                     "damageOnSave": "none"
                 },
                 "Damage: Swallowed": {
                     "name": "Damage: Swallowed",
-                    "target": "Swallowed by the behir"
+                    "target": "Swallowed by the behir",
+                    "targetAffects": "Swallowed by the behir"
                 },
                 "Regurgitate: Save": {
                     "name": "Regurgitate: Save",
@@ -3134,7 +3171,8 @@
             "activities": {
                 "Expend Use": {
                     "name": "Expend Use",
-                    "target": "If the roc has a creature Grappled"
+                    "target": "If the roc has a creature Grappled",
+                    "targetAffects": "If the roc has a creature Grappled"
                 }
             }
         },
@@ -3204,6 +3242,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "each creature Grappled",
+                    "targetAffects": "each creature Grappled",
                     "damageOnSave": "half"
                 }
             },
@@ -3276,6 +3315,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "each creature and each object that isn’t being worn or carried",
+                    "targetAffects": "each creature and each object that isn’t being worn or carried",
                     "damageOnSave": "half"
                 }
             },
@@ -3335,6 +3375,7 @@
                 "Save": {
                     "name": "Save",
                     "target": "Medium or smaller creatures",
+                    "targetAffects": "Medium or smaller creatures",
                     "damageOnSave": "none"
                 }
             },
@@ -3510,6 +3551,7 @@
             "activities": {
                 "save": {
                     "target": "Beast or Humanoid",
+                    "targetAffects": "Beast or Humanoid",
                     "damageOnSave": "none"
                 }
             },
@@ -3539,12 +3581,14 @@
                 "Save": {
                     "name": "Save",
                     "target": "Large or smaller creature",
+                    "targetAffects": "Large or smaller creature",
                     "range": "In the creature's space",
                     "damageOnSave": "none"
                 },
                 "Damage: Grappled": {
                     "name": "Damage: Grappled",
-                    "target": "The creature that is grappled"
+                    "target": "The creature that is grappled",
+                    "targetAffects": "The creature that is grappled"
                 },
                 "Escape Check": {
                     "name": "Escape Check"
@@ -3563,7 +3607,8 @@
             "activities": {
                 "Temp. Healing": {
                     "name": "Temp. Healing",
-                    "target": "The giant or one creature of its choice that can see or hear it"
+                    "target": "The giant or one creature of its choice that can see or hear it",
+                    "targetAffects": "The giant or one creature of its choice that can see or hear it"
                 }
             },
             "effects": {
@@ -3693,6 +3738,7 @@
                     "name": "Save",
                     "chatFlavor": "On Failure: Target is pushed 20 feet back.",
                     "target": "Must be in the creature's space",
+                    "targetAffects": "Must be in the creature's space",
                     "damageOnSave": "half"
                 }
             },
@@ -3711,7 +3757,8 @@
                     "name": "Expend Use",
                     "condition": "The attacking creature is hit by an attack roll",
                     "activationCondition": "The attacking creature is hit by an attack roll",
-                    "target": "to an unoccupied space it can see"
+                    "target": "to an unoccupied space it can see",
+                    "targetAffects": "to an unoccupied space it can see"
                 }
             },
             "effects": {
@@ -3732,6 +3779,7 @@
         "Wishes": {
             "name": "Wishes",
             "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} has a [[/r 1d100cs&lt;31#Knows Wish on 1]]{30 percent} chance of knowing the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Wish}</em> spell. If the [[lookup @name lowercase]]{monster} knows it, the [[lookup @name lowercase]]{monster} can cast it only on behalf of a non-genie creature who communicates a wish in a way the [[lookup @name lowercase]]{monster} can understand. If the [[lookup @name lowercase]]{monster} casts the spell for the creature, the [[lookup @name lowercase]]{monster} suffers none of the spell's stress. Once the [[lookup @name lowercase]]{monster} has cast it three times, the [[lookup @name lowercase]]{monster} can't do so again for 365 days.</p>",
+            "chat": "<p>[[/r 1d100cs&lt;31#Knows Wish on 1]]{30 percent}</p>",
             "activities": {
                 "Cast Wish": {
                     "name": "Cast Wish"
