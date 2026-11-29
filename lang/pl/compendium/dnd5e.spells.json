@@ -304,7 +304,15 @@
             "materials": "Kropla krwi, fragment ciała i szczypta kostnego pyłu",
             "activities": {
                 "Cast: Animate Remains": {
-                    "name": "Rzuć czar: animuj zwłoki"
+                    "name": "Rzuć czar: animuj zwłoki",
+                    "profiles": {
+                        "Skeleton (bones)": {
+                            "name": "Szkielet (kości)"
+                        },
+                        "Zombie (corpse)": {
+                            "name": "Zombi (zwłoki)"
+                        }
+                    }
                 },
                 "Cast: Reassert Control": {
                     "name": "Rzuć czar: przywrócenie kontroli"
@@ -1052,6 +1060,7 @@
             "description": "<p>Przyzywasz żywiołaka, by ci służył. Wybierz obszar powietrza, ziemi, ognia lub wody wypełniający sześcian o boku 3 metrów i znajdujący się w zasięgu czaru. Żywiołak o stopniu wyzwania nie większym niż 5, odpowiadający wybranemu obszarowi, pojawia się w obrębie 3 metrów od niego w wolnym, wskazanym przez ciebie miejscu. Przykładowo, z ogniska wyłania się @UUID[Compendium.dnd5e.monsters.Actor.8SMQl75HLjhuSeau]{żywiołak ognia}, a z gruntu wygrzebuje się @UUID[Compendium.dnd5e.monsters.Actor.sApYLZj9PTZ40wJr]{żywiołak ziemi}. Istota znika, kiedy jej punkty wytrzymałości spadają do 0 lub gdy czar dobiega końca.</p><p>Istota jest przyjazna tobie i twoim sprzymierzeńcom. Wykonujesz za nią rzut na inicjatywę, gdyż działa w swoich własnych turach. Jest posłuszna twoim słownym poleceniom, dopóki są zgodne z jej charakterem (nie zużywają one twojej akcji). Jeśli nie wydasz polecenia, przywołana istota ogranicza się do obrony przed wrogami, ale nie wykonuje innych akcji.</p><p>Gdy twoja koncentracja zostanie przerwana, żywiołak nie znika, lecz tracisz nad nim kontrolę. Stworzenie staje się wrogie tobie i twoim sprzymierzeńcom, może też was zaatakować. Nie możesz odwołać niekontrolowanej istoty, znika ona dopiero godzinę po przywołaniu.</p><p><strong>Na wyższych kręgach. </strong>Jeśli rzucasz ten czar, wykorzystując komórkę co najmniej 6. kręgu, za każdy krąg powyżej 5. maksymalny stopień wyzwania przywołanej istoty wzrasta o 1.</p>",
             "materials": "Zapalone kadzidło dla powietrza, miękka glina dla ziemi, siarka i fosfor dla ognia lub woda z piaskiem dla wody",
             "activation": "obszar powietrza, ziemi, ognia lub wody, o kształcie sześcianu o boku 3 metrów, znajdujący się w zasięgu czaru",
+            "activationCondition": "obszar powietrza, ziemi, ognia lub wody, o kształcie sześcianu o boku 3 metrów, znajdujący się w zasięgu czaru",
             "activities": {
                 "Summon Elemental": {
                     "name": "Przyzwanie żywiołaka"
@@ -1300,6 +1309,7 @@
             "name": "Przeciwzaklęcie",
             "description": "<p>Próbujesz przerwać proces rzucania czaru przez inną istotę. Jeśli rzuca ona czar z kręgu 3. lub niższego, to jej zaklęcie kończy się fiaskiem i nie przynosi żadnych efektów. Jeśli jednak rzuca czar co najmniej 4. kręgu, wykonaj test swojej cechy bazowej. ST wynosi 10 + krąg czaru. Przy udanym teście rozpraszasz rzucane zaklęcie i nie przynosi ono żadnych efektów.</p><p><strong>Na wyższych kręgach. </strong>Jeśli rzucasz ten czar, wykorzystując komórkę co najmniej 4. kręgu, przerwane zaklęcie nie przynosi efektów, jeśli jego krąg nie przewyższa tego, z którego rzucasz przeciwzaklęcie.</p>",
             "activation": "Rzucasz kiedy widzisz istotę rzucającą czar w obrębie 18 metrów od ciebie.",
+            "activationCondition": "Rzucasz kiedy widzisz istotę rzucającą czar w obrębie 18 metrów od ciebie.",
             "activities": {
                 "Cast": {
                     "name": "Rzuć czar"
@@ -1338,6 +1348,7 @@
             "description": "<p>Czar ten możesz rzucić tylko nocą. Wybierasz do trzech zwłok Średnich lub Małych humanoidów znajdujących się w zasięgu. Każde z nich stają się @UUID[Compendium.dnd5e.monsters.Actor.OBujQLLPSmlJiZnL]{ghulem}, którego możesz kontrolować (MP ma ich statystyki).</p><p>W ramach akcji dodatkowej w swojej turze możesz wydać telepatyczny rozkaz ożywionemu tym zaklęciem słudze, o ile znajduje się on w obrębie 36 metrów od ciebie. (Jeśli kontrolujesz grupę istot, polecenie kierujesz do jednej z nich bądź do całej grupy, wydając wszystkim ten sam rozkaz). Decydujesz o kierunku ruchu i akcji podejmowanej przez stworzenie w jego następnej turze albo wydajesz ogólne polecenie, na przykład strzeżenia komnaty czy korytarza. Gdy nie wydasz rozkazu, sługa ograniczy się do obrony własnej. Otrzymawszy polecenie, sługa będzie je wypełniał aż do ukończenia zadania.</p><p>Kontrolujesz stworzoną istotę przez 24 godziny. Po tym czasie przestaje ona wykonywać twoje polecenia. Aby zachować kontrolę przez następne 24 godziny, musisz ponownie rzucić to zaklęcie na tę istotę przed upływem 24 godzin. Czar wykorzystany w ten sposób zapewnia ci kontrolę nad grupą liczącą do trzech sług, zamiast tworzenia kolejnych.</p><p><strong>Na wyższych kręgach. </strong>Gdy rzucasz ten czar, wykorzystując komórkę 7. kręgu, tworzysz cztery ghule (lub podtrzymujesz nad nimi kontrolę). Gdy wykorzystujesz komórkę 8. kręgu, możesz stworzyć pięć ghuli albo dwa @UUID[Compendium.dnd5e.monsters.Actor.IyIybE5t2adMEVUM]{ghasty}, albo dwie @UUID[Compendium.dnd5e.monsters.Actor.rbyp54px2D0ql4QK]{zjawy} (lub podtrzymać nad nimi kontrolę). Gdy wykorzystujesz komórkę 9. kręgu, możesz stworzyć sześć ghuli albo trzy ghasty, albo trzy zjawy, albo dwie @UUID[Compendium.dnd5e.monsters.Actor.t8WYD7ak07X7xpx8]{mumie} (lub podtrzymać nad nimi kontrolę).</p>",
             "materials": "Po jednym glinianym dzbanie z grobową ziemią, jednym glinianym dzbanie ze słonawą wodą oraz jednym czarnym onyksie o wartości 150 sz na każde ożywiane zwłoki.",
             "activation": "Możesz rzucić ten czar tylko w nocy.",
+            "activationCondition": "Możesz rzucić ten czar tylko w nocy.",
             "activities": {
                 "Cast Animate Remains": {
                     "name": "Rzuć czar: animuj zwłoki"
@@ -2056,6 +2067,7 @@
             "description": "<p>Wybierz do 5 spadających istot znajdujących się w zasięgu czaru. W czasie działania czaru ich szybkość spadania maleje do 18 metrów na rundę. Jeżeli któraś z nich w tym czasie wyląduje, to nie otrzyma obrażeń od upadku i może wylądować na nogach, a działanie zaklęcia dla niej się kończy.</p>",
             "materials": "Piórko albo trochę puchu",
             "activation": "Rzucasz kiedy ty lub istota w obrębie 18 metrów spada.",
+            "activationCondition": "Rzucasz kiedy ty lub istota w obrębie 18 metrów spada.",
             "activities": {
                 "Cast": {
                     "name": "Rzuć czar"
@@ -2772,6 +2784,7 @@
             "name": "Piekielna reprymenda",
             "description": "<p>Pokazujesz palcem istotę, którą widzisz w obrębie 18 metrów od ciebie, która cię zraniła, i natychmiast spowijają ją ognie piekielne. Musi wykonać rzut obronny na Zręczność. W przypadku niepowodzenia otrzymują 2k10 obrażeń od ognia. Udany rzut zmniejsza obrażenia o połowę.</p><p><strong>Na wyższych kręgach.</strong> Jeśli rzucasz ten czar, wykorzystując komórkę co najmniej 2. kręgu, za każdy krąg powyżej 1. zwiększasz zadawane obrażenia o 1k10.</p>",
             "activation": "Rzucasz w odpowiedzi na zranienie przez istotę, którą widzisz w obrębie 18 metrów od ciebie.",
+            "activationCondition": "Rzucasz w odpowiedzi na zranienie przez istotę, którą widzisz w obrębie 18 metrów od ciebie.",
             "activities": {
                 "Cast": {
                     "name": "Rzuć czar",
@@ -3282,6 +3295,7 @@
                 "Possess Creature": {
                     "name": "Opętanie istoty",
                     "target": "humanoid",
+                    "targetAffects": "humanoid",
                     "damageOnSave": "brak"
                 }
             },
@@ -4498,6 +4512,7 @@
             "name": "Tarcza",
             "description": "<p>Pojawia się przy tobie chroniąca cię bariera magicznej mocy. Do rozpoczęcia swojej następnej tury masz premię +5 do KP, również przeciwko atakowi, na który reagujesz, oraz nie otrzymujesz obrażeń od @UUID[Compendium.dnd5e.spells.Item.41JIhpDyM9Anm7cs]{magicznego pocisku}.</p>",
             "activation": "Rzucasz kiedy zostajesz trafiony atakiem lub jesteś celem magicznego pocisku.",
+            "activationCondition": "Rzucasz kiedy zostajesz trafiony atakiem lub jesteś celem magicznego pocisku.",
             "activities": {
                 "Cast": {
                     "name": "Rzuć czar"
