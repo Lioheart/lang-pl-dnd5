@@ -6967,7 +6967,7 @@
     "DamageAverage": "{average} <span class=\"formula-group\">({formula})</span> {type}",
     "DamageDouble": "{first} plus {second}",
     "DamageExtended": "<em>Trafienie:</em> {damage}",
-    "DamageLong": "{damage} obrażenia",
+    "DamageLong": "obrażenia {damage}",
     "DamageShort": "{formula} {type}",
     "DC": "ST {dc} {check}",
     "DCPassiveShort": "ST {dc} pasywnego {check}",
