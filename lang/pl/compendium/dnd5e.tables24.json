@@ -1,6 +1,38 @@
 {
-    "label": "Tabele",
+    "label": "Tabele losowe",
     "entries": {
+        "0UVk1kE4Nz7qMSlj": {
+            "name": "Blue",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> The layer is destroyed if it takes at least 25 Fire damage.</p>"
+        },
+        "6ofDupJRAkCwQL5d": {
+            "name": "Yellow",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> The layer is destroyed if it takes at least 60 force damage.</p>"
+        },
+        "7h9jMXFIxBKzjivk": {
+            "name": "Łotr",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]"
+        },
+        "8oHL5jQ0fXbXGpuf": {
+            "name": "Strony Świata",
+            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbgenCardinalDi]"
+        },
+        "93Y3C0JT1dJtoFwW": {
+            "name": "Void",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]"
+        },
+        "9isSpLlYLL5h2Aoa": {
+            "name": "Łotr",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]"
+        },
+        "9roEeqKHIauLWYsP": {
+            "name": "Indigo",
+            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>"
+        },
+        "AEVEm8pwZd8HZEaf": {
+            "name": "Key",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]"
+        },
         "Alignment": {
             "name": "Charakter",
             "results": {
@@ -177,15 +209,19 @@
         },
         "Axe Beak": {
             "name": "Toporodziób",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAxeBeak0000000]{Axe Beak}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAxeBeak0000000]"
+        },
+        "b1ryx7FwWLGwgQiQ": {
+            "name": "Indigo",
+            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p><p><em>Additional Effects:</em> Spells can’t be cast through this layer, which is destroyed by Bright Light shed by the <em>Daylight</em> spell.</p>"
         },
         "Baboon": {
             "name": "Pawian",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBaboon00000000]{Baboon}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBaboon00000000]"
         },
         "Badger": {
             "name": "Borsuk",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBadger00000000]{Badger}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBadger00000000]"
         },
         "Bag of Beans Effect": {
             "name": "Bag of Beans Effect",
@@ -229,8 +265,8 @@
             }
         },
         "Balance": {
-            "name": "Balance",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtBalance000]{Balance}"
+            "name": "Równowaga",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtBalance000]"
         },
         "Bandit Motivations": {
             "name": "Bandit Motivations",
@@ -256,21 +292,21 @@
                 }
             }
         },
+        "bEMGelUnEQGCNIch": {
+            "name": "Rycerz",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]"
+        },
         "Black Bear": {
             "name": "Niedźwiedź czarny",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBlackBear00000]{Black Bear}"
-        },
-        "Blue": {
-            "name": "Blue",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBlackBear00000]"
         },
         "Boar": {
             "name": "Dzik",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoar0000000000]{Boar}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoar0000000000]"
         },
         "Brown Bear": {
             "name": "Niedźwiedź brunatny",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBrownBear00000]{Brown Bear}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBrownBear00000]"
         },
         "Candle of Invocation: Outer Plane Destination": {
             "name": "Candle of Invocation: Outer Plane Destination",
@@ -325,10 +361,6 @@
                 }
             }
         },
-        "Cardinal Directions": {
-            "name": "Cardinal Directions",
-            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbgenCardinalDi]{Cardinal Directions}"
-        },
         "Carpet of Flying: Size, Capacity, and Speed": {
             "name": "Carpet of Flying: Size, Capacity, and Speed",
             "results": {
@@ -346,9 +378,17 @@
                 }
             }
         },
+        "cbfHzGC7oLI48i1F": {
+            "name": "Violet",
+            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p><p><em>Additional Effects:</em> This layer is destroyed by <em>Dispel Magic</em>.</p>"
+        },
+        "ckQqX5zhGyji2SBo": {
+            "name": "Star",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]"
+        },
         "Comet": {
             "name": "Comet",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtComet00000]{Comet}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtComet00000]"
         },
         "Communication": {
             "name": "Komunikacja",
@@ -365,20 +405,20 @@
             }
         },
         "Confusion Behavior": {
-            "name": "Confusion Behavior",
-            "description": "<p>Behavior for the Turn</p>",
+            "name": "Zachowanie przy zamęcie",
+            "description": "<p>Zachowanie w tej turze</p>",
             "results": {
                 "1-1": {
-                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbgenCardinalDi]{Cardinal Directions}"
+                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbgenCardinalDi]"
                 },
                 "2-6": {
-                    "description": "The target doesn’t move or take actions."
+                    "description": "Cel nie porusza się ani nie wykonuje akcji."
                 },
                 "7-8": {
-                    "description": "The target doesn’t move, and it takes the Attack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action."
+                    "description": "Cel nie porusza się i wykonuje akcję Atak, aby wykonać jeden atak w zwarciu przeciwko losowej istocie w zasięgu. Jeśli żadna nie znajduje się w zasięgu, cel nie podejmuje żadnej akcji."
                 },
                 "9-10": {
-                    "description": "The target chooses its behavior."
+                    "description": "Cel wybiera swoje zachowanie."
                 }
             }
         },
@@ -476,105 +516,113 @@
                 }
             }
         },
+        "D9Z08jw6cnu1UMjo": {
+            "name": "Key",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]"
+        },
+        "DAzY7u6xTitMeoB6": {
+            "name": "Skull",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]"
+        },
         "Deck of Illusions": {
             "name": "Talia iluzji",
             "description": "<p>Stat blocks for these creatures (except the card drawer) appear in Monsters.</p>",
             "results": {
                 "1-3": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]{Adult Red Dragon}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]"
                 },
                 "4-6": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmArchmage000000]{Archmage}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmArchmage000000]"
                 },
                 "7-9": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAssassin000000]{Assassin}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAssassin000000]"
                 },
                 "10-12": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBanditCaptain0]{Bandit Captain}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBanditCaptain0]"
                 },
                 "13-15": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBasilisk000000]{Basilisk}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBasilisk000000]"
                 },
                 "16-18": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Berserker}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]"
                 },
                 "19-21": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBugbearWarrior]{Bugbear Warrior}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBugbearWarrior]"
                 },
                 "22-24": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmCloudGiant0000]{Cloud Giant}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmCloudGiant0000]"
                 },
                 "25-27": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDruid000000000]{Druid}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDruid000000000]"
                 },
                 "28-30": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Erinyes}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]"
                 },
                 "31-33": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmEttin000000000]{Ettin}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmEttin000000000]"
                 },
                 "34-36": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFireGiant00000]{Fire Giant}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFireGiant00000]"
                 },
                 "37-39": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFrostGiant0000]{Frost Giant}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFrostGiant0000]"
                 },
                 "40-42": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGnollWarrior00]{Gnoll Warrior}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGnollWarrior00]"
                 },
                 "43-45": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoblinWarrior0]{Goblin Warrior}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoblinWarrior0]"
                 },
                 "46-48": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGuardianNaga00]{Guardian Naga}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGuardianNaga00]"
                 },
                 "49-51": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHillGiant00000]{Hill Giant}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHillGiant00000]"
                 },
                 "52-54": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHobgoblinWarri]{Hobgoblin Warrior}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHobgoblinWarri]"
                 },
                 "55-57": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Incubus}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]"
                 },
                 "58-60": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIronGolem00000]{Iron Golem}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIronGolem00000]"
                 },
                 "61-63": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKnight00000000]{Knight}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKnight00000000]"
                 },
                 "64-66": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKoboldWarrior0]{Kobold Warrior}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKoboldWarrior0]"
                 },
                 "67-69": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLich0000000000]{Lich}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLich0000000000]"
                 },
                 "70-72": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMedusa00000000]{Medusa}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMedusa00000000]"
                 },
                 "73-75": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Night Hag}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]"
                 },
                 "76-78": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOgre0000000000]{Ogre}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOgre0000000000]"
                 },
                 "79-81": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOni00000000000]{Oni}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOni00000000000]"
                 },
                 "82-84": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPriest00000000]{Priest}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPriest00000000]"
                 },
                 "85-87": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succubus}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]"
                 },
                 "88-90": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]{Troll}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]"
                 },
                 "91-93": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWarriorVeteran]{Veteran Warrior}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWarriorVeteran]"
                 },
                 "94-96": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]{Wyvern}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]"
                 },
                 "97-100": {
                     "description": "The card drawer"
@@ -583,11 +631,11 @@
         },
         "Dire Wolf": {
             "name": "Straszliwy wilk",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDireWolf000000]{Dire Wolf}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDireWolf000000]"
         },
         "Donjon": {
             "name": "Donjon",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtDonjon0000]{Donjon}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtDonjon0000]"
         },
         "Doppelganger Deceptions": {
             "name": "Doppelganger Deceptions",
@@ -614,12 +662,16 @@
             }
         },
         "Dragonborn": {
-            "name": "Drakon",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDragonborn0]{Dragonborn}"
+            "name": "Drakoni",
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDragonborn0]"
         },
         "Dwarf": {
             "name": "Krasnolud",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDwarf000000]{Dwarf}"
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDwarf000000]"
+        },
+        "DYdvoPQwjzkQAmOz": {
+            "name": "Yellow",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
         },
         "Efreeti Bottle": {
             "name": "Ifryt w butelce",
@@ -636,56 +688,40 @@
                 }
             }
         },
-        "Elf, Drow": {
-            "name": "Elf, Drow",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDrow0000000]{Elf, Drow}"
+        "EiuOGVBwrd5dzY1O": {
+            "name": "Ruin",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]"
         },
-        "Elf, High": {
-            "name": "Elf, Wysoki",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHighElf0000]{Elf, High}"
-        },
-        "Elf, Wood": {
-            "name": "Elf, Leśny",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspWoodElf0000]{Elf, Wood}"
-        },
-        "Elven Lineage": {
-            "name": "Elven Lineage",
-            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbElvenLineage0]{Elven Lineage}"
-        },
-        "Euryale": {
-            "name": "Euryale",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]{Euryale}"
+        "Elf": {
+            "name": "Elf",
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspElf00000000]"
         },
         "Fates": {
             "name": "Fates",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFates00000]{Fates}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFates00000]"
         },
         "Feather Tokens": {
             "name": "Tokeny z piór",
             "results": {
                 "1-20": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]{Anchor (Uncommon)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]"
                 },
                 "21-35": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBirdQuaalsFea]{Bird (Rare)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBirdQuaalsFea]"
                 },
                 "36-50": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgFanQuaalsFeat]{Fan (Uncommon)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgFanQuaalsFeat]"
                 },
                 "51-65": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSwanBoatQuaal]{Swan boat (Rare)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSwanBoatQuaal]"
                 },
                 "66-90": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgTreeQuaalsFea]{Tree (Uncommon)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgTreeQuaalsFea]"
                 },
                 "91-100": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]{Whip (Rare)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]"
                 }
             }
-        },
-        "Fiendish Legacy": {
-            "name": "Fiendish Legacy",
-            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbFiendishLegac]{Fiendish Legacy}"
         },
         "Fire Elemental Compositions": {
             "name": "Fire Elemental Compositions",
@@ -717,13 +753,9 @@
                 }
             }
         },
-        "Flames": {
-            "name": "Flames",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]{Flames}"
-        },
         "Fool": {
             "name": "Fool",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFool000000]{Fool}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFool000000]"
         },
         "Gelatinous Cube Debris": {
             "name": "Gelatinous Cube Debris",
@@ -751,92 +783,84 @@
         },
         "Gem": {
             "name": "Gem",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtGem0000000]{Gem}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtGem0000000]"
         },
         "Giant Badger": {
             "name": "Olbrzymi borsuk",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBadger000]{Giant Badger}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBadger000]"
         },
         "Giant Boar": {
             "name": "Olbrzymi dzik",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBoar00000]{Giant Boar}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBoar00000]"
         },
         "Giant Elk": {
             "name": "Olbrzymi łoś",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantElk000000]{Giant Elk}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantElk000000]"
         },
         "Giant Goat": {
             "name": "Olbrzymi kozioł",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantGoat00000]{Giant Goat}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantGoat00000]"
         },
         "Giant Hyena": {
             "name": "Olbrzymia hiena",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantHyena0000]{Giant Hyena}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantHyena0000]"
         },
         "Giant Rat": {
             "name": "Olbrzymi szczur",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantRat000000]{Giant Rat}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantRat000000]"
         },
         "Giant Weasel": {
             "name": "Olbrzymia łasica",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantWeasel000]{Giant Weasel}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantWeasel000]"
         },
-        "Gnome, Forest": {
-            "name": "Gnom, Leśny",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspForestGnome]{Gnome, Forest}"
-        },
-        "Gnome, Rock": {
-            "name": "Gnom, Skalny",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspRockGnome00]{Gnome, Rock}"
-        },
-        "Gnomish Lineage": {
-            "name": "Gnomish Lineage",
-            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbGnomishLineag]{Gnomish Lineage}"
+        "Gnome": {
+            "name": "Gnom",
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGnome000000]"
         },
         "Goat": {
             "name": "Koza",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoat0000000000]{Goat}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoat0000000000]"
         },
         "Goliath": {
             "name": "Goliat",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGoliath0000]{Goliath}"
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGoliath0000]"
         },
         "Gray Bag of Tricks": {
             "name": "Gray Bag of Tricks",
             "results": {
                 "1-1": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWeasel00000000]{Weasel}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWeasel00000000]"
                 },
                 "2-2": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantRat000000]{Giant Rat}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantRat000000]"
                 },
                 "3-3": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBadger00000000]{Badger}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBadger00000000]"
                 },
                 "4-4": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoar0000000000]{Boar}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoar0000000000]"
                 },
                 "5-5": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPanther0000000]{Panther}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPanther0000000]"
                 },
                 "6-6": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBadger000]{Giant Badger}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBadger000]"
                 },
                 "7-7": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDireWolf000000]{Dire Wolf}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDireWolf000000]"
                 },
                 "8-8": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantElk000000]{Giant Elk}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantElk000000]"
                 }
             }
         },
-        "Green": {
-            "name": "Green",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+        "H6PRkRifUyITp5Ph": {
+            "name": "Rycerz",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]"
         },
         "Halfling": {
             "name": "Nizołek",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHalfling000]{Halfling}"
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHalfling000]"
         },
         "Hat of Many Spells": {
             "name": "Hat of Many Spells",
@@ -857,7 +881,7 @@
                     "description": "You suffer a bout of “magic sickness” and have the &amp;Reference[Poisoned] condition for 1 hour."
                 },
                 "71-75": {
-                    "description": "You have the &amp;Reference[Petrified] condition until the end of your next turn."
+                    "description": "Masz stan &amp;Reference[Petrified] do końca twojej następnej tury."
                 },
                 "76-80": {
                     "description": "You pull a nonmagical object out of the hat. Roll [[/r 1d4]] to determine the object: on a 1, a @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Dagger}; on a 2, a @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Rope} with a @UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{Grappling Hook} tied to one end; on a 3, a bag of @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{Caltrops}; on a 4, a gem worth 50 GP."
@@ -872,7 +896,7 @@
                     "description": "A vertical, 10-foot-diameter, two-way portal to another plane of existence opens in an unoccupied space within 30 feet of you and remains open until the end of your next turn. The DM determines where it leads."
                 },
                 "96-100": {
-                    "description": "You pull a magic item out of the hat. Roll [[/r 1d6]] to determine the item’s rarity: on a 1–3, Common; on a 4–5, Uncommon; on a 6, Rare. The DM chooses the item, which disappears after 1 hour if it’s not consumed or destroyed before then."
+                    "description": "Wyciągasz z kapelusza magiczny przedmiot. Rzuć [[/r 1d6]], by określić jego rzadkość: przy 1–3 — Powszechny, przy 4–5 — Niespotykany, przy 6 — Rzadki. Przedmiot wybiera MP; znika on po 1 godzinie, jeśli wcześniej nie zostanie zużyty ani zniszczony."
                 }
             }
         },
@@ -895,7 +919,11 @@
         },
         "Human": {
             "name": "Człowiek",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHuman000000]{Human}"
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHuman000000]"
+        },
+        "imEKznlZEE0rSsLx": {
+            "name": "Flames",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]"
         },
         "Incubus Nightmares": {
             "name": "Incubus Nightmares",
@@ -927,10 +955,6 @@
                 }
             }
         },
-        "Indigo": {
-            "name": "Indigo",
-            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>"
-        },
         "Iron Flask Contents": {
             "name": "Iron Flask Contents",
             "results": {
@@ -941,106 +965,110 @@
                     "description": "Arcanaloth"
                 },
                 "52-54": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoneDevil00000]{Bone Devil}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoneDevil00000]"
                 },
                 "55-56": {
-                    "description": "Cambion"
+                    "description": "Kambion"
                 },
                 "57-58": {
                     "description": "Dao"
                 },
                 "59-59": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDeva0000000000]{Deva}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDeva0000000000]"
                 },
                 "60-61": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDjinni00000000]{Djinni}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDjinni00000000]"
                 },
                 "62-63": {
                     "description": "Efreeti@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Efreeti}"
                 },
                 "64-65": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Erinyes}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]"
                 },
                 "66-67": {
                     "description": "Fomorian"
                 },
                 "68-68": {
-                    "description": "Githyanki Knight"
+                    "description": "Githyanki rycerz"
                 },
                 "69-69": {
-                    "description": "Githzerai Zerth"
+                    "description": "Zerth githzerai"
                 },
                 "70-71": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGlabrezu000000]{Glabrezu}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGlabrezu000000]"
                 },
                 "72-74": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHezrou00000000]{Hezrou}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHezrou00000000]"
                 },
                 "75-75": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Incubus}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]"
                 },
                 "76-77": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmInvisibleStalk]{Invisible Stalker}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmInvisibleStalk]"
                 },
                 "78-79": {
                     "description": "Marid"
                 },
                 "80-80": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMarilith000000]{Marilith}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMarilith000000]"
                 },
                 "81-82": {
                     "description": "Mezzoloth"
                 },
                 "83-84": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNalfeshnee0000]{Nalfeshnee}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNalfeshnee0000]"
                 },
                 "85-86": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Night Hag}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]"
                 },
                 "87-88": {
                     "description": "Nycaloth"
                 },
                 "89-89": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPlanetar000000]{Planetar}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPlanetar000000]"
                 },
                 "90-91": {
-                    "description": "Red Slaad"
+                    "description": "Slaad czerwony"
                 },
                 "92-93": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSalamander0000]{Salamander}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSalamander0000]"
                 },
                 "94-94": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSolar000000000]{Solar}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSolar000000000]"
                 },
                 "95-95": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succubus}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]"
                 },
                 "96-96": {
                     "description": "Ultroloth"
                 },
                 "97-99": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmVrock000000000]{Vrock}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmVrock000000000]"
                 },
                 "100-100": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmXorn0000000000]{Xorn}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmXorn0000000000]"
                 }
             }
         },
         "Jackal": {
             "name": "Szakal",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmJackal00000000]{Jackal}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmJackal00000000]"
         },
-        "Jester": {
-            "name": "Jester",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]{Jester}"
+        "jAjDgUISYpf5GnE5": {
+            "name": "Orange",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 acid]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> Magical ranged attacks can’t pass through this layer, which is destroyed by a strong wind (such as the one created by <em>Gust of Wind</em>).</p>"
         },
-        "Key": {
-            "name": "Key",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]{Key}"
+        "JpUuNwaf83gmUwV4": {
+            "name": "Tabela podjęzyków",
+            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]"
         },
-        "Knight": {
-            "name": "Rycerz",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]{Knight}"
+        "JT3pbm7yJ23CiCqT": {
+            "name": "Euryale",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
+        },
+        "kGl8BbIhwg7Ptesu": {
+            "name": "Flames",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]"
         },
         "Level 1-4": {
             "name": "Level 1-4",
@@ -1049,7 +1077,7 @@
                     "description": "Wspólny"
                 },
                 "55-91": {
-                    "description": "Uncommon"
+                    "description": "Niespotykany"
                 },
                 "92-100": {
                     "description": "Rare"
@@ -1063,7 +1091,7 @@
                     "description": "Wspólny"
                 },
                 "12-34": {
-                    "description": "Uncommon"
+                    "description": "Niespotykany"
                 },
                 "35-70": {
                     "description": "Rare"
@@ -1097,7 +1125,7 @@
                     "description": "Wspólny"
                 },
                 "31-81": {
-                    "description": "Uncommon"
+                    "description": "Niespotykany"
                 },
                 "82-98": {
                     "description": "Rare"
@@ -1109,7 +1137,7 @@
         },
         "Lion": {
             "name": "Lew",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLion0000000000]{Lion}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLion0000000000]"
         },
         "Mage Roles": {
             "name": "Mage Roles",
@@ -1166,7 +1194,7 @@
         },
         "Mastiff": {
             "name": "Mastif",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastiff}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]"
         },
         "Minotaur Mazes": {
             "name": "Minotaur Mazes",
@@ -1186,51 +1214,47 @@
                 }
             }
         },
-        "Moon": {
-            "name": "Moon",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]{Moon}"
-        },
         "Mysterious Deck: 13 Cards": {
             "name": "Mysterious Deck: 13 Cards",
             "results": {
                 "1-8": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]{Euryale}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
                 },
                 "9-16": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]{Flames}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]"
                 },
                 "17-24": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]{Jester}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]"
                 },
                 "25-32": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]{Key}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]"
                 },
                 "33-40": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]{Knight}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]"
                 },
                 "41-48": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]{Moon}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]"
                 },
                 "49-56": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]{Rogue}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]"
                 },
                 "57-64": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]{Ruin}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]"
                 },
                 "65-72": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]{Skull}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]"
                 },
                 "73-80": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]{Star}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]"
                 },
                 "81-88": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]{Sun}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]"
                 },
                 "89-96": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]{Throne}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]"
                 },
                 "97-100": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]{Void}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]"
                 }
             }
         },
@@ -1238,70 +1262,70 @@
             "name": "Mysterious Deck: 22 Cards",
             "results": {
                 "1-5": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtBalance000]{Balance}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtBalance000]"
                 },
                 "6-10": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtComet00000]{Comet}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtComet00000]"
                 },
                 "11-14": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtDonjon0000]{Donjon}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtDonjon0000]"
                 },
                 "15-18": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]{Euryale}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
                 },
                 "19-23": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFates00000]{Fates}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFates00000]"
                 },
                 "24-27": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]{Flames}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]"
                 },
                 "28-31": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFool000000]{Fool}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFool000000]"
                 },
                 "32-36": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtGem0000000]{Gem}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtGem0000000]"
                 },
                 "37-41": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]{Jester}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]"
                 },
                 "42-46": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]{Key}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]"
                 },
                 "47-51": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]{Knight}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]"
                 },
                 "52-56": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]{Moon}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]"
                 },
                 "57-60": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtPuzzle0000]{Puzzle}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtPuzzle0000]"
                 },
                 "61-64": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]{Rogue}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]"
                 },
                 "65-68": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]{Ruin}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]"
                 },
                 "69-73": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSage000000]{Sage}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSage000000]"
                 },
                 "74-77": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]{Skull}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]"
                 },
                 "78-82": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]{Star}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]"
                 },
                 "83-87": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]{Sun}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]"
                 },
                 "88-91": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtTalons0000]{Talons}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtTalons0000]"
                 },
                 "92-96": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]{Throne}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]"
                 },
                 "97-100": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]{Void}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]"
                 }
             }
         },
@@ -1328,17 +1352,21 @@
                 }
             }
         },
-        "Orange": {
-            "name": "Orange",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6]] acid damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+        "nIAzWt9uXY5U3kSz": {
+            "name": "Ruin",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]"
         },
         "Orc": {
             "name": "Ork",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspOrc00000000]{Orc}"
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspOrc00000000]"
+        },
+        "oRpNqb5LQrTBwcdV": {
+            "name": "Throne",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]"
         },
         "Owl": {
             "name": "Sowa",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOwl00000000000]{Owl}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOwl00000000000]"
         },
         "Owlbear Den Features": {
             "name": "Owlbear Den Features",
@@ -1360,7 +1388,60 @@
         },
         "Panther": {
             "name": "Pantera",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPanther0000000]{Panther}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPanther0000000]"
+        },
+        "petFp3KELvvag9R3": {
+            "name": "Star",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]"
+        },
+        "phbgenCardinalDi": {
+            "name": "Strony Świata",
+            "results": {
+                "1-1": {
+                    "description": "Północ"
+                },
+                "2-2": {
+                    "description": "Wschód"
+                },
+                "3-3": {
+                    "description": "Południe"
+                },
+                "4-4": {
+                    "description": "Zachód"
+                }
+            }
+        },
+        "phbSublanguageTa": {
+            "name": "Tabela podjęzyków",
+            "results": {
+                "1-1": {
+                    "description": "<strong>Język:</strong> Wspólny język migowy. <strong>Pochodzenie:</strong> Sigil."
+                },
+                "2-2": {
+                    "description": "<strong>Język:</strong> Smoczy. <strong>Pochodzenie:</strong> Smoki."
+                },
+                "3-4": {
+                    "description": "<strong>Język:</strong> Krasnoludzki. <strong>Pochodzenie:</strong> Krasnoludy."
+                },
+                "5-6": {
+                    "description": "<strong>Język:</strong> Elficki. <strong>Pochodzenie:</strong> Elfy."
+                },
+                "7-7": {
+                    "description": "<strong>Język:</strong> Olbrzymi. <strong>Pochodzenie:</strong> Olbrzymy."
+                },
+                "8-8": {
+                    "description": "<strong>Język:</strong> Gnomi. <strong>Pochodzenie:</strong> Gnomy."
+                },
+                "9-9": {
+                    "description": "<strong>Język:</strong> Goblin. <strong>Pochodzenie:</strong> Goblinoidy."
+                },
+                "10-11": {
+                    "description": "<strong>Język:</strong> Niziołczy. <strong>Pochodzenie:</strong> Niziołki."
+                },
+                "12-12": {
+                    "description": "<strong>Język:</strong> Orkowy. <strong>Pochodzenie:</strong> Orkowie."
+                }
+            }
         },
         "Potion Miscibility": {
             "name": "Potion Miscibility",
@@ -1395,39 +1476,39 @@
             "name": "Potion of Resistance Type",
             "results": {
                 "1-1": {
-                    "description": "Od kwasu"
+                    "description": "Kwas"
                 },
                 "2-2": {
-                    "description": "Od zimna"
+                    "description": "Zimno"
                 },
                 "3-3": {
-                    "description": "Od ognia"
+                    "description": "Ogień"
                 },
                 "4-4": {
-                    "description": "Od mocy"
+                    "description": "od Mocy"
                 },
                 "5-5": {
-                    "description": "Od elektryczności"
+                    "description": "Elektryczność"
                 },
                 "6-6": {
                     "description": "Nekrotyczne"
                 },
                 "7-7": {
-                    "description": "Od trucizny"
+                    "description": "Trucizna"
                 },
                 "8-8": {
                     "description": "Psychiczne"
                 },
                 "9-9": {
-                    "description": "Od światłości"
+                    "description": "od Światłości"
                 },
                 "10-10": {
-                    "description": "Od dźwięku"
+                    "description": "od Dźwięku"
                 }
             }
         },
         "Prismatic Layers": {
-            "name": "Prismatic Layers",
+            "name": "Warstwy pryzmatyczne",
             "results": {
                 "1-1": {
                     "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects</em>: Nonmagical ranged attacks can’t pass through this layer, which is destroyed if it takes at least 25 Cold damage.</p>"
@@ -1453,7 +1534,7 @@
             }
         },
         "Prismatic Rays": {
-            "name": "Prismatic Rays",
+            "name": "Pryzmatyczne promienie",
             "results": {
                 "1-1": {
                     "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
@@ -1519,49 +1600,53 @@
         },
         "Puzzle": {
             "name": "Puzzle",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtPuzzle0000]{Puzzle}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtPuzzle0000]"
+        },
+        "pzL0RD1tg43fqDTo": {
+            "name": "Tabela podjęzyków",
+            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]"
+        },
+        "q7k0kww4KOcCQh8Z": {
+            "name": "Moon",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]"
         },
         "Rat": {
             "name": "Szczur",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRat00000000000]{Rat}"
-        },
-        "Red": {
-            "name": "Red",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRat00000000000]"
         },
         "Reincarnated Species": {
-            "name": "Reincarnated Species",
-            "description": "<p>Roll [[/r 1d10]] and consult the table below to determine the body’s species, or the DM chooses another playable species.</p>",
+            "name": "Gatunki, które się odrodziły",
+            "description": "<p>Rzuć [[/r 1d10]] i skorzystaj z poniższej tabeli, aby określić gatunek ciała, lub Mistrz Podziemi wybiera inną grywalną rasę.</p>",
             "results": {
                 "1-1": {
-                    "description": "Aasimar"
+                    "description": "<p>Aasimar</p>"
                 },
                 "2-2": {
-                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDragonborn0]{Dragonborn}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDragonborn0]"
                 },
                 "3-3": {
-                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDwarf000000]{Dwarf}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDwarf000000]"
                 },
                 "4-4": {
-                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbElvenLineage0]{Elven Lineage}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspElf00000000]"
                 },
                 "5-5": {
-                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbGnomishLineag]{Gnomish Lineage}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGnome000000]"
                 },
                 "6-6": {
-                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGoliath0000]{Goliath}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGoliath0000]"
                 },
                 "7-7": {
-                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHalfling000]{Halfling}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHalfling000]"
                 },
                 "8-8": {
-                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHuman000000]{Human}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHuman000000]"
                 },
                 "9-9": {
-                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspOrc00000000]{Orc}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspOrc00000000]"
                 },
                 "10-10": {
-                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbFiendishLegac]{Fiendish Legacy}"
+                    "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspTiefling000]"
                 }
             }
         },
@@ -1569,36 +1654,40 @@
             "name": "Ring of Resistance: Damage Type and Gemstone",
             "results": {
                 "1-1": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfYXWn7YguDb]{Acid (Pearl)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfYXWn7YguDb]"
                 },
                 "2-2": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.P5fYc9OEg5GKGgkR]{Fire (Garnet)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.P5fYc9OEg5GKGgkR]"
                 },
                 "3-3": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.8IIAYzI3gqAJIBYo]{Fire (Garnet)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.8IIAYzI3gqAJIBYo]"
                 },
                 "4-4": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ivnRnslXhD6UZH0L]{Force (Sapphire)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ivnRnslXhD6UZH0L]"
                 },
                 "5-5": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.96wcenml9tk62g37]{Lightning (Citrine)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.96wcenml9tk62g37]"
                 },
                 "6-6": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Necrotic (Jet)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]"
                 },
                 "7-7": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Poison (Amethyst)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]"
                 },
                 "8-8": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ls5HwdyGS36zGNsf]{Psychic (Jade)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ls5HwdyGS36zGNsf]"
                 },
                 "9-9": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.zgCVJEc1e9dCj7Ut]{Radiant (Topaz)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.zgCVJEc1e9dCj7Ut]"
                 },
                 "10-10": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSXZ6W3O0W9l]{Thunder (Spinel)}"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSXZ6W3O0W9l]"
                 }
             }
+        },
+        "rMJiKI5wApRiSebO": {
+            "name": "Throne",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]"
         },
         "Robe of Useful Items": {
             "name": "Szata przydatnych rzeczy",
@@ -1610,13 +1699,13 @@
                     "description": "Silver coffer (1 foot long, 6 inches wide and deep) worth 500 GP"
                 },
                 "16-22": {
-                    "description": "Żelazne drzwi (do 3 metrów szerokości i 3 metrów wysokości, z ryglem po jednej wybranej stronie), które można umieścić w otworze, który możesz dosięgnąć; drzwi dopasowują się rozmiarem i kształtem do otworu, po czym funkcjonują jak najzwyklejsze drzwi."
+                    "description": "Żelazne drzwi (do 10 stóp szerokości i 10 stóp wysokości, z ryglem po jednej wybranej stronie), które można umieścić w otworze, który możesz dosięgnąć; drzwi dopasowują się do otworu, mocując się i osadzając na zawiasach"
                 },
                 "23-30": {
                     "description": "10 gems worth 100 GP each"
                 },
                 "31-44": {
-                    "description": "Drewniana drabina (7 metrów długości)"
+                    "description": "Drewniana drabina (24 stopy długości)"
                 },
                 "45-51": {
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Riding Horse} with a Riding Saddle"
@@ -1628,7 +1717,7 @@
                     "description": "4 @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{Potions of Healing}"
                 },
                 "69-75": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000]{Rowboat} (12 feet long)"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000] (12 stóp długości)"
                 },
                 "76-83": {
                     "description": "Spell Scroll containing one spell of level 1, 2, or 3 (your choice)"
@@ -1637,56 +1726,48 @@
                     "description": "2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastiffs}"
                 },
                 "91-96": {
-                    "description": "Okno (60 cm na 120 cm, do 60 cm głębokości), które można umieścić na pionowej powierzchni, ktorej możesz dosięgnąć"
+                    "description": "Okno (2 na 4 stopy, do 2 stóp głębokości), które można umieścić na pionowej powierzchni, której możesz dosięgnąć"
                 },
                 "97-100": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.phbagRamPortable]"
                 }
             }
         },
-        "Rogue": {
-            "name": "Łotr",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]{Rogue}"
-        },
-        "Ruin": {
-            "name": "Ruin",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]{Ruin}"
-        },
         "Rust Bag of Tricks": {
             "name": "Ruda torba sztuczek",
             "results": {
                 "1-1": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRat00000000000]{Rat}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRat00000000000]"
                 },
                 "2-2": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOwl00000000000]{Owl}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOwl00000000000]"
                 },
                 "3-3": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastiff}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]"
                 },
                 "4-4": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoat0000000000]{Goat}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoat0000000000]"
                 },
                 "5-5": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantGoat00000]{Giant Goat}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantGoat00000]"
                 },
                 "6-6": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBoar00000]{Giant Boar}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantBoar00000]"
                 },
                 "7-7": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLion0000000000]{Lion}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLion0000000000]"
                 },
                 "8-8": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBrownBear00000]{Brown Bear}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBrownBear00000]"
                 }
             }
         },
         "Sage": {
             "name": "Mędrzec",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSage000000]{Sage}"
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSage000000]"
         },
         "Senses": {
-            "name": "Zmysły",
+            "name": "Zmysł",
             "results": {
                 "1-1": {
                     "description": "Hearing and standard vision out to 30 feet"
@@ -1750,12 +1831,8 @@
                 }
             }
         },
-        "Skull": {
-            "name": "Skull",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]{Skull}"
-        },
         "Special": {
-            "name": "Specjalna",
+            "name": "Specjalne",
             "description": "<p>The target is struck by two rays. Roll twice, rerolling any 8.</p>"
         },
         "Special Purpose": {
@@ -1807,17 +1884,17 @@
                 }
             }
         },
+        "sT9ULq3ZPnBuh0AY": {
+            "name": "Skull",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]"
+        },
         "Standard Languages": {
             "name": "Języki standardowe",
             "results": {
                 "1-1": {
-                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]{Sub-Languages Table}"
+                    "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]"
                 }
             }
-        },
-        "Star": {
-            "name": "Star",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]{Star}"
         },
         "Stirge Roosts": {
             "name": "Stirge Roosts",
@@ -1861,10 +1938,6 @@
                 }
             }
         },
-        "Sub-Languages Table": {
-            "name": "Sub-Languages Table",
-            "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]{Sub-Languages Table}"
-        },
         "Succubus Temptations": {
             "name": "Succubus Temptations",
             "description": "<p>The Succubus Manipulates Its Target By …</p>",
@@ -1889,412 +1962,420 @@
                 }
             }
         },
-        "Sun": {
-            "name": "Sun",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]{Sun}"
+        "sxKB8VQEBh0roKnc": {
+            "name": "Moon",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]"
+        },
+        "t0CrtbVhYtW3a7Lt": {
+            "name": "Red",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects</em>: Nonmagical ranged attacks can’t pass through this layer, which is destroyed if it takes at least 25 Cold damage.</p>"
         },
         "Talons": {
-            "name": "Talons",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtTalons0000]{Talons}"
+            "name": "Szpony",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtTalons0000]"
         },
         "Tan Bag of Tricks": {
             "name": "Płowa torba sztuczek",
             "results": {
                 "1-1": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmJackal00000000]{Jackal}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmJackal00000000]"
                 },
                 "2-2": {
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmApe00000000000]"
                 },
                 "3-3": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBaboon00000000]{Baboon}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBaboon00000000]"
                 },
                 "4-4": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAxeBeak0000000]{Axe Beak}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAxeBeak0000000]"
                 },
                 "5-5": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBlackBear00000]{Black Bear}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBlackBear00000]"
                 },
                 "6-6": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantWeasel000]{Giant Weasel}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantWeasel000]"
                 },
                 "7-7": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantHyena0000]{Giant Hyena}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGiantHyena0000]"
                 },
                 "8-8": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTiger000000000]{Tiger}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTiger000000000]"
                 }
             }
         },
         "Teleport Mishap": {
-            "name": "Teleport Mishap",
-            "description": "<p><strong>Mishap damage:</strong> [[/damage 3d10 type=force]]</p><p><strong>Off target distance:</strong> [[/r 2d12#Miles]]{2d12 miles} [[/r 1d8#Direction]]{Direction}</p>",
+            "name": "Nieudany Teleport",
+            "description": "<p><strong>Obrażenia przy wpadce:</strong> [[/damage 3d10 type=force]]</p><p><strong>Odległość odchylenia od celu:</strong> [[/r 2d12#Miles]]{2k12 mil} [[/r 1d8#Direction]]{Kierunek}</p>",
             "results": {
                 "1-5": {
-                    "description": "<strong>Very familiar:</strong> Mishap"
+                    "description": "<strong>Bardzo dobrze znane:</strong> Wpadka"
                 },
                 "1-33": {
-                    "description": "<strong>Seen casually:</strong> Mishap"
+                    "description": "<strong>Widziane od niechcenia:</strong> Nieszczęście"
                 },
                 "1-43": {
-                    "description": "<strong>Viewed or described:</strong> Mishap"
+                    "description": "<strong>Obejrzane lub opisane:</strong> Nieszczęście"
                 },
                 "1-50": {
-                    "description": "<strong>False destination:</strong> Mishap"
+                    "description": "<strong>Fałszywy cel podróży:</strong> Nieszczęście"
                 },
                 "1-100": {
-                    "description": "<strong>Linked object:</strong> On target"
+                    "description": "<strong>Powiązany obiekt:</strong> Na celu"
                 },
                 "6-13": {
-                    "description": "<strong>Very familiar:</strong> Similar area"
+                    "description": "<strong>Bardzo dobrze znane:</strong> Podobny obszar"
                 },
                 "14-24": {
-                    "description": "<strong>Very familiar:</strong> Off target"
+                    "description": "<strong>Bardzo dobrze znane:</strong> Odchylenie od celu"
                 },
                 "25-100": {
-                    "description": "<strong>Very familiar:</strong> On target"
+                    "description": "<strong>Bardzo dobrze znane:</strong> Na celu"
                 },
                 "34-43": {
-                    "description": "<strong>Seen casually:</strong> Similar area"
+                    "description": "<strong>Widziany od niechcenia:</strong> Podobny obszar"
                 },
                 "44-53": {
-                    "description": "<strong>Viewed or described:</strong> Similar area"
+                    "description": "<strong>Obejrzane lub opisane:</strong> Podobny obszar"
                 },
                 "51-100": {
-                    "description": "<strong>False destination:</strong> Similar area"
+                    "description": "<strong>Fałszywy cel podróży:</strong> Podobny obszar"
                 },
                 "54-73": {
-                    "description": "<strong>Viewed or described:</strong> Off target"
+                    "description": "<strong>Wyświetlone lub opisane:</strong> Poza celem"
                 },
                 "74-100": {
-                    "description": "<strong>Viewed or described:</strong> On target"
+                    "description": "<strong>Wyświetlone lub opisane:</strong> Na celowniku"
                 }
             }
         },
-        "Throne": {
-            "name": "Throne",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]{Throne}"
-        },
-        "Tiefling, Abyssal": {
-            "name": "Diabelstwo, Otchłanne",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspAbyssalTief]{Tiefling, Abyssal}"
-        },
-        "Tiefling, Chthonic": {
-            "name": "Diabelstwo, Chthoniczne",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspChthonicTie]{Tiefling, Chthonic}"
-        },
-        "Tiefling, Infernal": {
-            "name": "Diabelstwo, Piekielne",
-            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspInfernalTie]{Tiefling, Infernal}"
+        "Tiefling": {
+            "name": "Diabelstwo",
+            "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspTiefling000]"
         },
         "Tiger": {
             "name": "Tygrys",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTiger000000000]{Tiger}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTiger000000000]"
         },
         "Trinkets": {
-            "name": "Bibeloty",
+            "name": "Drobiazgi",
             "results": {
                 "1-1": {
-                    "description": "A mummified goblin hand"
+                    "description": "Zmumifikowana ręka goblina"
                 },
                 "2-2": {
-                    "description": "A crystal that faintly glows in moonlight"
+                    "description": "Kryształ, który delikatnie świeci w świetle księżyca"
                 },
                 "3-3": {
-                    "description": "A gold coin minted in an unknown land"
+                    "description": "Złota moneta wybita w nieznanej krainie"
                 },
                 "4-4": {
-                    "description": "A diary written in a language you don’t know"
+                    "description": "Pamiętnik napisany w języku, którego nie znasz"
                 },
                 "5-5": {
-                    "description": "A brass ring that never tarnishes"
+                    "description": "Mosiężny pierścień, który nigdy nie matowieje"
                 },
                 "6-6": {
-                    "description": "An old chess piece made from glass"
+                    "description": "Stare szachy wykonane ze szkła"
                 },
                 "7-7": {
-                    "description": "A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips"
+                    "description": "Para kości do gry w z kostnych stawów, z czaszką na ściance, na której normalnie widniałoby sześć oczek"
                 },
                 "8-8": {
-                    "description": "A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it"
+                    "description": "Mały posążek przedstawiający koszmarne stworzenie, które sprowadza niepokojące sny, gdy śpisz w jego pobliżu"
                 },
                 "9-9": {
-                    "description": "A lock of someone’s hair"
+                    "description": "Kosmyk czyichś włosów"
                 },
                 "10-10": {
-                    "description": "The deed for a parcel of land in a realm unknown to you"
+                    "description": "Akt własności działki ziemi w krainie, której nie znasz"
                 },
                 "11-11": {
-                    "description": "A 1-ounce block made from an unknown material"
+                    "description": "Bryłka o wadze 1 uncji wykonana z nieznanego materiału"
                 },
                 "12-12": {
-                    "description": "A small cloth doll skewered with needles"
+                    "description": "Mała lalka z tkaniny nabijana igłami"
                 },
                 "13-13": {
-                    "description": "A tooth from an unknown beast"
+                    "description": "Ząb nieznanej bestii"
                 },
                 "14-14": {
-                    "description": "An enormous scale, perhaps from a dragon"
+                    "description": "Ogromna łuska, być może pochodząca od smoka"
                 },
                 "15-15": {
-                    "description": "A bright-green feather"
+                    "description": "Jaskrawozielone pióro"
                 },
                 "16-16": {
-                    "description": "An old divination card bearing your likeness"
+                    "description": "Stara karta wróżebna przedstawiająca twój wizerunek"
                 },
                 "17-17": {
-                    "description": "A glass orb filled with moving smoke"
+                    "description": "Szklana kula wypełniona poruszającym się dymem"
                 },
                 "18-18": {
-                    "description": "A 1-pound egg with a bright-red shell"
+                    "description": "Jajko o wadze 1 funta z jasnoczerwoną skorupką"
                 },
                 "19-19": {
-                    "description": "A pipe that blows bubbles"
+                    "description": "Fajka, z której ulatują bańki mydlane"
                 },
                 "20-20": {
-                    "description": "A glass jar containing a bit of flesh floating in pickling fluid"
+                    "description": "Szklany słój zawierający kawałek mięsa unoszący się w zalewie konserwującej"
                 },
                 "21-21": {
-                    "description": "A gnome-crafted music box that plays a song you dimly remember from your childhood"
+                    "description": "Po mistrzowsku wykonana przez gnoma pozytywka, wygrywająca melodię mgliście pamiętaną z dzieciństwa"
                 },
                 "22-22": {
-                    "description": "A wooden statuette of a smug halfling"
+                    "description": "Drewniana figurka zarozumiałego niziołka"
                 },
                 "23-23": {
-                    "description": "A brass orb etched with strange runes"
+                    "description": "Mosiężna kula pokryta dziwnymi runami"
                 },
                 "24-24": {
-                    "description": "A multicolored stone disk"
+                    "description": "Wielobarwny kamienny dysk"
                 },
                 "25-25": {
-                    "description": "A silver icon of a raven"
+                    "description": "Srebrny wizerunek kruka"
                 },
                 "26-26": {
-                    "description": "A bag containing forty-seven teeth, one of which is rotten"
+                    "description": "Worek zawierający czterdzieści siedem zębów, z których jeden jest zepsuty"
                 },
                 "27-27": {
-                    "description": "A shard of obsidian that always feels warm to the touch"
+                    "description": "Odłamek obsydianu, który zawsze jest ciepły w dotyku"
                 },
                 "28-28": {
-                    "description": "A dragon’s talon strung on a leather necklace"
+                    "description": "Smoczy pazur zawieszony na skórzanym naszyjniku"
                 },
                 "29-29": {
-                    "description": "A pair of old socks"
+                    "description": "Para starych skarpet"
                 },
                 "30-30": {
-                    "description": "A blank book whose pages refuse to hold ink, chalk, graphite, or any other marking"
+                    "description": "Pusta księga, której stron nie da się zapisać atramentem, kredą, grafitem ani żadnym innym środkiem"
                 },
                 "31-31": {
-                    "description": "A silver badge that is a five-pointed star"
+                    "description": "Srebrna odznaka w kształcie pięcioramiennej gwiazdy"
                 },
                 "32-32": {
-                    "description": "A knife that belonged to a relative"
+                    "description": "Nóż należący do krewnego"
                 },
                 "33-33": {
-                    "description": "A glass vial filled with nail clippings"
+                    "description": "Szklana fiolka wypełniona obciętymi paznokciami"
                 },
                 "34-34": {
-                    "description": "A rectangular metal device with two tiny metal cups on one end that throws sparks when wet"
+                    "description": "Prostokątne metalowe urządzenie z dwiema małymi miseczkami na jednym końcu, które iskrzy, gdy zamoknie"
                 },
                 "35-35": {
-                    "description": "A white, sequined glove sized for a human"
+                    "description": "Biała, cekinowa rękawica w rozmiarze ludzkiej dłoni"
                 },
                 "36-36": {
-                    "description": "A vest with one hundred tiny pockets"
+                    "description": "Kamizelka ze stu drobnymi kieszonkami"
                 },
                 "37-37": {
-                    "description": "A weightless stone"
+                    "description": "Kamień pozbawiony ciężaru"
                 },
                 "38-38": {
-                    "description": "A sketch of a goblin"
+                    "description": "Szkic przedstawiający goblina"
                 },
                 "39-39": {
-                    "description": "An empty glass vial that smells of perfume"
+                    "description": "Pusta szklana fiolka o zapachu perfum"
                 },
                 "40-40": {
-                    "description": "A gemstone that looks like a lump of coal when examined by anyone but you"
+                    "description": "Klejnot, który dla wszystkich poza tobą wygląda jak bryła węgla"
                 },
                 "41-41": {
-                    "description": "A scrap of cloth from an old banner"
+                    "description": "Strzęp materiału ze starego sztandaru"
                 },
                 "42-42": {
-                    "description": "A rank insignia from a lost legionnaire"
+                    "description": "Insygnia rangi należąca do zaginionego legionisty"
                 },
                 "43-43": {
-                    "description": "A silver bell without a clapper"
+                    "description": "Srebrny dzwonek bez kołatki"
                 },
                 "44-44": {
-                    "description": "A mechanical canary inside a lamp"
+                    "description": "Mechaniczny kanarek zamknięty w lampie"
                 },
                 "45-45": {
-                    "description": "A miniature chest carved to look like it has numerous feet on the bottom"
+                    "description": "Miniaturowa szkatułka wyrzeźbiona tak, by wyglądała, jakby miała wiele nóżek u spodu"
                 },
                 "46-46": {
-                    "description": "A dead sprite inside a clear glass bottle"
+                    "description": "Martwa chochlikowata istotka zamknięta w przezroczystej szklanej butelce"
                 },
                 "47-47": {
-                    "description": "A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)"
+                    "description": "Metalowa puszka bez żadnego otworu, która wydaje dźwięki, jakby była wypełniona cieczą, piaskiem, pająkami lub potłuczonym szkłem (do wyboru)"
                 },
                 "48-48": {
-                    "description": "A glass orb filled with water, in which swims a clockwork goldfish"
+                    "description": "Szklana kula wypełniona wodą, w której pływa mechaniczna złota rybka"
                 },
                 "49-49": {
-                    "description": "A silver spoon with an M engraved on the handle"
+                    "description": "Srebrna łyżka z wygrawerowaną literą M na trzonku"
                 },
                 "50-50": {
-                    "description": "A whistle made from gold-colored wood"
+                    "description": "Gwizdek wykonany ze złocistego drewna"
                 },
                 "51-51": {
-                    "description": "A dead scarab beetle the size of your hand"
+                    "description": "Martwy skarabeusz wielkości twojej dłoni"
                 },
                 "52-52": {
-                    "description": "Two toy soldiers, one missing a head"
+                    "description": "Dwa ołowiane żołnierzyki, jeden bez głowy"
                 },
                 "53-53": {
-                    "description": "A small box filled with different-sized buttons"
+                    "description": "Małe pudełko wypełnione guzikami różnej wielkości"
                 },
                 "54-54": {
-                    "description": "A candle that can’t be lit"
+                    "description": "Świeca, której nie da się zapalić"
                 },
                 "55-55": {
-                    "description": "A miniature cage with no door"
+                    "description": "Miniaturowa klatka bez drzwi"
                 },
                 "56-56": {
-                    "description": "An old key"
+                    "description": "Stary klucz"
                 },
                 "57-57": {
-                    "description": "An indecipherable treasure map"
+                    "description": "Nieczytelna mapa skarbów"
                 },
                 "58-58": {
-                    "description": "A hilt from a broken sword"
+                    "description": "Rękojeść złamanego miecza"
                 },
                 "59-59": {
-                    "description": "A rabbit’s foot"
+                    "description": "Królicza łapka"
                 },
                 "60-60": {
-                    "description": "A glass eye"
+                    "description": "Szklane oko"
                 },
                 "61-61": {
-                    "description": "A cameo of a hideous person"
+                    "description": "Broszka z wizerunkiem ohydnej osoby"
                 },
                 "62-62": {
-                    "description": "A silver skull the size of a coin"
+                    "description": "Srebrna czaszka wielkości monety"
                 },
                 "63-63": {
-                    "description": "An alabaster mask"
+                    "description": "Alebastrowa maska"
                 },
                 "64-64": {
-                    "description": "A cone of sticky black incense that stinks"
+                    "description": "Stożek lepkiego, czarnego kadzidła o odrażającym zapachu"
                 },
                 "65-65": {
-                    "description": "A nightcap that gives you pleasant dreams when you wear it"
+                    "description": "Czepek nocny, który przynosi przyjemne sny, gdy go nosisz"
                 },
                 "66-66": {
-                    "description": "A single caltrop made from bone"
+                    "description": "Pojedyncza kolczatka wykonana z kości"
                 },
                 "67-67": {
-                    "description": "A gold monocle frame without the lens"
+                    "description": "Złota oprawka monoklu bez soczewki"
                 },
                 "68-68": {
-                    "description": "A 1-inch cube, each side a different color"
+                    "description": "Sześcian o boku 1 cala, z każdą ścianką w innym kolorze"
                 },
                 "69-69": {
-                    "description": "A crystal doorknob"
+                    "description": "Kryształowa gałka do drzwi"
                 },
                 "70-70": {
-                    "description": "A packet filled with pink dust"
+                    "description": "Paczuszka wypełniona różowym pyłem"
                 },
                 "71-71": {
-                    "description": "A fragment of a beautiful song, written as musical notes on two pieces of parchment"
+                    "description": "Fragment pięknej pieśni zapisany nutami na dwóch kawałkach pergaminu"
                 },
                 "72-72": {
-                    "description": "A silver teardrop earring containing a real teardrop"
+                    "description": "Srebrny kolczyk w kształcie łzy zawierający prawdziwą łzę"
                 },
                 "73-73": {
-                    "description": "An eggshell painted with scenes of misery in disturbing detail"
+                    "description": "Skorupka jajka ozdobiona scenami nędzy ukazanymi w niepokojących detalach"
                 },
                 "74-74": {
-                    "description": "A fan that, when unfolded, shows a sleepy cat"
+                    "description": "Wachlarz, który po rozłożeniu ukazuje śpiącego kota"
                 },
                 "75-75": {
-                    "description": "A set of bone pipes"
+                    "description": "Zestaw kościanych fajek"
                 },
                 "76-76": {
-                    "description": "A four-leaf clover pressed inside a book discussing manners and etiquette"
+                    "description": "Czterolistna koniczyna wciśnięta między karty książki o manierach i etykiecie"
                 },
                 "77-77": {
-                    "description": "A sheet of parchment upon which is drawn a mechanical contraption"
+                    "description": "Arkusz pergaminu, na którym widnieje rysunek mechanicznej konstrukcji"
                 },
                 "78-78": {
-                    "description": "An ornate scabbard that fits no blade you have found"
+                    "description": "Zdobiona pochwa, do której nie pasuje żadna znaleziona przez ciebie broń"
                 },
                 "79-79": {
-                    "description": "An invitation to a party where a murder happened"
+                    "description": "Zaproszenie na przyjęcie, podczas którego doszło do morderstwa"
                 },
                 "80-80": {
-                    "description": "A bronze pentacle with an etching of a rat’s head in its center"
+                    "description": "Brązowy amulet w kształcie pentagramu z wyrytą w centrum głową szczura"
                 },
                 "81-81": {
-                    "description": "A purple handkerchief embroidered with the name of an archmage"
+                    "description": "Fioletowa chusteczka z wyhaftowanym imieniem arcymaga"
                 },
                 "82-82": {
-                    "description": "Half a floor plan for a temple, a castle, or another structure"
+                    "description": "Połowa planu świątyni, zamku lub innej budowli"
                 },
                 "83-83": {
-                    "description": "A bit of folded cloth that, when unfolded, turns into a stylish cap"
+                    "description": "Kawałek złożonego materiału, który po rozłożeniu zmienia się w stylową czapkę"
                 },
                 "84-84": {
-                    "description": "A receipt of deposit at a bank in a far-off city"
+                    "description": "Pokwitowanie wpłaty w banku w odległym mieście"
                 },
                 "85-85": {
-                    "description": "A diary with seven missing pages"
+                    "description": "Dziennik z brakującymi siedmioma stronami"
                 },
                 "86-86": {
-                    "description": "An empty silver snuffbox bearing the inscription “dreams” on its lid"
+                    "description": "Pusta srebrna tabakierka z napisem „sny” na wieczku"
                 },
                 "87-87": {
-                    "description": "An iron holy symbol devoted to an unknown god"
+                    "description": "Żelazny święty symbol poświęcony nieznanemu bogu"
                 },
                 "88-88": {
-                    "description": "A book about a legendary hero’s rise and fall, with the last chapter missing"
+                    "description": "Księga o wzlocie i upadku legendarnego bohatera, z brakującym ostatnim rozdziałem"
                 },
                 "89-89": {
-                    "description": "A vial of dragon blood"
+                    "description": "Fiolka ze smoczą krwią"
                 },
                 "90-90": {
-                    "description": "An ancient arrow of elven design"
+                    "description": "Starożytna strzała elfiej roboty"
                 },
                 "91-91": {
-                    "description": "A needle that never bends"
+                    "description": "Igła, która nigdy się nie wygina"
                 },
                 "92-92": {
-                    "description": "An ornate brooch of dwarven design"
+                    "description": "Ozdobna broszka w krasnoludzkim stylu"
                 },
                 "93-93": {
-                    "description": "An empty wine bottle bearing a pretty label that says, “The Wizard of Wines Winery, Red Dragon Crush, 331422-W”"
+                    "description": "Pusta butelka po winie z ozdobną etykietą o treści: „Winnica Maga Win, Tłoczony Czerwony Smok, 331422-W”"
                 },
                 "94-94": {
-                    "description": "A mosaic tile with a multicolored, glazed surface"
+                    "description": "Płytka mozaiki z wielobarwną, błyszczącą powierzchnią"
                 },
                 "95-95": {
-                    "description": "A petrified mouse"
+                    "description": "Skamieniała mysz"
                 },
                 "96-96": {
-                    "description": "A black pirate flag adorned with a dragon’s skull and crossbones"
+                    "description": "Czarna piracka flaga ozdobiona czaszką smoka i skrzyżowanymi piszczelami"
                 },
                 "97-97": {
-                    "description": "A tiny mechanical crab or spider that moves about when it’s not being observed"
+                    "description": "Maleńki mechaniczny krab lub pająk, który porusza się, gdy nikt go nie obserwuje"
                 },
                 "98-98": {
-                    "description": "A glass jar containing lard with a label that reads, “Griffon Grease”"
+                    "description": "Szklany słój zawierający smalec z etykietą „Smar Gryfa”"
                 },
                 "99-99": {
-                    "description": "A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body"
+                    "description": "Drewniane pudełko z ceramicznym dnem, w którym znajduje się żywy robak mający głowę na każdym końcu ciała"
                 },
                 "100-100": {
-                    "description": "A metal urn containing the ashes of a hero"
+                    "description": "Metalowa urna zawierająca prochy bohatera"
                 }
             }
+        },
+        "trQNDzdEF19fadQK": {
+            "name": "Jester",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]"
+        },
+        "Tzf8H1DJyFsmBqaN": {
+            "name": "Jester",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]"
+        },
+        "uA69bAczU0ATdEt4": {
+            "name": "Green",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> A <em>Passwall</em> spell, or another spell of equal or greater level that can open a portal on a solid surface, destroys this layer.</p>"
+        },
+        "v5WZsl3D7AcVp8kv": {
+            "name": "Euryale",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
         },
         "Vampire Resting Places": {
             "name": "Vampire Resting Places",
@@ -2320,13 +2401,9 @@
                 }
             }
         },
-        "Violet": {
-            "name": "Violet",
-            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>"
-        },
-        "Void": {
-            "name": "Void",
-            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]{Void}"
+        "VJ0WNUsuWtNqlr7M": {
+            "name": "Green",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
         },
         "Wand of Wonder Effects": {
             "name": "Wand of Wonder Effects",
@@ -2426,7 +2503,11 @@
         },
         "Weasel": {
             "name": "Łasica",
-            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWeasel00000000]{Weasel}"
+            "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWeasel00000000]"
+        },
+        "WN6avNTrKLMyCRVD": {
+            "name": "Sun",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]"
         },
         "Wraith Manifestations": {
             "name": "Wraith Manifestations",
@@ -2464,21 +2545,29 @@
                 }
             }
         },
-        "Yellow": {
-            "name": "Yellow",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+        "WtYqe4zm1DJyXmI5": {
+            "name": "Orange",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6]] acid damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+        },
+        "XoGa3OMCvqVJ1iUS": {
+            "name": "Sun",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]"
+        },
+        "xzCuVY29JwIHHgbB": {
+            "name": "Void",
+            "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]"
+        },
+        "xZgEE34Oi8lV3z8S": {
+            "name": "Blue",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+        },
+        "Yh9bG6idhWWwUmdS": {
+            "name": "Red",
+            "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+        },
+        "YRy23VFeS34ZU0kN": {
+            "name": "Violet",
+            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>"
         }
-    },
-    "folders": {
-        "Bag of Tricks": "Torba sztuczek",
-        "Creating a Character": "Tworzenie postaci",
-        "Item-Specific Tables": "Item-Specific Tables",
-        "Magic Items": "Magiczne przedmioty",
-        "Monster Details": "Monster Details",
-        "Mysterious Deck": "Mysterious Deck",
-        "Random Magic Item Rarity by Level": "Random Magic Item Rarity by Level",
-        "Reincarnated Lineages": "Reincarnated Lineages",
-        "Sentient Item Attributes": "Sentient Item Attributes",
-        "Spells": "Czary"
     }
 }
