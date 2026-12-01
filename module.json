@@ -53,7 +53,7 @@
       }
     ]
   },
-  "description": "Spolszczenie systemu DnD5e oraz kompendiów SRD dla edycji 5e i 5.5e.",
+  "description": "Spolszczenie systemu dnd5e oraz kompendiów SRD dla edycji 5e i 5.5e.",
   "esmodules": [
     "./babele-register.js",
     "scripts/dnd5e.js",
