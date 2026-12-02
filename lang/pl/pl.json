@@ -4445,7 +4445,7 @@
   "DND5E.RENOWN": {
     "Action": {
       "AddModifier": "Dodaj modyfikator z renomy",
-      "DeleteModifier": "Usuń modyfikator ze sławy"
+      "DeleteModifier": "Usuń modyfikator z renomy"
     },
     "Empty": "Brak modyfikatorów ze sławy. Użyj przycisku <i class=\"fas fa-plus\"></i> powyżej, aby dodać nowy.",
     "FIELDS": {
