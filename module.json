@@ -1,6 +1,6 @@
 {
   "id": "dnd5e_pl",
-  "title": "Polska wersja SRD D&D 5.0",
+  "title": "Polska wersja D&D 5e / 5.5e",
   "version": "vDev",
   "compatibility": {
     "minimum": "14.367",
@@ -53,7 +53,7 @@
       }
     ]
   },
-  "description": "Pełne polskie tłumaczenie zasad podstawowych (Core) D&D 5.0 SRD oraz częściowe tłumaczenie kompendium. Zawiera możliwość podglądu angielskich tytułów i przełączania opisów między polskim a angielskim.",
+  "description": "Spolszczenie systemu dnd5e oraz kompendiów SRD dla edycji 5e i 5.5e.",
   "esmodules": [
     "./babele-register.js",
     "scripts/dnd5e.js",
