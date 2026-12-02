@@ -54,7 +54,7 @@
     "racePl": "Gatunki",
     "raceLegacy": "Rasa",
     "raceLegacyPl": "Rasy",
-    "renown": "Sława",
+    "renown": "Renoma",
     "renownPl": "Sławy",
     "spell": "Czar",
     "spellPl": "Czary",
@@ -7372,7 +7372,7 @@
       }
     },
     "RENOWN": {
-      "Hint": "Włącz opcjonalne śledzenie sławy dla postaci graczy i grup.",
+      "Hint": "Włącz opcjonalne śledzenie renomy dla postaci graczy i grup.",
       "Name": "Punkty renomy"
     },
     "RULESVERSION": {
