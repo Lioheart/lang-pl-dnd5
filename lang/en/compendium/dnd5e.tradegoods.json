@@ -22,6 +22,7 @@
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",

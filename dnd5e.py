@@ -2068,34 +2068,29 @@ def add_activities_to_item(entry: dict, item: dict) -> None:
         if name:
             activity_entry["name"] = name
 
-        activation = activity.get("activation", {})
-
-        condition = (
-            activation.get("condition")
-            if isinstance(activation, dict)
-            else None
-        )
-
+        activation = activity.get("activation")
+        if not isinstance(activation, dict):
+            activation = {}
+        condition = activation.get("condition")
         if isinstance(condition, str) and condition.strip():
             condition_text = condition.strip()
             activity_entry["condition"] = condition_text
             activity_entry["activationCondition"] = condition_text
 
-        activation_value = (
-            activation.get("value")
-            if isinstance(activation, dict)
-            else None
-        )
-
-        # Pobieramy tylko tekst. Wartości liczbowe są pomijane.
+        activation_value = activation.get("value")
         if isinstance(activation_value, str) and activation_value.strip():
             activity_entry["activationValue"] = activation_value.strip()
 
-        chat_flavor = activity.get("description", {}).get("chatFlavor")
-
-        chat_flavor = activity.get("description", {}).get("chatFlavor")
+        description = activity.get("description")
+        chat_flavor = description.get("chatFlavor") if isinstance(description, dict) else None
         if isinstance(chat_flavor, str) and chat_flavor.strip():
             activity_entry["chatFlavor"] = chat_flavor.strip()
+
+        duration = activity.get("duration")
+        if isinstance(duration, dict):
+            duration_special = duration.get("special")
+            if isinstance(duration_special, str) and duration_special.strip():
+                activity_entry["duration"] = duration_special.strip()
 
         target = activity.get("target")
         if isinstance(target, dict):
@@ -2103,7 +2098,9 @@ def add_activities_to_item(entry: dict, item: dict) -> None:
             if isinstance(affects, dict):
                 special = affects.get("special")
                 if isinstance(special, str) and special.strip():
-                    activity_entry["target"] = special.strip()
+                    target_text = special.strip()
+                    activity_entry["target"] = target_text
+                    activity_entry["targetAffects"] = target_text
             template = target.get("template")
             if "target" not in activity_entry and isinstance(template, dict):
                 special = template.get("special")
@@ -2121,8 +2118,6 @@ def add_activities_to_item(entry: dict, item: dict) -> None:
             on_save = damage.get("onSave")
             if isinstance(on_save, str) and on_save.strip():
                 activity_entry["damageOnSave"] = on_save.strip()
-
-        roll = activity.get("roll")
 
         roll = activity.get("roll")
         if isinstance(roll, dict):
@@ -2183,6 +2178,16 @@ def add_advancement_to_item(entry: dict, item: dict) -> None:
         hint = advance.get("hint")
         title = title.strip() if isinstance(title, str) else ""
         hint = hint.strip() if isinstance(hint, str) else ""
+        # D&D 5e wyświetla tytuł domyślny dla ItemGrant z pustym name:
+        # ItemGrantAdvancement._defaultTitle (item-grant.mjs).
+        # Bez tego generator pomija kompletne awanse Class/Subclass Features,
+        # ponieważ w surowym LevelDB zarówno name, jak i hint są puste.
+        if not title and advance.get("type") == "ItemGrant":
+            title = {
+                "class": "Class Features",
+                "subclass": "Subclass Features",
+            }.get(item.get("type"), "")
+
         if not title and not hint:
             continue
 
@@ -2241,24 +2246,12 @@ def populate_dnd5e_item(entry: dict, item: dict, id_index: dict | None = None) -
     if materials:
         entry["materials"] = materials
 
-    # Główny wyzwalacz itemu, np. Shield lub Counterspell.
-    add_nested_string(
-        entry,
-        "activation",
-        item,
-        "system.activation.condition"
-    )
-
-    # Obsługa niestandardowych przypadków, w których activation.value
-    # jest tekstem. Liczby są automatycznie pomijane.
-    add_nested_string(
-        entry,
-        "activationValue",
-        item,
-        "system.activation.value"
-    )
-
-    add_activities_to_item(entry, item)
+    add_nested_string(entry, "chat", item, "system.description.chat")
+    add_nested_string(entry, "unidentified", item, "system.description.unidentified")
+    add_nested_string(entry, "activation", item, "system.activation.condition")
+    add_nested_string(entry, "activationCondition", item, "system.activation.condition")
+    add_nested_string(entry, "activationValue", item, "system.activation.value")
+    add_nested_string(entry, "targetAffects", item, "system.target.affects.special")
 
     add_activities_to_item(entry, item)
     add_effects_to_entry(entry, item.get("effects"), id_index)
@@ -3044,6 +3037,24 @@ def process_files(folders: str, version: str) -> None:
                 # Obsługa advancement także w paczkach Item o niestandardowej
                 # nazwie, które trafiają do tego ogólnego procesora.
                 system_data = new_data.get("system")
+                # Materiały czarów/przedmiotów także w niestandardowych
+                # kompendiach Item, np. options, pbso-player-options.
+                # Identyczne odczytywanie i mapowanie jak w process_item_pack.
+                if is_item_record(new_data):
+                    materials = extract_materials(new_data)
+                    if materials:
+                        entry["materials"] = materials
+                        transifex_dict["mapping"]["materials"] = (
+                            default_item_mapping()["materials"]
+                        )
+                if isinstance(system_data, dict) and isinstance(
+                        system_data.get("activities"), (dict, list)):
+                    add_activities_to_item(entry, new_data)
+                    if "activities" in entry:
+                        transifex_dict["mapping"]["activities"] = (
+                            default_item_mapping()["activities"]
+                        )
+
                 if isinstance(system_data, dict) and isinstance(
                         system_data.get("advancement"), (dict, list)):
                     add_advancement_to_item(entry, new_data)

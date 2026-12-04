@@ -22,6 +22,7 @@
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",
@@ -694,15 +695,18 @@
             "activities": {
                 "Lightning Strike": {
                     "name": "Lightning Strike",
+                    "description": "<p>Call down lightning at a point beneath the storm cloud. Creatures within 5 feet of that point make the spell's Dexterity saving throw against 3d10 Lightning damage.</p>",
                     "chatFlavor": "Bolt strikes a point under the cloud in a 5-ft. radius",
                     "range": "Under the storm cloud",
                     "damageOnSave": "half"
                 },
                 "Cast Spell": {
-                    "name": "Cast Spell"
+                    "name": "Cast Spell",
+                    "description": "<p>Summon a towering storm cloud overhead, gathering thunder and lightning above the battlefield as you take control of the storm.</p>"
                 },
                 "Lightning Strike (Storm)": {
                     "name": "Lightning Strike (Storm)",
+                    "description": "<p>Use this activity for a strike from a storm-enhanced casting. Creatures within 5 feet of the chosen point make the spell's Dexterity saving throw against 4d10 Lightning damage.</p>",
                     "range": "Under the storm cloud",
                     "damageOnSave": "half"
                 }

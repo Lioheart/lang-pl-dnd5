@@ -22,6 +22,7 @@
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",
@@ -194,10 +195,12 @@
             "requirements": "Druid",
             "activities": {
                 "Nature Magician": {
-                    "name": "Nature Magician"
+                    "name": "Nature Magician",
+                    "description": "<p>You can convert uses of Wild Shape into a spell slot (no action required). Choose a number of your unexpended uses of Wild Shape and convert them into a single spell slot, with each use contributing 2 spell levels. For example, if you convert two uses of Wild Shape, you produce a level 4 spell slot. Once you use this benefit, you can't do so again until you finish a Long Rest.</p>"
                 },
                 "Evergreen Wild Shape": {
-                    "name": "Evergreen Wild Shape"
+                    "name": "Evergreen Wild Shape",
+                    "description": "<p>Whenever you roll Initiative and have no uses of Wild Shape left, you regain one expended use of it.</p>"
                 }
             }
         },
@@ -415,7 +418,8 @@
                     "roll": "Bardic Inspiration"
                 },
                 "Regain Inspiration": {
-                    "name": "Regain Inspiration"
+                    "name": "Regain Inspiration",
+                    "description": "<p>When you roll Initiative, you regain expended uses of Bardic Inspiration until you have two if you have fewer than that.</p>"
                 }
             },
             "effects": {
@@ -466,6 +470,7 @@
                     "name": "Divine Strike",
                     "condition": "When you hit a creature with an attack roll using a weapon",
                     "activationCondition": "When you hit a creature with an attack roll using a weapon",
+                    "description": "<p>Once on each of your turns when you hit a creature with an attack roll using a weapon, you can cause the target to take an extra 1d8 Necrotic or Radiant damage (your choice).</p>",
                     "target": "When you a hit a creature with an attack roll using a weapon once per turn",
                     "targetAffects": "When you a hit a creature with an attack roll using a weapon once per turn"
                 },
@@ -473,6 +478,7 @@
                     "name": "Improved Divine Strike",
                     "condition": "When you hit a creature with an attack roll using a weapon",
                     "activationCondition": "When you hit a creature with an attack roll using a weapon",
+                    "description": "<p>Once on each of your turns when you hit a creature with an attack roll using a weapon, you can cause the target to take an extra 2d8 Necrotic or Radiant damage (your choice).</p>",
                     "target": "When you a hit a creature with an attack roll using a weapon once per turn",
                     "targetAffects": "When you a hit a creature with an attack roll using a weapon once per turn"
                 }
@@ -530,19 +536,24 @@
             "requirements": "Barbarian",
             "activities": {
                 "Extra Damage": {
-                    "name": "Extra Damage"
+                    "name": "Extra Damage",
+                    "description": "<p>If you use [[/item Reckless Attack]], you can forgo any Advantage on one Strength-based attack roll of your choice on your turn. The chosen attack roll mustn't have Disadvantage. If the chosen attack roll hits, the target takes an extra [[lookup @scale.brutal-strike.damage]]{1d10} damage of the same type dealt by the weapon or Unarmed Strike.</p>"
                 },
                 "Forceful Blow": {
-                    "name": "Forceful Blow"
+                    "name": "Forceful Blow",
+                    "description": "<p>The target is pushed 15 feet straight away from you. You can then move up to half your &amp;Reference[Speed] straight toward the target without provoking &amp;Reference[Opportunity Attacks].</p>"
                 },
                 "Hamstring Blow": {
-                    "name": "Hamstring Blow"
+                    "name": "Hamstring Blow",
+                    "description": "<p>The target's &amp;Reference[Speed] is reduced by 15 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time - the most recent one.</p>"
                 },
                 "Staggering Blow": {
-                    "name": "Staggering Blow"
+                    "name": "Staggering Blow",
+                    "description": "<p>The target has Disadvantage on the next saving throw it makes, and it can't make &amp;Reference[Opportunity Attacks] until the start of your next turn.</p>"
                 },
                 "Sundering Blow": {
-                    "name": "Sundering Blow"
+                    "name": "Sundering Blow",
+                    "description": "<p>Before the start of your next turn, the next attack roll made by another creature against the target gains a +5 bonus to the roll. An attack roll can gain only one Sundering Blow bonus.</p>"
                 }
             },
             "effects": {
@@ -745,12 +756,14 @@
                     "name": "Poison",
                     "condition": "When you deal Sneak Attack damage",
                     "activationCondition": "When you deal Sneak Attack damage",
+                    "description": "<p>You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the &amp;Reference[Poisoned apply=false] condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.</p><p>To use this effect, you must have a Poisoner’s Kit on your person.</p>",
                     "damageOnSave": "half"
                 },
                 "Trip": {
                     "name": "Trip",
                     "condition": "When you deal Snack Attack damage",
                     "activationCondition": "When you deal Snack Attack damage",
+                    "description": "<p>If the target is Large or smaller, it must succeed on a Dexterity saving throw or have the &amp;Reference[Prone apply=false] condition.</p>",
                     "target": "Larger or smaller",
                     "targetAffects": "Larger or smaller",
                     "damageOnSave": "half"
@@ -758,7 +771,8 @@
                 "Withdraw": {
                     "name": "Withdraw",
                     "condition": "When you deal Sneak Attack damage",
-                    "activationCondition": "When you deal Sneak Attack damage"
+                    "activationCondition": "When you deal Sneak Attack damage",
+                    "description": "<p>Immediately after the attack, you move up to half your &amp;Reference[Speed] without provoking Opportunity Attacks.</p>"
                 }
             }
         },
@@ -817,7 +831,8 @@
                 "Multiattack Defense": {
                     "name": "Multiattack Defense",
                     "condition": "When a creature hits you with an attack roll",
-                    "activationCondition": "When a creature hits you with an attack roll"
+                    "activationCondition": "When a creature hits you with an attack roll",
+                    "description": "<p>When a creature hits you with an attack roll, that creature has Disadvantage on all other attack rolls against you this turn.</p>"
                 }
             },
             "effects": {
@@ -892,18 +907,21 @@
                     "name": "Daze",
                     "condition": "When you deal Sneak Attack damage",
                     "activationCondition": "When you deal Sneak Attack damage",
+                    "description": "<p>The target must succeed on a Constitution saving throw, or on its next turn, it can do only one of the following: move or take an action or a Bonus Action.</p>",
                     "damageOnSave": "half"
                 },
                 "Knock Out": {
                     "name": "Knock Out",
                     "condition": "When you deal Sneak Attack damage",
                     "activationCondition": "When you deal Sneak Attack damage",
+                    "description": "<p>The target must succeed on a Constitution saving throw, or it has the &amp;Reference[Unconscious apply=false] condition for 1 minute or until it takes any damage. The Unconscious target repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>",
                     "damageOnSave": "half"
                 },
                 "Obscure": {
                     "name": "Obscure",
                     "condition": "When you deal Sneak Attack damage",
                     "activationCondition": "When you deal Sneak Attack damage",
+                    "description": "<p>The target must succeed on a Dexterity saving throw, or it has the &amp;Reference[Blinded apply=false] condition until the end of its next turn.</p>",
                     "damageOnSave": "half"
                 }
             },
@@ -924,7 +942,8 @@
             "requirements": "Life Domain",
             "activities": {
                 "Enchant Healing Spell": {
-                    "name": "Enchant Healing Spell"
+                    "name": "Enchant Healing Spell",
+                    "description": "<p>Apply the Disciple of Life enchantment to a qualifying healing spell on your character.</p>"
                 }
             },
             "effects": {
@@ -941,7 +960,8 @@
                 "Reroll Saving Throw": {
                     "name": "Reroll Saving Throw",
                     "condition": "When you make a saving throw and fail",
-                    "activationCondition": "When you make a saving throw and fail"
+                    "activationCondition": "When you make a saving throw and fail",
+                    "description": "<p>Whenever you make a saving throw and fail, you can expend 1 Focus Point to reroll it, and you must use the new roll.</p>"
                 }
             },
             "effects": {
@@ -1332,7 +1352,8 @@
                 "Improved Primal Strike": {
                     "name": "Improved Primal Strike",
                     "condition": "When you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape",
-                    "activationCondition": "When you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape"
+                    "activationCondition": "When you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape",
+                    "description": "<p>Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape, you can cause the target to take an extra 2d8 cold, fire, lightning, or thunder damage (choose when you hit).</p>"
                 }
             }
         },
@@ -1419,10 +1440,12 @@
             "requirements": "Thief",
             "activities": {
                 "Sleight of Hand": {
-                    "name": "Sleight of Hand"
+                    "name": "Sleight of Hand",
+                    "description": "<p>Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves’ Tools or to pick a pocket.</p>"
                 },
                 "Use an Object": {
-                    "name": "Use an Object"
+                    "name": "Use an Object",
+                    "description": "<p>Take the &amp;Reference[Utilize] action, or take the &amp;Reference[Magic] action to use a magic item that requires that action.</p>"
                 }
             }
         },
@@ -1641,10 +1664,12 @@
             "requirements": "Sorcerer",
             "activities": {
                 "Regain Spell Slot": {
-                    "name": "Regain Spell Slot"
+                    "name": "Regain Spell Slot",
+                    "description": "<p>As a Bonus Action, you can transform unexpended Sorcery Points into one spell slot. The Creating Spell Slots table shows the cost of creating a spell slot of a given level, and it lists the minimum Sorcerer level you must be to create a slot. You can create a spell slot no higher than level 5.</p><p>Any spell slot you create with this feature vanishes when you finish a Long Rest.</p>"
                 },
                 "Regain Sorcery Points": {
-                    "name": "Regain Sorcery Points"
+                    "name": "Regain Sorcery Points",
+                    "description": "<p>You can expend a spell slot to gain a number of Sorcery Points equal to the slot’s level (no action required).</p>"
                 }
             }
         },
@@ -1768,7 +1793,8 @@
                 "Colossus Slayer": {
                     "name": "Colossus Slayer",
                     "condition": "Once per turn when you hit a creature with a weapon",
-                    "activationCondition": "Once per turn when you hit a creature with a weapon"
+                    "activationCondition": "Once per turn when you hit a creature with a weapon",
+                    "description": "<p>Your tenacity can wear down even the most resilient foes. When you hit a creature with a weapon, the weapon deals an extra 1d8 damage to the target if it’s missing any of its Hit Points. You can deal this extra damage only once per turn.</p>"
                 }
             }
         },
@@ -1892,6 +1918,7 @@
             "activities": {
                 "Resistance": {
                     "name": "Resistance",
+                    "description": "<p>When the familiar takes damage, you can take a Reaction to grant it Resistance against that damage.</p>",
                     "target": "Your familiar",
                     "targetAffects": "Your familiar"
                 },
@@ -1908,6 +1935,7 @@
                 },
                 "Quick Attack": {
                     "name": "Quick Attack",
+                    "description": "<p>As a Bonus Action, you can command the familiar to take the &amp;Reference[Attack] action.</p>",
                     "chatFlavor": "The familiar takes the Attack action",
                     "target": "the familiar",
                     "targetAffects": "the familiar"
@@ -2051,17 +2079,20 @@
                 "Extra Damage": {
                     "name": "Extra Damage",
                     "condition": "When you hit a creature with your pact weapon",
-                    "activationCondition": "When you hit a creature with your pact weapon"
+                    "activationCondition": "When you hit a creature with your pact weapon",
+                    "description": "<p>Once per turn when you hit a creature with your pact weapon, you can deal an extra 1d6 Necrotic, Psychic, or Radiant damage (your choice) to the creature.</p>"
                 },
                 "Heal (Largest Hit Die)": {
                     "name": "Heal (Largest Hit Die)",
                     "condition": "Once per turn when you hit a creature with your pact weapon",
-                    "activationCondition": "Once per turn when you hit a creature with your pact weapon"
+                    "activationCondition": "Once per turn when you hit a creature with your pact weapon",
+                    "description": "<p>You can expend one of your Hit Point Dice to roll it and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point).</p>"
                 },
                 "Heal (Smallest Hit Die)": {
                     "name": "Heal (Smallest Hit Die)",
                     "condition": "Once per turn when you hit a creature with your pact weapon",
-                    "activationCondition": "Once per turn when you hit a creature with your pact weapon"
+                    "activationCondition": "Once per turn when you hit a creature with your pact weapon",
+                    "description": "<p>You can expend one of your Hit Point Dice to roll it and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point).</p>"
                 }
             }
         },
@@ -2074,7 +2105,8 @@
                     "name": "Perform Esoteric Rite"
                 },
                 "Perform Master Rite": {
-                    "name": "Perform Master Rite"
+                    "name": "Perform Master Rite",
+                    "description": "<p>You can perform an esoteric rite for 1 minute. At the end of it, you regain all your expended Pact Magic spell slots. Once you use this feature, you can’t do so again until you finish a Long Rest.</p>"
                 }
             }
         },
@@ -2243,29 +2275,37 @@
             "activities": {
                 "Flurry of Blows": {
                     "name": "Flurry of Blows",
+                    "description": "<p>You can expend 1 Focus Point to make two Unarmed Strikes as a Bonus Action.</p>",
                     "chatFlavor": "Make two [[/item Unarmed Strike]]{Unarmed Strikes}"
                 },
                 "Patient Defense (Focus Point)": {
-                    "name": "Patient Defense (Focus Point)"
+                    "name": "Patient Defense (Focus Point)",
+                    "description": "<p>You can expend 1 Focus Point to take both the &amp;Reference[Disengage] and the &amp;Reference[Dodge] actions as a Bonus Action.</p>"
                 },
                 "Patient Defense": {
-                    "name": "Patient Defense"
+                    "name": "Patient Defense",
+                    "description": "<p>You can take the &amp;Reference[Disengage] action as a Bonus Action.</p>"
                 },
                 "Step of the Wind": {
-                    "name": "Step of the Wind"
+                    "name": "Step of the Wind",
+                    "description": "<p>You can take the &amp;Reference[Dash] action as a Bonus Action.</p>"
                 },
                 "Step of the Wind (Focus Point)": {
-                    "name": "Step of the Wind (Focus Point)"
+                    "name": "Step of the Wind (Focus Point)",
+                    "description": "<p>You can expend 1 Focus Point to take both the &amp;Reference[Disengage] and &amp;Reference[Dash] actions as a Bonus Action, and your jump distance is doubled for the turn.</p>"
                 },
                 "Flurry of Blows (Heightened)": {
                     "name": "Flurry of Blows (Heightened)",
+                    "description": "<p>You can expend 1 Focus Point to make three Unarmed Strikes as a Bonus Action.</p>",
                     "chatFlavor": "Make two [[/item Unarmed Strike]]{Unarmed Strikes}"
                 },
                 "Patient Defense (Focus Point, Heightened)": {
-                    "name": "Patient Defense (Focus Point, Heightened)"
+                    "name": "Patient Defense (Focus Point, Heightened)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbmnkMonksFocus.Activity.7xj7b6e8tDznDSrE inline classes=\"hide-in-embed\"]</p><p>When you expend a Focus Point to use Patient Defense, you gain a number of Temporary Hit Points equal to two rolls of your Martial Arts die.</p>"
                 },
                 "Step of the Wind (Focus Point, Heightened)": {
-                    "name": "Step of the Wind (Focus Point, Heightened)"
+                    "name": "Step of the Wind (Focus Point, Heightened)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbmnkMonksFocus.Activity.Iv2YrISquTZWEjjN inline classes=\"hide-in-embed\"]</p><p>When you expend a Focus Point to use Step of the Wind, you can choose a willing creature within 5 feet of yourself that is Large or smaller. You move the creature with you until the end of your turn. The creature's movement doesn't provoke Opportunity Attacks.</p>"
                 }
             }
         },
@@ -2298,10 +2338,12 @@
             "requirements": "Circle of Land",
             "activities": {
                 "Cast Spell": {
-                    "name": "Cast Spell"
+                    "name": "Cast Spell",
+                    "description": "<p>You can cast one of the level 1+ spells that you have prepared from your Circle Spells feature without expending a spell slot, and you must finish a Long Rest before you do so again.</p>"
                 },
                 "Recover Spell Slots": {
-                    "name": "Recover Spell Slots"
+                    "name": "Recover Spell Slots",
+                    "description": "<p>When you finish a Short Rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your Druid level (round up, currently [[lookup @classes.druid.levels]]), and none of them can be level 6+. For example, if you're a level 6 Druid, you can recover up to three levels' worth of spell slots. You can recover a level 3 spell slot, a level 2 and a level 1 spell slot, or three level 1 spell slots. Once you recover spell slots with this feature, you can't do so again until you finish a Long Rest.</p>"
                 }
             }
         },
@@ -2311,19 +2353,24 @@
             "requirements": "Circle of Land",
             "activities": {
                 "Place Sanctuary (Arid)": {
-                    "name": "Place Sanctuary (Arid)"
+                    "name": "Place Sanctuary (Arid)",
+                    "description": "<p>As a &amp;Reference[Magic] action, you can expend a use of your Wild Shape and cause spectral trees and vines to appear in a 15-foot Cube on the ground within 120 feet of yourself. They last there for 1 minute or until you have the &amp;Reference[Incapacitated apply=false] condition or die. You and your allies have &amp;Reference[Half Cover] while in that area, and your allies gain the current &amp;Reference[Resistance] of your Nature's Ward while there.</p>"
                 },
                 "Move": {
-                    "name": "Move"
+                    "name": "Move",
+                    "description": "<p>As a Bonus Action, you can move the Cube up to 60 feet to ground within 120 feet of yourself.</p>"
                 },
                 "Place Sanctuary (Polar)": {
-                    "name": "Place Sanctuary (Polar)"
+                    "name": "Place Sanctuary (Polar)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbdrdNaturesSan.Activity.dnd5eactivity000 inline]</p>"
                 },
                 "Place Sanctuary (Temperate)": {
-                    "name": "Place Sanctuary (Temperate)"
+                    "name": "Place Sanctuary (Temperate)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbdrdNaturesSan.Activity.dnd5eactivity000 inline]</p>"
                 },
                 "Place Sanctuary (Tropical)": {
-                    "name": "Place Sanctuary (Tropical)"
+                    "name": "Place Sanctuary (Tropical)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbdrdNaturesSan.Activity.dnd5eactivity000 inline]</p>"
                 }
             }
         },
@@ -2408,18 +2455,21 @@
                 "Addle": {
                     "name": "Addle",
                     "condition": "Whenever you hit a creature with an attack granted by your Flurry of Blows",
-                    "activationCondition": "Whenever you hit a creature with an attack granted by your Flurry of Blows"
+                    "activationCondition": "Whenever you hit a creature with an attack granted by your Flurry of Blows",
+                    "description": "<p>The target can't make Opportunity Attacks until the start of its next turn.</p>"
                 },
                 "Push": {
                     "name": "Push",
                     "condition": "Whenever you hit a creature with an attack granted by your Flurry of Blows",
                     "activationCondition": "Whenever you hit a creature with an attack granted by your Flurry of Blows",
+                    "description": "<p>The target must succeed on a Strength saving throw or be pushed up to 15 feet away from you.</p>",
                     "damageOnSave": "half"
                 },
                 "Topple": {
                     "name": "Topple",
                     "condition": "Whenever you hit a creature with an attack granted by your Flurry of Blows",
                     "activationCondition": "Whenever you hit a creature with an attack granted by your Flurry of Blows",
+                    "description": "<p>The target must succeed on a Dexterity saving throw or have the &amp;Reference[Prone apply=false] condition.</p>",
                     "damageOnSave": "half"
                 }
             },
@@ -2695,20 +2745,24 @@
             "requirements": "Cleric",
             "activities": {
                 "Divine Spark: Heal": {
-                    "name": "Divine Spark: Heal"
+                    "name": "Divine Spark: Heal",
+                    "description": "<p>As a &amp;Reference[Magic] action, you point your Holy Symbol at another creature you can see within 30 feet of yourself and focus divine energy at it. Roll 1d8 and add your Wisdom modifier. You either restore Hit Points to the creature equal to that total or force the creature to make a Constitution saving throw. On a failed save, the creature takes Necrotic or Radiant damage (your choice) equal to that total. On a successful save, the creature takes half as much damage (round down).</p><p>You roll an additional d8 when you reach Cleric levels 7 (2d8), 13 (3d8), and 18 (4d8).</p>"
                 },
                 "Divine Spark: Save": {
                     "name": "Divine Spark: Save",
+                    "description": "<p>As a &amp;Reference[Magic] action, you point your Holy Symbol at another creature you can see within 30 feet of yourself and focus divine energy at it. Roll 1d8 and add your Wisdom modifier. You either restore Hit Points to the creature equal to that total or force the creature to make a Constitution saving throw. On a failed save, the creature takes Necrotic or Radiant damage (your choice) equal to that total. On a successful save, the creature takes half as much damage (round down).</p><p>You roll an additional d8 when you reach Cleric levels 7 (2d8), 13 (3d8), and 18 (4d8).</p>",
                     "damageOnSave": "half"
                 },
                 "Turn Undead": {
                     "name": "Turn Undead",
+                    "description": "<p>As a &amp;Reference[Magic] action, you present your Holy Symbol and censure Undead creatures. Each Undead of your choice within 30 feet of you must make a Wisdom saving throw. If the creature fails its save, it has the &amp;Reference[Frightened apply=false] and &amp;Reference[Incapacitated apply=false] conditions for 1 minute. For that duration, it tries to move as far from you as it can on its turns. This effect ends early on the creature if it takes any damage, if you have the Incapacitated condition, or if you die.</p>",
                     "target": "Undead of your choice",
                     "targetAffects": "Undead of your choice",
                     "damageOnSave": "half"
                 },
                 "Sear Undead": {
                     "name": "Sear Undead",
+                    "description": "<p>As a &amp;Reference[Magic] action, you present your Holy Symbol and censure Undead creatures. Each Undead of your choice within 30 feet of you must make a Wisdom saving throw. If the creature fails its save, it has the &amp;Reference[Frightened apply=false] and &amp;Reference[Incapacitated apply=false] conditions for 1 minute. For that duration, it tries to move as far from you as it can on its turns. This effect ends early on the creature if it takes any damage, if you have the Incapacitated condition, or if you die.</p><p>Whenever you use Turn Undead, you can roll a number of d8s equal to your Wisdom modifier (minimum of 1d8, currently [[lookup @abilities.wis.mod]]) and add the rolls together. Each Undead that fails its saving throw against that use of Turn Undead takes Radiant damage equal to the roll's total. This damage doesn't end the turn effect.</p>",
                     "target": "Undead of your choice",
                     "targetAffects": "Undead of your choice",
                     "damageOnSave": "none"
@@ -2819,7 +2873,8 @@
             "description": "<p>You can channel divine energy directly from the Outer Planes, using it to fuel magical effects. You start with one such effect: Divine Sense, which is described below. Other Paladin features give additional Channel Divinity effect options. Each time you use this class's Channel Divinity, you choose which effect from this class to create.</p><p>You can use this class's Channel Divinity twice. You regain one of its expended uses when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. You gain an additional use when you reach Paladin level 11.</p><p>If a Channel Divinity effect requires a saving throw, the DC equals the spell save DC from this class's Spellcasting feature.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbpdnChannelDiv.Activity.kjHydAAcspH9wVPI caption=false cite=false nameStyle=inline]</p><section id=\"secret-lIHCt32JLE7PAUbn\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Divine Sense</strong> activity includes an Active Effect but it does not automatically reveal the given creatures.</p></section>",
             "activities": {
                 "Divine Sense": {
-                    "name": "Divine Sense"
+                    "name": "Divine Sense",
+                    "description": "<p>As a Bonus Action, you can open your awareness to detect Celestials, Fiends, and Undead. For the next 10 minutes or until you have the &amp;Reference[Incapacitated apply=false] condition, you know the location of any creature of those types within 60 feet of yourself, and you know its creature type. Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHallow0000]{Hallow} spell.</p>"
                 }
             },
             "effects": {
@@ -3674,7 +3729,8 @@
                 "Stealth Attack": {
                     "name": "Stealth Attack",
                     "condition": "When you deal Sneak Attack damage",
-                    "activationCondition": "When you deal Sneak Attack damage"
+                    "activationCondition": "When you deal Sneak Attack damage",
+                    "description": "<p>If you have the &amp;Reference[Hide] action’s &amp;Reference[Invisible apply=false] condition, this attack doesn’t end that condition on you if you end the turn behind &amp;Reference[Three-Quarters Cover] or &amp;Reference[Total Cover].</p>"
                 }
             }
         },
@@ -3686,7 +3742,8 @@
                 "Heroic Rally": {
                     "name": "Heroic Rally",
                     "condition": "if Bloodied",
-                    "activationCondition": "if Bloodied"
+                    "activationCondition": "if Bloodied",
+                    "description": "<p>At the start of each of your turns, you regain Hit Points equal to 5 plus your Constitution modifier if you are &amp;Reference[Bloodied apply=false] and have at least 1 Hit Point.</p>"
                 }
             },
             "effects": {
@@ -3797,10 +3854,12 @@
             "description": "<p>Primal forces now help fuel you on your journeys, granting you the following benefits.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrTireless00.Activity.T17ZXCxvxeDwPoz5 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrTireless00.Activity.y2cSZJxteG7Yew0u caption=false cite=false nameStyle=inline]</p>",
             "activities": {
                 "Temporary Hit Points": {
-                    "name": "Temporary Hit Points"
+                    "name": "Temporary Hit Points",
+                    "description": "<p>As a &amp;Reference[Magic] action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>"
                 },
                 "Decrease Exhaustion": {
-                    "name": "Decrease Exhaustion"
+                    "name": "Decrease Exhaustion",
+                    "description": "<p>Whenever you finish a Short Rest, your Exhaustion level, if any, decreases by 1.</p>"
                 }
             }
         },
@@ -3896,7 +3955,8 @@
                 "Use Scroll": {
                     "name": "Use Scroll",
                     "condition": "When you attemp to use a Spell Scroll higher than level 1",
-                    "activationCondition": "When you attemp to use a Spell Scroll higher than level 1"
+                    "activationCondition": "When you attemp to use a Spell Scroll higher than level 1",
+                    "description": "<p>You can use any <em>Spell Scroll,</em> using Intelligence as your spellcasting ability for the spell. If the spell is a cantrip or a level 1 spell, you can cast it reliably. If the scroll contains a higher-level spell, you must first succeed on an Intelligence (Arcana) check (DC 10 plus the spell’s level). On a successful check, you cast the spell from the scroll. On a failed check, the scroll disintegrates.</p>"
                 }
             },
             "effects": {
@@ -4016,12 +4076,14 @@
             "requirements": "Druid",
             "activities": {
                 "Regain Spell Slot": {
-                    "name": "Regain Spell Slot"
+                    "name": "Regain Spell Slot",
+                    "description": "<p>You can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can't do so again until you finish a Long Rest.</p>"
                 },
                 "Regain Wild Shape": {
                     "name": "Regain Wild Shape",
                     "condition": "Once on each of your turns",
-                    "activationCondition": "Once on each of your turns"
+                    "activationCondition": "Once on each of your turns",
+                    "description": "<p>Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).</p>"
                 }
             }
         },
