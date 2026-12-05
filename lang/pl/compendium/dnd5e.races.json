@@ -22,6 +22,7 @@
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",
@@ -133,7 +134,7 @@
             "activities": {
                 "Exhale Acid": {
                     "name": "Zioń kwasem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -144,7 +145,7 @@
             "activities": {
                 "Exhale Lightning": {
                     "name": "Zioń błyskawicami",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -155,7 +156,7 @@
             "activities": {
                 "Exhale Fire": {
                     "name": "Zioń ogniem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -171,7 +172,7 @@
             "activities": {
                 "Exhale Lightning": {
                     "name": "Zioń błyskawicami",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -182,7 +183,7 @@
             "activities": {
                 "Exhale Acid": {
                     "name": "Zioń kwasem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -238,7 +239,7 @@
             "activities": {
                 "Exhale Fire": {
                     "name": "Zioń ogniem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -249,7 +250,7 @@
             "activities": {
                 "Exhale Poison": {
                     "name": "Zioń trucizną",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -383,7 +384,7 @@
             "activities": {
                 "Exhale Fire": {
                     "name": "Zioń ogniem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -428,7 +429,7 @@
             "activities": {
                 "Exhale Ice": {
                     "name": "Zioń zimnem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         },
@@ -489,7 +490,7 @@
             "activities": {
                 "Exhale Ice": {
                     "name": "Zioń zimnem",
-                    "damageOnSave": "połowa"
+                    "damageOnSave": "half"
                 }
             }
         }
