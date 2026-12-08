@@ -40,8 +40,8 @@
     "containerPl": "Pojemniki",
     "class": "Klasa",
     "classPl": "Klasy",
-    "consumable": "Materiał eksploatacyjny",
-    "consumablePl": "Materiały eksploatacyjne",
+    "consumable": "Przedmiot zużywalny",
+    "consumablePl": "Przedmioty zużywalne",
     "equipment": "Wyposażenie",
     "equipmentPl": "Wyposażenie",
     "facility": "Struktura",
@@ -55,7 +55,7 @@
     "raceLegacy": "Rasa",
     "raceLegacyPl": "Rasy",
     "renown": "Renoma",
-    "renownPl": "Renoma",
+    "renownPl": "Renomy",
     "spell": "Czar",
     "spellPl": "Czary",
     "subclass": "Podklasa",
@@ -2128,7 +2128,7 @@
         "label": "Premia magiczna"
       },
       "properties": {
-        "label": "Właściwości materiałów eksploatacyjnych"
+        "label": "Właściwości przedmiotów zużywalnych"
       },
       "uses": {
         "autoDestroy": {
@@ -2180,7 +2180,7 @@
       }
     }
   },
-  "DND5E.ConsumableUseWarnStart": "Ten materiał eksploatacyjny ma",
+  "DND5E.ConsumableUseWarnStart": "Ten przedmiot zużywalny ma",
   "DND5E.ConsumableUseWarnEnd": "aktualnej jednostki",
   "DND5E.ConsumableUnitWarn": "pozostało jednostek",
   "DND5E.ConsumableLastChargeWarn": "Jest to ostatni ładunek tej jednostki, a jego zużycie spowoduje zmniejszenie ilości sztuk o 1",
@@ -3874,13 +3874,13 @@
   "DND5E.ItemAttackFlatHint": "Jeśli zaznaczone, nie dodawaj biegłości, modyfikatora Cech, ani żadnych innych premii do ataku, z wyjątkiem tych zawartych tutaj.",
   "DND5E.ItemBackgroundDetails": "Szczegóły pochodzenia",
   "DND5E.ItemClassDetails": "Szczegóły klasy",
-  "DND5E.ItemConsumableActivation": "Aktywacja materiałów eksploatacyjnych",
-  "DND5E.ItemConsumableUsage": "Użycia materiałów eksploatacyjnych",
-  "DND5E.ItemConsumableDetails": "Szczegóły materiałów eksploatacyjnych",
-  "DND5E.ItemConsumableProperties": "Właściwości materiałów eksploatacyjnych",
-  "DND5E.ItemConsumableStatus": "Status materiałów eksploatacyjnych",
+  "DND5E.ItemConsumableActivation": "Aktywacja przedmiotów zużywalnych",
+  "DND5E.ItemConsumableUsage": "Użycia przedmiotów zużywalnych",
+  "DND5E.ItemConsumableDetails": "Szczegóły przedmiotów zużywalnych",
+  "DND5E.ItemConsumableProperties": "Właściwości przedmiotów zużywalnych",
+  "DND5E.ItemConsumableStatus": "Status przedmiotów zużywalnych",
   "DND5E.ItemConsumableSubtype": "Rodzaj {category}",
-  "DND5E.ItemConsumableType": "Rodzaj materiału eksploatacyjnego",
+  "DND5E.ItemConsumableType": "Rodzaj przedmiotu zużywalnego",
   "DND5E.ItemCreate": "Utwórz przedmiot",
   "DND5E.ItemCritThreshold": "Próg Trafienia Krytycznego",
   "DND5E.ItemCritExtraDamage": "Dodatkowe obrażenia Trafienia Krytycznego",
@@ -6341,11 +6341,11 @@
     "Categories": {
       "Any": "Dowolny",
       "Arcana": "Wiedza tajemna",
-      "Armaments": "Broń i uzbrojenie",
+      "Armaments": "Uzbrojenie",
       "Implements": "Przybory",
-      "Individual": "Jednostka",
+      "Individual": "Osobisty",
       "None": "Brak",
-      "Relics": "Artefakty"
+      "Relics": "Relikwie"
     },
     "Configuration": {
       "Label": "Skarb",
