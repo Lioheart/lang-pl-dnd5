@@ -15,16 +15,16 @@
     "entries": {
         "Acid Breath Weapon": {
             "name": "Zionięcie kwasem",
-            "description": "<p>Twoje zionięcie zadaje obrażenia od kwasu.</p>"
+            "description": "<p>Twoje Zionięcie zadaje obrażenia od Kwasu.</p>"
         },
         "Acid Immunity": {
-            "name": "Niepodatność na kwas"
+            "name": "Niepodatność na obrażenia od Kwasu"
         },
         "Acid Resistance": {
-            "name": "Odporność na kwas"
+            "name": "Odporność na obrażenia od Kwasu"
         },
         "Acid Vulnerability": {
-            "name": "Podatność na kwas"
+            "name": "Podatność na obrażenia od Kwasu"
         },
         "Acrobatics Advantage": {
             "name": "Ułatwienie w testach Akrobatyki"
@@ -33,7 +33,7 @@
             "name": "Utrudnienie w testach Akrobatyki"
         },
         "Advantage on Ability Checks": {
-            "name": "Ułatwienie w testach Cech"
+            "name": "Ułatwienie w testach cech"
         },
         "Advantage on Attacks": {
             "name": "Ułatwienie w testach ataku"
@@ -42,7 +42,7 @@
             "name": "Ułatwienie w testach i rzutach obronnych"
         },
         "Advantage on D20 Tests": {
-            "name": "Ułatwienie w testach d20"
+            "name": "Ułatwienie w Testach K20"
         },
         "Advantage on Melee Attacks": {
             "name": "Ułatwienie w testach ataku wręcz"
@@ -51,7 +51,7 @@
             "name": "Ułatwienie w testach ataku wręcz czarem"
         },
         "Advantage on Melee Weapon Attacks": {
-            "name": "Ułatwienie w testach ataku wręcz bronią białą"
+            "name": "Ułatwienie w testach ataku wręcz bronią"
         },
         "Advantage on Ranged Attacks": {
             "name": "Ułatwienie w testach ataku dystansowego"
@@ -60,7 +60,7 @@
             "name": "Ułatwienie w testach ataku dystansowego czarem"
         },
         "Advantage on Ranged Weapon Attacks": {
-            "name": "Ułatwienie w testach ataku bronią dystansową"
+            "name": "Ułatwienie w testach ataku dystansowego bronią"
         },
         "Advantage on Saving Throws": {
             "name": "Ułatwienie w rzutach obronnych"
@@ -94,7 +94,7 @@
         },
         "Aura of Life": {
             "name": "Aura życia",
-            "description": "<p>Dopóki ty i twoi sprzymierzeńcy znajdujecie się w obrębie aury, macie odporność na obrażenia nekrotyczne, a wasze maksymalne punkty wytrzymałości nie mogą zostać obniżone. Jeśli sojusznik z 0 PW rozpoczyna swoją turę w zasięgu aury, odzyskuje [[/healing 1 type=healing]]{1 PW}.</p>"
+            "description": "<p>Znajdując się wewnątrz aury, ty oraz twoi sojusznicy zyskujecie Odporność na obrażenia Nekrotyczne, a wasze maksymalne Punkty wytrzymałości nie mogą zostać zmniejszone. Jeśli sojusznik mający 0 Punktów wytrzymałości rozpoczyna swoją turę w aurze, odzyskuje [[/healing 1 type=healing]]{1 Punkt wytrzymałości}.</p>"
         },
         "Bleeding": {
             "name": "Krwawiący"
@@ -109,13 +109,13 @@
             "name": "Niepodatność na oślepienie"
         },
         "Bludgeoning Immunity": {
-            "name": "Niepodatność na obrażenia obuchowe"
+            "name": "Niepodatność na obrażenia Obuchowe"
         },
         "Bludgeoning Resistance": {
-            "name": "Odporność na obrażenia obuchowe"
+            "name": "Odporność na obrażenia Obuchowe"
         },
         "Bludgeoning Vulnerability": {
-            "name": "Podatność na obrażenia obuchowe"
+            "name": "Podatność na obrażenia Obuchowe"
         },
         "Burning": {
             "name": "Płonący"
@@ -130,7 +130,7 @@
             "name": "Ułatwienie w testach i rzutach obronnych na Charyzmę"
         },
         "Charisma Check & Save Disadvantage": {
-            "name": "Ułatwienie w rzutach obronnych na Charyzmę"
+            "name": "Utrudnienie w testach i rzutach obronnych na Charyzmę"
         },
         "Charisma Check Advantage": {
             "name": "Ułatwienie w testach Charyzmy"
@@ -151,20 +151,20 @@
             "name": "Niepodatność na zauroczenie"
         },
         "Climb Speed": {
-            "name": "Szybkość wspinania"
+            "name": "Szybkość wspinaczki"
         },
         "Cold Breath Weapon": {
             "name": "Zionięcie zimnem",
-            "description": "<p>Twoje zionięcie zadaje obrażenia od zimna.</p>"
+            "description": "<p>Twoje Zionięcie zadaje obrażenia od Zimna.</p>"
         },
         "Cold Immunity": {
-            "name": "Niepodatność na zimno"
+            "name": "Niepodatność na obrażenia od Zimna"
         },
         "Cold Resistance": {
-            "name": "Odporność na zimno"
+            "name": "Odporność na obrażenia od Zimna"
         },
         "Cold Vulnerability": {
-            "name": "Podatność na zimno"
+            "name": "Podatność na obrażenia od Zimna"
         },
         "Constitution Check & Save Advantage": {
             "name": "Ułatwienie w testach i rzutach obronnych na Kondycję"
@@ -230,7 +230,7 @@
             "name": "Utrudnienie w rzutach obronnych na Zręczność"
         },
         "Disadvantage on Ability Checks": {
-            "name": "Utrudnienie w testach Cech"
+            "name": "Utrudnienie w testach cech"
         },
         "Disadvantage on Attacks": {
             "name": "Utrudnienie w testach ataku"
@@ -239,7 +239,7 @@
             "name": "Utrudnienie w testach i rzutach obronnych"
         },
         "Disadvantage on D20 Tests": {
-            "name": "Utrudnienie w testach d20"
+            "name": "Utrudnienie w Testach K20"
         },
         "Disadvantage on Melee Attacks": {
             "name": "Utrudnienie w testach ataku wręcz"
@@ -248,7 +248,7 @@
             "name": "Utrudnienie w testach ataku wręcz czarem"
         },
         "Disadvantage on Melee Weapon Attacks": {
-            "name": "Utrudnienie w testach ataku wręcz bronią białą"
+            "name": "Utrudnienie w testach ataku wręcz bronią"
         },
         "Disadvantage on Ranged Attacks": {
             "name": "Utrudnienie w testach ataku dystansowego"
@@ -257,7 +257,7 @@
             "name": "Utrudnienie w testach ataku dystansowego czarem"
         },
         "Disadvantage on Ranged Weapon Attacks": {
-            "name": "Utrudnienie w testach ataku bronią dystansową"
+            "name": "Utrudnienie w testach ataku dystansowego bronią"
         },
         "Disadvantage on Saving Throws": {
             "name": "Utrudnienie w rzutach obronnych"
@@ -278,7 +278,7 @@
             "name": "Niepodatność na choroby"
         },
         "Disengaged": {
-            "name": "Odstąpienie"
+            "name": "Odstępujący"
         },
         "Dodging": {
             "name": "Unikający"
@@ -294,32 +294,32 @@
         },
         "Fire Breath Weapon": {
             "name": "Zionięcie ogniem",
-            "description": "<p>Twoje zionięcie zadaje obrażenia od ognia.</p>"
+            "description": "<p>Twoje Zionięcie zadaje obrażenia od Ognia.</p>"
         },
         "Fire Immunity": {
-            "name": "Niepodatność na ogień"
+            "name": "Niepodatność na obrażenia od Ognia"
         },
         "Fire Resistance": {
-            "name": "Odporność na ogień"
+            "name": "Odporność na obrażenia od Ognia"
         },
         "Fire Vulnerability": {
-            "name": "Podatność na ogień"
+            "name": "Podatność na obrażenia od Ognia"
         },
         "Fly Speed": {
             "name": "Szybkość lotu"
         },
         "Flying Steed": {
             "name": "Latający wierzchowiec",
-            "description": "<p>Wierzchowiec ma Szybkość Lotu 60 stóp, jeśli został przywołany przez czar poziomu 4 lub wyższego.</p>"
+            "description": "<p>Wierzchowiec ma Szybkość lotu 60 stóp, jeśli został przyzwany czarem 4. kręgu lub wyższego.</p>"
         },
         "Force Immunity": {
-            "name": "Niepodatność na moc"
+            "name": "Niepodatność na obrażenia od Mocy"
         },
         "Force Resistance": {
-            "name": "Odporność na moc"
+            "name": "Odporność na obrażenia od Mocy"
         },
         "Force Vulnerability": {
-            "name": "Podatność na moc"
+            "name": "Podatność na obrażenia od Mocy"
         },
         "Frightened": {
             "name": "Przerażony"
@@ -334,7 +334,7 @@
             "name": "Niepodatność na pochwycenie"
         },
         "Half Cover": {
-            "name": "Połowa osłony"
+            "name": "Połowiczna osłona"
         },
         "History Advantage": {
             "name": "Ułatwienie w testach Historii"
@@ -352,10 +352,10 @@
             "name": "Niepodatność na obezwładnienie"
         },
         "Initiative Advantage": {
-            "name": "Ułatwienie w testach inicjatywy"
+            "name": "Ułatwienie w rzutach na Inicjatywę"
         },
         "Initiative Disadvantage": {
-            "name": "Utrudnienie w testach inicjatywy"
+            "name": "Utrudnienie w rzutach na Inicjatywę"
         },
         "Insight Advantage": {
             "name": "Ułatwienie w testach Intuicji"
@@ -401,16 +401,16 @@
         },
         "Lightning Breath Weapon": {
             "name": "Zionięcie elektrycznością",
-            "description": "<p>Twoje zionięcie zadaje obrażenia od elektryczności.</p>"
+            "description": "<p>Twoje Zionięcie zadaje obrażenia od Elektryczności.</p>"
         },
         "Lightning Immunity": {
-            "name": "Niepodatność na elektryczność"
+            "name": "Niepodatność na obrażenia od Elektryczności"
         },
         "Lightning Resistance": {
-            "name": "Odporność na elektryczność"
+            "name": "Odporność na obrażenia od Elektryczności"
         },
         "Lightning Vulnerability": {
-            "name": "Podatność na elektryczność"
+            "name": "Podatność na obrażenia od Elektryczności"
         },
         "Malnutrition": {
             "name": "Niedożywiony"
@@ -431,19 +431,19 @@
             "name": "Utrudnienie w testach Przyrody"
         },
         "Necrotic Immunity": {
-            "name": "Niepodatność na nekrotyczność"
+            "name": "Niepodatność na obrażenia Nekrotyczne"
         },
         "Necrotic Resistance": {
-            "name": "Odporność na obrażenia nekrotyczne"
+            "name": "Odporność na obrażenia Nekrotyczne"
         },
         "Necrotic Vulnerability": {
-            "name": "Podatność na nekrotyczność"
+            "name": "Podatność na obrażenia Nekrotyczne"
         },
         "No Opportunity Attacks": {
-            "name": "Brak ataków okazyjnych"
+            "name": "Brak Ataków okazyjnych"
         },
         "No Reactions": {
-            "name": "Brak reakcji"
+            "name": "Brak Reakcji"
         },
         "Paralyzed": {
             "name": "Sparaliżowany"
@@ -477,29 +477,29 @@
         },
         "phbeffSilenced00": {
             "name": "Wyciszony",
-            "description": "<p>Każda istota lub obiekt znajdujący się w całości wewnątrz sfery ma niepodatność na obrażenia od dźwięku. Ponadto istoty są ogłuchłe, dopóki znajdują się w całości w jej obrębie. Rzucanie czaru zawierającego komponent werbalny jest tam niemożliwe.</p>"
+            "description": "<p>Każda istota lub obiekt całkowicie znajdujący się wewnątrz Sfery ma Niepodatność na obrażenia od Dźwięku, a istoty mają stan Ogłuchły, gdy znajdują się w niej w całości. Rzucenie czaru z komponentem Werbalnym jest tam niemożliwe.</p>"
         },
         "Piercing Immunity": {
-            "name": "Niepodatność na obrażenia kłute"
+            "name": "Niepodatność na obrażenia Kłute"
         },
         "Piercing Resistance": {
-            "name": "Odporność na obrażenia kłute"
+            "name": "Odporność na obrażenia Kłute"
         },
         "Piercing Vulnerability": {
-            "name": "Podatność na obrażenia kłute"
+            "name": "Podatność na obrażenia Kłute"
         },
         "Poison Breath Weapon": {
             "name": "Zionięcie trucizną",
-            "description": "<p>Twoje zionięcie zadaje obrażenia od trucizny.</p>"
+            "description": "<p>Twoje Zionięcie zadaje obrażenia od Trucizny.</p>"
         },
         "Poison Immunity": {
-            "name": "Niepodatność na truciznę"
+            "name": "Niepodatność na obrażenia od Trucizny"
         },
         "Poison Resistance": {
-            "name": "Odporność na trucizny"
+            "name": "Odporność na obrażenia od Trucizny"
         },
         "Poison Vulnerability": {
-            "name": "Podatność na truciznę"
+            "name": "Podatność na obrażenia od Trucizny"
         },
         "Poisoned": {
             "name": "Zatruty"
@@ -514,22 +514,22 @@
             "name": "Niepodatność na powalenie"
         },
         "Psychic Immunity": {
-            "name": "Niepodatność na obrażenia psychiczne"
+            "name": "Niepodatność na obrażenia Psychiczne"
         },
         "Psychic Resistance": {
-            "name": "Odporność na obrażenia psychiczne"
+            "name": "Odporność na obrażenia Psychiczne"
         },
         "Psychic Vulnerability": {
-            "name": "Podatność na obrażenia psychiczne"
+            "name": "Podatność na obrażenia Psychiczne"
         },
         "Radiant Immunity": {
-            "name": "Niepodatność na światłość"
+            "name": "Niepodatność na obrażenia od Światłości"
         },
         "Radiant Resistance": {
-            "name": "Odporność na światłość"
+            "name": "Odporność na obrażenia od Światłości"
         },
         "Radiant Vulnerability": {
-            "name": "Podatność na światłość"
+            "name": "Podatność na obrażenia od Światłości"
         },
         "Religion Advantage": {
             "name": "Ułatwienie w testach Religii"
@@ -553,13 +553,13 @@
             "name": "Niepodatność na wyciszenie"
         },
         "Slashing Immunity": {
-            "name": "Niepodatność na obrażenia cięte"
+            "name": "Niepodatność na obrażenia Cięte"
         },
         "Slashing Resistance": {
-            "name": "Odporność na obrażenia cięte"
+            "name": "Odporność na obrażenia Cięte"
         },
         "Slashing Vulnerability": {
-            "name": "Podatność na obrażenia cięte"
+            "name": "Podatność na obrażenia Cięte"
         },
         "Sleight of Hand Advantage": {
             "name": "Ułatwienie w testach Zwinnych dłoni"
@@ -568,10 +568,10 @@
             "name": "Utrudnienie w testach Zwinnych dłoni"
         },
         "Speed Doubled": {
-            "name": "Podwojona szybkość"
+            "name": "Podwojona Szybkość"
         },
         "Speed Halved": {
-            "name": "Połowa szybkości"
+            "name": "Połowa Szybkości"
         },
         "Speed is 0": {
             "name": "Szybkość wynosi 0"
@@ -628,19 +628,19 @@
             "name": "Szybkość pływania"
         },
         "Three-Quarters Cover": {
-            "name": "Osłona na trzy czwarte"
+            "name": "Trzy czwarte osłony"
         },
         "Thunder Immunity": {
-            "name": "Niepodatność na dźwięk"
+            "name": "Niepodatność na obrażenia od Dźwięku"
         },
         "Thunder Resistance": {
-            "name": "Odporność na dźwięk"
+            "name": "Odporność na obrażenia od Dźwięku"
         },
         "Thunder Vulnerability": {
-            "name": "Podatność na dźwięk"
+            "name": "Podatność na obrażenia od Dźwięku"
         },
         "Total Cover": {
-            "name": "Osłona całkowita"
+            "name": "Całkowita osłona"
         },
         "Transformed": {
             "name": "Przekształcony"
@@ -677,24 +677,24 @@
         }
     },
     "folders": {
-        "Ability Check & Save Advantage": "Ułatwienie w testach Cech i Rzutach obronnych",
-        "Ability Check & Save Disadvantage": "Utrudnienie w testach Cech i Rzutach obronnych",
-        "Ability Check Advantage": "Ułatwienie w testach Cech",
-        "Ability Check Disadvantage": "Utrudnienie w testach Cech",
+        "Ability Check & Save Advantage": "Ułatwienie w testach cech i rzutach obronnych",
+        "Ability Check & Save Disadvantage": "Utrudnienie w testach cech i rzutach obronnych",
+        "Ability Check Advantage": "Ułatwienie w testach cech",
+        "Ability Check Disadvantage": "Utrudnienie w testach cech",
         "Ability Save Advantage": "Ułatwienie w rzutach obronnych",
         "Ability Save Disadvantage": "Utrudnienie w rzutach obronnych",
-        "Attack Advantage": "Ułatwienie w ataku",
-        "Attack Disadvantage": "Utrudnienie w ataku",
+        "Attack Advantage": "Ułatwienie w testach ataku",
+        "Attack Disadvantage": "Utrudnienie w testach ataku",
         "Condition Immunities": "Niepodatności na stany",
         "Conditions": "Stany",
-        "D20 Tests": "Test K20",
+        "D20 Tests": "Testy K20",
         "Damage Immunities": "Niepodatności na obrażenia",
         "Damage Resistances": "Odporności na obrażenia",
         "Damage Vulnerabilities": "Podatności na obrażenia",
         "Dragonborn": "Drakon",
         "Skill Advantage": "Ułatwienie w testach umiejętności",
         "Skill Disadvantage": "Utrudnienie w testach umiejętności",
-        "Species": "Gatunek",
+        "Species": "Gatunki",
         "Speeds": "Szybkości",
         "Spells": "Czary"
     }
