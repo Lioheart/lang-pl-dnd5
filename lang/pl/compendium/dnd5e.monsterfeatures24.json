@@ -16,6 +16,7 @@
                 "type"
             ],
             "mapping": {
+                "description": "description.value",
                 "name": "name",
                 "condition": "activation.condition",
                 "chatFlavor": "description.chatFlavor",

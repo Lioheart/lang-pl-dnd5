@@ -18,6 +18,7 @@
                 "type"
             ],
             "mapping": {
+                "description": "description.value",
                 "name": "name",
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",

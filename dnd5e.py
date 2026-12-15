@@ -3,12 +3,17 @@ Pobiera najnowszy system D&D 5e dla Foundry VTT z manifestu system.json,
 rozpakowuje paczki systemu i eksportuje zawartość LevelDB do plików JSON.
 
 Plik został przygotowany na podstawie skryptu crucible.py.
+
+Opcja --sync-pl-mappings aktualizuje mapowania opisów w kompendiach PL.
 """
 
+import argparse
 import json
 import os
 import pathlib
+import re
 import shutil
+import tempfile
 import zipfile
 from urllib.request import urlretrieve
 
@@ -3216,7 +3221,67 @@ def move_json_files(version_dnd5e: str) -> None:
             print(f"Błąd przy pliku {file_path.name}: {e}")
 
 
-if __name__ == '__main__':
+def sync_polish_compendium_mappings(compendium_dir: pathlib.Path) -> int:
+    """Uzupełnia mapowania opisów w katalogu PL po pobraniu tłumaczeń."""
+    if not compendium_dir.is_dir():
+        raise FileNotFoundError(f"Brak katalogu kompendiów: {compendium_dir}")
+
+    activity_description = default_item_mapping()["activities"]["mapping"]["description"]
+    effect_description = active_effect_mapping()["description"]
+    updates: dict[pathlib.Path, bytes] = {}
+
+    for path in sorted(compendium_dir.glob("*.json")):
+        original = path.read_bytes().decode("utf-8")
+        try:
+            catalog = json.loads(original)
+        except json.JSONDecodeError as error:
+            raise ValueError(f"{path}: {error}") from error
+
+        if not isinstance(catalog, dict) or not isinstance(catalog.get("mapping"), dict):
+            continue
+
+        mapping = catalog["mapping"]
+        changed = False
+        for activity_path in ("activities", "items.mapping.activities"):
+            activities = get_nested_value(mapping, activity_path)
+            if (
+                not isinstance(activities, dict)
+                or activities.get("path") != "system.activities"
+                or activities.get("converter") != "structured"
+            ):
+                continue
+
+            fields = activities.get("mapping")
+            if isinstance(fields, dict) and "description" not in fields:
+                activities["mapping"] = {"description": activity_description, **fields}
+                changed = True
+
+        if path.name == "dnd5e.effects.json" and mapping.get("description") == "opis":
+            mapping["description"] = effect_description
+            changed = True
+
+        if changed:
+            indentation = re.search(r'(?m)^([ \t]+)"', original)
+            indent = indentation[1] if indentation else None
+            newline = "\r\n" if "\r\n" in original else "\n"
+            suffix = original[len(original.rstrip("\r\n")):]
+            updated = json.dumps(catalog, ensure_ascii=False, indent=indent)
+            updates[path] = (updated.replace("\n", newline) + suffix).encode("utf-8")
+
+    if updates:
+        with tempfile.TemporaryDirectory(dir=compendium_dir) as temp_dir:
+            staging = pathlib.Path(temp_dir)
+            for path, content in updates.items():
+                target = staging / path.name
+                target.write_bytes(content)
+                shutil.copymode(path, target)
+            for path in updates:
+                (staging / path.name).replace(path)
+
+    return len(updates)
+
+
+def generate_srd() -> None:
     dnd5e_url = "https://github.com/foundryvtt/dnd5e/releases/latest/download/system.json"
 
     path_dnd5e, headers_dnd5e = urlretrieve(dnd5e_url, 'dnd5e.json')
@@ -3247,3 +3312,21 @@ if __name__ == '__main__':
     process_files(folder, version_dnd5e)
     move_json_files(version_dnd5e)
     copy_en_json(version_dnd5e)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--sync-pl-mappings",
+        nargs="?",
+        type=pathlib.Path,
+        const=pathlib.Path(__file__).resolve().parent / "lang" / "pl" / "compendium",
+        metavar="KATALOG",
+        help="Uzupełnia mapowania opisów w PL. Domyślnie używa lang/pl/compendium.",
+    )
+    args = parser.parse_args()
+    if args.sync_pl_mappings is not None:
+        updated_count = sync_polish_compendium_mappings(args.sync_pl_mappings)
+        print(f"Zaktualizowano mapowania w {updated_count} plikach PL.")
+    else:
+        generate_srd()

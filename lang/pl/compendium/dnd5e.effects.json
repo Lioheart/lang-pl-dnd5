@@ -2,7 +2,7 @@
     "label": "Aktywne efekty",
     "mapping": {
         "name": "name",
-        "description": "opis",
+        "description": "description",
         "changes": {
             "path": "changes",
             "converter": "structured",
