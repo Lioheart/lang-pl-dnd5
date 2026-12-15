@@ -977,7 +977,7 @@
                     "name": "Wyślij samą albo przywołaj",
                     "target": "Latająca miotła",
                     "targetAffects": "Latająca miotła",
-                    "range": "a familiar destination you have named"
+                    "range": "znane ci miejsce, które wskazałeś"
                 }
             },
             "effects": {
@@ -2651,7 +2651,7 @@
                     "chatFlavor": "Przy trafieniu: [[/save ability=con dc=17]] przeciw stanowi Ogłuszony",
                     "target": "Z wyjątkiem siebie",
                     "targetAffects": "Z wyjątkiem siebie",
-                    "range": "long range of 60 feet"
+                    "range": "zasięg daleki 60 stóp"
                 },
                 "Giants' Bane (On Crit)": {
                     "name": "Zguba gigantów (przy krytyku)",
@@ -4719,8 +4719,8 @@
             }
         },
         "Pouch": {
-            "name": "Torba",
-            "description": "<p>Torba mieści do 6 funtów w objętości jednej piątej stopy sześciennej.</p>"
+            "name": "Sakiewka",
+            "description": "<p>Sakiewka mieści do 6 funtów w objętości jednej piątej stopy sześciennej.</p>"
         },
         "Priest's Pack": {
             "name": "Zestaw kapłana",
@@ -5088,10 +5088,10 @@
         },
         "Robe of Stars": {
             "name": "Szata gwiazd",
-            "description": "<p><em>Cudowny przedmiot, bardzo rzadki (wymaga zestrojenia)</em></p><p>Ta czarna lub ciemnogranatowa szata jest wyszywana małymi białymi albo srebrnymi gwiazdkami. Gdy ją nosisz, zyskujesz premię +1 do rzutów obronnych.</p><p>Sześć gwiazd wyszytych u góry na przodzie szaty jest wyraźnie większych od pozostałych. Gdy nosisz tę szatę, możesz akcją Magii oderwać jedną z tych gwiazd i zużyć ją, aby rzucić czar @UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi] w wersji 5. kręgu. Każdego dnia o zmierzchu na szacie pojawia się z powrotem 1k6 oderwanych gwiazd.</p><p>Gdy nosisz szatę, możesz akcją Magii przenieść się na Sferę astralną wraz ze wszystkim, co masz na sobie i niesiesz. Pozostajesz tam, dopóki akcją Magii nie wrócisz na sferę, na której byłeś. Pojawiasz się z powrotem w ostatnio zajmowanym miejscu, a jeśli jest ono zajęte, w najbliższym wolnym miejscu.</p><section class=\"secret\" id=\"secret-a1r37HVL7VTqMrwu\"><p><strong>Notatka Foundry</strong></p><p>Aktywność <strong>Wejdź na Sferę astralną / Wyjdź z niej</strong> zawiera szablon o boku 5 stóp, którym możesz oznaczyć miejsce, w którym opuściłeś Sferę astralną.</p></section>",
+            "description": "<p><em>Cudowny przedmiot, bardzo rzadki (wymaga zestrojenia)</em></p><p>Ta czarna lub ciemnogranatowa szata jest wyszywana małymi białymi albo srebrnymi gwiazdkami. Gdy ją nosisz, zyskujesz premię +1 do rzutów obronnych.</p><p>Sześć gwiazd wyszytych u góry na przodzie szaty jest wyraźnie większych od pozostałych. Gdy nosisz tę szatę, możesz akcją Magii oderwać jedną z tych gwiazd i zużyć ją, aby rzucić czar @UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi] w wersji 5. kręgu. Każdego dnia o zmierzchu na szacie pojawia się z powrotem 1k6 oderwanych gwiazd.</p><p>Gdy nosisz szatę, możesz akcją Magii przenieść się na Sferę Astralną wraz ze wszystkim, co masz na sobie i niesiesz. Pozostajesz tam, dopóki akcją Magii nie wrócisz na sferę, na której byłeś. Pojawiasz się z powrotem w ostatnio zajmowanym miejscu, a jeśli jest ono zajęte, w najbliższym wolnym miejscu.</p><section class=\"secret\" id=\"secret-a1r37HVL7VTqMrwu\"><p><strong>Notatka Foundry</strong></p><p>Aktywność <strong>Wejdź na Sferę Astralną / Wyjdź z niej</strong> zawiera szablon o boku 5 stóp, którym możesz oznaczyć miejsce, w którym opuściłeś Sferę Astralną.</p></section>",
             "activities": {
                 "Enter/Exit Astral Plane": {
-                    "name": "Wejdź na Sferę astralną / Wyjdź z niej"
+                    "name": "Wejdź na Sferę Astralną / Wyjdź z niej"
                 }
             },
             "effects": {
@@ -6740,7 +6740,7 @@
         "Artisan": "Rzemieślnik",
         "Bags of Tricks": "Torby sztuczek",
         "Belts of Giant Strength": "Pasy Siły Olbrzyma",
-        "Consumables": "Materiały eksploatacyjne",
+        "Consumables": "Przedmioty zużywalne",
         "Containers": "Pojemniki",
         "Druidic Focus": "Druidyczny fetysz",
         "Elemental Gems": "Klejnoty żywiołów",
@@ -6769,7 +6769,7 @@
         "Scrolls": "Zwoje",
         "Simple Melee": "Prosta do walki wręcz",
         "Simple Ranged": "Proste zasięgowe",
-        "Spell Scrolls": "Spell Scrolls",
+        "Spell Scrolls": "Magiczne zwoje",
         "Spellcasting Focuses": "Magiczne fokusy",
         "Staff": "Kostur",
         "Supplemental": "Dodatkowe",
