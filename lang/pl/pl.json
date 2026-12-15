@@ -237,7 +237,7 @@
   "DND5E.ActionRSAK": "Atak dystansowy czarem",
   "DND5E.ActionRWAK": "Atak dystansowy bronią",
   "DND5E.ActionSave": "Rzut obronny",
-  "DND5E.ActionSumm": "Przywołanie",
+  "DND5E.ActionSumm": "Przyzwanie",
   "DND5E.ActionUtil": "Użytkowy",
   "DND5E.ActionWarningNoItem": "Żądany przedmiot {item} już nie istnieje u Aktora {name}",
   "DND5E.ActionWarningNoToken": "Aby skorzystać z tej opcji, musisz posiadać jeden lub więcej kontrolowanych tokenów.",
@@ -453,9 +453,9 @@
   },
   "DND5E.ACTOR": {
     "Warning": {
-      "CreateActor": "Aby przywołać bezpośrednio z kompendium, musisz mieć uprawnienie \"Utwórz nowych aktorów\".",
+      "CreateActor": "Aby przyzwać bezpośrednio z kompendium, musisz mieć uprawnienie \"Utwórz nowych aktorów\".",
       "InvalidItem": "Przedmioty typu {itemType} nie mogą zostać dodane do aktora {actorType}.",
-      "NoActor": "Nie można znaleźć aktora z identyfikatorem UUID '{uuid}' do przywołania.",
+      "NoActor": "Nie można znaleźć aktora z identyfikatorem UUID '{uuid}' do przyzwania.",
       "Singleton": "Do aktora {actorType} można dodać tylko jeden przedmiot typu {itemType}."
     }
   },
@@ -601,7 +601,7 @@
         "Roll": "Rzut"
       },
       "Hint": "Śledź Punkty wytrzymałości gracza dla każdego poziomu klasy.",
-      "MaxAtFirstLevel": "Maksimum na 1 poziomie: <strong>{max}</strong>",
+      "MaxAtFirstLevel": "Maksimum na 1. poziomie: <strong>{max}</strong>",
       "Options": "Opcje",
       "Starting": "Punkty wytrzymałości na 1. poziomie",
       "TakeAverage": "Weź średnią",
@@ -644,7 +644,7 @@
           "level": {
             "Available": "Dowolny dostępny krąg (łącznie ze sztuczkami)",
             "AvailableNoCantrips": "Dowolny dostępny krąg (bez sztuczek)",
-            "hint": "Zezwalaj tylko na wybór zaklęć z tego kręgu.",
+            "hint": "Zezwalaj tylko na wybór czarów z tego kręgu.",
             "label": "Krąg czaru"
           },
           "list": {
@@ -684,7 +684,7 @@
         "NoOriginal": "Nie można już zastąpić poprzednio wybranej opcji.",
         "SpellLevelAvailable": "Tylko czary {level} lub niższego kręgu mogą być wybrane przy tym awansie.",
         "SpellLevelSpecific": "Tylko czary {level} kręgu mogą być wybrane przy tym awansie.",
-        "SpellList": "W ramach tego awansu można wybierać tylko czary dostępne na liście zaklęć {lists}.",
+        "SpellList": "W ramach tego awansu można wybierać tylko czary z listy czarów {lists}.",
         "SpellSchool": "Do tego awansu można wybrać tylko czary szkoły: {schools}."
       }
     },
@@ -1187,7 +1187,7 @@
           },
           "classification": {
             "label": "Klasyfikacja ataku",
-            "hint": "Czy jest to atak bez broni, bronią lub zaklęciem?"
+            "hint": "Czy jest to atak bez broni, bronią czy czarem?"
           }
         }
       },
@@ -2850,8 +2850,8 @@
       "Target": "Cel"
     },
     "RIDER": {
-      "Activity": "Aktywność jeźdźca zaklęcia",
-      "Effect": "Efekt jeźdźca zaklęcia",
+      "Activity": "Dodatkowa aktywność zaklinania",
+      "Effect": "Dodatkowy efekt zaklinania",
       "FIELDS": {
         "rider": {
           "statuses": {
@@ -2888,7 +2888,7 @@
       "effects.element": {
         "level": {
           "label": "Limit poziomu",
-          "hint": "Zakres poziomów wymaganych do użycia tego zaklęcia.",
+          "hint": "Zakres poziomów wymaganych do użycia tego zaklinania.",
           "max": {
             "label": "Poziom maksymalny"
           },
@@ -2900,15 +2900,15 @@
           "label": "Załączony",
           "activity": {
             "label": "Dodatkowe aktywności",
-            "hint": "Te dodatkowe efekty zostaną dodane do zaklętego przedmiotu po dodaniu tego zaklęcia i usunięte po usunięciu zaklęcia."
+            "hint": "Te dodatkowe aktywności zostaną dodane do zaklętego przedmiotu po nałożeniu tego zaklinania i usunięte po jego usunięciu."
           },
           "effect": {
             "label": "Dodatkowe efekty",
-            "hint": "Te dodatkowe efekty zostaną dodane do zaklętego przedmiotu po dodaniu tego zaklęcia i usunięte po usunięciu zaklęcia."
+            "hint": "Te dodatkowe efekty zostaną dodane do zaklętego przedmiotu po nałożeniu tego zaklinania i usunięte po jego usunięciu."
           },
           "item": {
             "label": "Dodatkowe przedmioty",
-            "hint": "Te dodatkowe przedmioty zostaną dodane do ekwipunku istoty, gdy jeden z jej przedmiotów zostanie zaklęty. Zostaną usunięte, jeśli zaklęcie zostanie usunięte."
+            "hint": "Te dodatkowe przedmioty zostaną dodane do istoty, gdy jeden z jej przedmiotów zostanie zaklęty, i usunięte, jeśli zaklinanie zostanie usunięte."
           }
         }
       },
@@ -2920,70 +2920,70 @@
         },
         "self": {
           "label": "Automatyczne zaklinanie siebie",
-          "hint": "Automatycznie zastosuj wybrane zaklęcie do przedmiotu zawierającego tę aktywność, kiedy ta zostaje użyta oraz usuń jego efekt, gdy aktywność ponownie zostanie użyta."
+          "hint": "Automatycznie nałóż wybrane zaklinanie na przedmiot zawierający tę aktywność, gdy zostanie użyta, i usuń je przy jej ponownym użyciu."
         }
       },
       "restrictions": {
         "label": "Ograniczenia",
-        "hint": "Ograniczenia dotyczące rodzaju przedmiotu, na który można zastosować to zaklęcie.",
+        "hint": "Ograniczenia dotyczące rodzaju przedmiotu, na który można nałożyć to zaklinanie.",
         "allowMagical": {
           "label": "Zezwalaj na magiczne przedmioty",
           "hint": "Pozwól zakląć przedmioty fizyczne, które już są magiczne."
         },
         "categories": {
           "label": "Dopuszczalne kategorie",
-          "hint": "Konkretne kategorie przedmiotów, na które można zastosować to zaklęcie."
+          "hint": "Konkretne kategorie przedmiotów, na które można nałożyć to zaklinanie."
         },
         "properties": {
           "label": "Dopuszczalne właściwości",
-          "hint": "Konkretne właściwości przedmiotu, które muszą być obecne, aby można było zastosować to zaklęcie."
+          "hint": "Konkretne właściwości przedmiotu, które muszą być obecne, aby można było nałożyć to zaklinanie."
         },
         "type": {
           "label": "Rodzaj przedmiotu",
-          "hint": "Rodzaj przedmiotu, na który można zastosować to zaklęcie.",
+          "hint": "Rodzaj przedmiotu, na który można nałożyć to zaklinanie.",
           "Any": "Dowolny rodzaj pozwalający na zaklinanie"
         }
       }
     },
     "DropArea": "Umieść przedmiot tutaj, aby zastosować zaklinanie…",
-    "Enchanted": "{Current} &sol; {max} zaklętych",
+    "Enchanted": "{current} &sol; {max} zaklętych",
     "Enchantment": {
       "Action": {
-        "Create": "Utwórz zaklęcie",
-        "Delete": "Usuń zaklęcie",
+        "Create": "Utwórz zaklinanie",
+        "Delete": "Usuń zaklinanie",
         "Dissociate": "Odłącz zaklinanie"
       },
       "Active": "{name} (aktywny)",
-      "Empty": "Brak powiązanych zaklęć. Użyj przycisku <i class=\"fas fa-plus\"></i> powyżej, aby utworzyć zaklęcie, lub wybierz istniejące z listy."
+      "Empty": "Brak powiązanych zaklinań. Użyj przycisku <i class=\"fas fa-plus\"></i> powyżej, aby utworzyć zaklinanie, lub wybierz istniejące z listy."
     },
-    "Hint": "Zastosuj zaklęcie przedmiotu, które modyfikuje jego statystyki lub funkcjonalność.",
+    "Hint": "Nałóż na przedmiot zaklinanie, które zmienia jego statystyki lub działanie.",
     "SECTIONS": {
       "Enchanting": "Zaklinanie",
-      "Enchantments": "Zaklęcia",
+      "Enchantments": "Zaklinania",
       "Restrictions": "Ograniczenia"
     },
     "Title": "Zaklinanie",
     "Warning": {
-      "ConcentrationEnded": "Nie można zastosować tego zaklęcia, ponieważ koncentracja została przerwana.",
+      "ConcentrationEnded": "Nie można nałożyć tego zaklinania, ponieważ Koncentracja została przerwana.",
       "MissingProperty": "Aby zakląć przedmiot, musi on mieć jedną z następujących właściwości: {validProperties}.",
       "NoMagicalItems": "Nie można zakląć przedmiotów, które już są magiczne.",
       "NoTargetActor": "Zaklinanie z kompendium wymaga przydzielonej postaci lub wybrania tokenu.",
-      "NoSubtype": "Tylko przedmioty rodzaju {allowedType} mogą być zaklinane tym zaklęciem, ale ten przedmiot nie ma podtypu.",
-      "WrongType": "{incorrectType} nie można zaczarować tym zaklęciem, dozwolone są tylko {allowedType}."
+      "NoSubtype": "Tym zaklinaniem można zaklinać tylko przedmioty rodzaju {allowedType}, a ten przedmiot nie ma podtypu.",
+      "WrongType": "Przedmiotów rodzaju {incorrectType} nie można zaklinać tym zaklinaniem; dozwolone są tylko przedmioty rodzaju {allowedType}."
     }
   },
   "DND5E.ENCHANTMENT": {
     "Action": {
-      "Apply": "Zastosuj zaklęcie",
-      "Disable": "Wyłącz zaklęcie",
-      "Edit": "Edytuj zaklęcie",
-      "Enable": "Włącz zaklęcie",
-      "Remove": "Usuń zaklęcie"
+      "Apply": "Nałóż zaklinanie",
+      "Disable": "Wyłącz zaklinanie",
+      "Edit": "Edytuj zaklinanie",
+      "Enable": "Włącz zaklinanie",
+      "Remove": "Usuń zaklinanie"
     },
     "Category": {
-      "Active": "Aktywne zaklęcia",
-      "General": "Zaklęcia",
-      "Inactive": "Nieaktywne zaklęcia"
+      "Active": "Aktywne zaklinania",
+      "General": "Zaklinania",
+      "Inactive": "Nieaktywne zaklinania"
     },
     "FIELDS": {
       "magical": {
@@ -2992,15 +2992,15 @@
       },
       "rider": {
         "activities": {
-          "hint": "Te dodatkowe efekty zostaną dodane do zaklętego przedmiotu po dodaniu tego zaklęcia i usunięte po usunięciu zaklęcia.",
+          "hint": "Te dodatkowe aktywności zostaną dodane do zaklętego przedmiotu po nałożeniu tego zaklinania i usunięte po jego usunięciu.",
           "label": "Dodatkowe aktywności"
         },
         "effects": {
-          "hint": "Te dodatkowe efekty zostaną dodane do zaklętego przedmiotu po dodaniu tego zaklęcia i usunięte po usunięciu zaklęcia.",
+          "hint": "Te dodatkowe efekty zostaną dodane do zaklętego przedmiotu po nałożeniu tego zaklinania i usunięte po jego usunięciu.",
           "label": "Dodatkowe efekty"
         },
         "items": {
-          "hint": "Te dodatkowe przedmioty zostaną dodane do ekwipunku istoty, gdy jeden z jej przedmiotów zostanie zaklęty. Zostaną usunięte, jeśli zaklęcie zostanie usunięte.",
+          "hint": "Te dodatkowe przedmioty zostaną dodane do istoty, gdy jeden z jej przedmiotów zostanie zaklęty, i usunięte, jeśli zaklinanie zostanie usunięte.",
           "label": "Dodatkowe przedmioty"
         },
         "label": "Załączony"
@@ -3009,7 +3009,7 @@
     "Items": {
       "Entry": "{item} na <em>{actor}</em>"
     },
-    "Label": "Uroków",
+    "Label": "Zaklinanie",
     "Period": {
       "AtWill": "Natychmiastowy",
       "LongRest": "Długi Odpoczynek",
@@ -3017,7 +3017,7 @@
       "ShortRest": "Krótki Odpoczynek"
     },
     "Rider": {
-      "Activity": "Aktywność jeźdźca zaklęcia"
+      "Activity": "Dodatkowa aktywność zaklinania"
     },
     "Transfer": {
       "DisabledTooltip": "To zaklinanie jest obecnie wybrane w co najmniej jednej aktywności zaklinania jego przedmiotu, dlatego nie może być nałożone bezpośrednio na ten przedmiot.",
@@ -3025,8 +3025,8 @@
       "Label": "Nałóż zaklinanie na przedmiot"
     },
     "Warning": {
-      "NotOnActor": "Zaklęcia można dodawać tylko do przedmiotów, a nie bezpośrednio do aktorów.",
-      "Override": "Ta wartość jest modyfikowana przez zaklęcie i nie można jej edytować. Wyłącz zaklinanie na karcie efektów, aby móc edytować."
+      "NotOnActor": "Zaklinania można dodawać tylko do przedmiotów, a nie bezpośrednio do aktorów.",
+      "Override": "Ta wartość jest zmieniana przez zaklinanie i nie można jej edytować. Aby ją edytować, wyłącz zaklinanie w zakładce Efekty."
     }
   },
   "DND5E.ENCOUNTER": {
@@ -3450,8 +3450,8 @@
     "Class": {
       "Label": "Właściwość klasy",
       "ArcaneShot": "Mistyczny strzał",
-      "ArtificerInfusion": "Infuzja Rzemieślnika",
-      "ArtificerPlan": "Plan Rzemieślnika",
+      "ArtificerInfusion": "Infuzja Wynalazcy",
+      "ArtificerPlan": "Plan Wynalazcy",
       "ChannelDivinity": "Akt wiary",
       "DefensiveTactic": "Taktyka obronna",
       "EldritchInvocation": "Mistyczne inwokacje",
@@ -3684,7 +3684,7 @@
       "Grassland": "Stepowe",
       "Hill": "Wzgórzowe",
       "Mountain": "Górskie",
-      "Planar": "Sferyczne",
+      "Planar": "Sferalne",
       "Swamp": "Bagienne",
       "Underdark": "Podmroczne",
       "Underwater": "Podwodne",
@@ -4062,8 +4062,8 @@
   },
   "DND5E.Languages": "Języki",
   "DND5E.LegendaryAction": {
-    "Description": "Użycia legendarnej akcji: {uses}. Natychmiast po zakończeniu tury innego stworzenia, {name} może wydać ładunek, aby wykonać jedną z poniższych akcji. {name} odzyskuje wszystkie wykorzystane ładunki na początku każdej swojej tury.",
-    "DescriptionLegacy": "{name} może wykonać {usesNamed}, wybierając jedną z poniższych opcji. Tylko jedna Akcja Legendarna może być wykonana na raz i tylko na końcu tury innego stworzenia. {name} odzyskuje wykorzystane Akcje Legendarne na początku swojej tury.",
+    "Description": "Użycia legendarnej akcji: {uses}. Natychmiast po zakończeniu tury innej istoty, {name} może wydać ładunek, aby wykonać jedną z poniższych akcji. {name} odzyskuje wszystkie wykorzystane ładunki na początku każdej swojej tury.",
+    "DescriptionLegacy": "{name} może wykonać {usesNamed}, wybierając jedną z poniższych opcji. Tylko jedna Akcja Legendarna może być wykonana na raz i tylko na końcu tury innej istoty. {name} odzyskuje wykorzystane Akcje Legendarne na początku swojej tury.",
     "Label": "Akcja Legendarna",
     "LabelPl": "Akcje legendarne",
     "LairUses": "{normal} ({lair} w Leżu)",
@@ -5143,7 +5143,7 @@
           "label": "Częściowo rzucający czary"
         },
         "Artificer": {
-          "label": "Rzemieślnik"
+          "label": "Wynalazca"
         }
       },
       "Pact": {
@@ -5221,7 +5221,7 @@
     "Method": "Metoda rzucania czarów"
   },
   "DND5E.SpellPrepared": "Przygotowany",
-  "DND5E.SpellProgArt": "Rzemieślnik",
+  "DND5E.SpellProgArt": "Wynalazca",
   "DND5E.SpellProgAvailable": "Dostępne komórki czarów",
   "DND5E.SpellProgFull": "Całkowicie czarujący",
   "DND5E.SpellProgHalf": "Połowicznie czarujący",
@@ -5302,7 +5302,7 @@
       "bonuses": {
         "ac": {
           "label": "Premia do Klasy Pancerza",
-          "hint": "Premia do KP przywołanej istoty, dodana do tego, co jest określone w jej statystykach."
+          "hint": "Premia do KP przyzwanej istoty, dodana do tego, co jest określone w jej statystykach."
         },
         "attackDamage": {
           "label": "Premia do obrażeń z ataku",
@@ -5310,7 +5310,7 @@
         },
         "hd": {
           "label": "Bonusowe Kości Wytrzymałości",
-          "hint": "Dodatkowe Kości wytrzymałości dodane ponad te pochodzące ze wzoru rzutu na HP w statystykach istoty. Mogą być używane tylko podczas przywoływania aktorów NPC."
+          "hint": "Dodatkowe Kości wytrzymałości dodane ponad te pochodzące ze wzoru rzutu na HP w statystykach istoty. Mogą być używane tylko podczas przyzywania aktorów NPC."
         },
         "healing": {
           "label": "Premia do leczenia",
@@ -5327,11 +5327,11 @@
       },
       "creatureSizes": {
         "label": "Rozmiary istot",
-        "hint": "Przywołana istota i token zostaną zmienione na ten rozmiar. Jeśli wybrano więcej niż jeden rozmiar, gracz będzie mógł wybrać jeden podczas przywoływania."
+        "hint": "Przyzwana istota i token zostaną zmienione na ten rozmiar. Jeśli wybrano więcej niż jeden rozmiar, gracz będzie mógł wybrać jeden podczas przyzywania."
       },
       "creatureTypes": {
         "label": "Rodzaje istot",
-        "hint": "Przywołana istota zostanie zmieniona w ten rodzaj. Jeśli wybrano więcej niż jeden rodzaj, gracz będzie mógł wybrać jeden podczas przywoływania."
+        "hint": "Przyzwana istota zostanie zmieniona w ten rodzaj. Jeśli wybrano więcej niż jeden rodzaj, gracz będzie mógł wybrać jeden podczas przyzywania."
       },
       "flat": {
         "attack": {
@@ -5348,19 +5348,19 @@
         },
         "attacks": {
           "label": "Dopasuj ataki",
-          "hint": "Zmodyfikuj wartości trafień w atakach przywołanej istoty, aby odpowiadały wartościom przywołującego."
+          "hint": "Zmodyfikuj wartości trafień w atakach przyzwanej istoty, aby odpowiadały wartościom przyzywającego."
         },
         "disposition": {
           "label": "Dopasuj usposobienie",
-          "hint": "Zmodyfikuj usposobienie przywołanej istoty, aby odpowiadały usposobieniu przywołującego."
+          "hint": "Zmodyfikuj usposobienie przyzwanej istoty, aby odpowiadało usposobieniu przyzywającego."
         },
         "proficiency": {
           "label": "Dopasuj biegłość",
-          "hint": "Zmodyfikuj biegłości przywołanej istoty, aby odpowiadały biegłościom przywołującego."
+          "hint": "Zmodyfikuj biegłości przyzwanej istoty, aby odpowiadały biegłościom przyzywającego."
         },
         "saves": {
           "label": "Dopasuj rzuty obronne",
-          "hint": "Zmodyfikuj wartości rzutów obronnych przywołanej istoty, aby odpowiadały wartościom przywołującego."
+          "hint": "Zmodyfikuj wartości rzutów obronnych przyzwanej istoty, aby odpowiadały wartościom przyzywającego."
         }
       },
       "profiles": {
@@ -5371,7 +5371,7 @@
           "cr": {
             "label": "Stopień Wyzwania",
             "abbr": "SW",
-            "hint": "Maksymalne SW przywołanej istoty."
+            "hint": "Maksymalne SW przyzwanej istoty."
           },
           "level": {
             "label": "Limit poziomu",
@@ -5389,55 +5389,55 @@
           },
           "types": {
             "label": "Rodzaje istot",
-            "hint": "Lista rodzajów istot, z których można wybrać przywołaną istotę."
+            "hint": "Lista rodzajów istot, z których można wybrać przyzwaną istotę."
           },
           "uuid": {
             "label": "Powiązana istota"
           }
         },
-        "label": "Profile przywoływań"
+        "label": "Profile przyzwań"
       },
       "summon": {
-        "label": "Szczegóły przywołania",
+        "label": "Szczegóły przyzwania",
         "identifier": {
           "label": "Identyfikator klasy",
           "hint": "Identyfikator używany do określenia, czy poziom postaci lub określony poziom klasy powinien ograniczać możliwość korzystania z profilu."
         },
         "mode": {
           "label": "Tryb",
-          "hint": "Określa, w jaki sposób określane są istoty, które mają zostać wezwane.",
-          "CR": "Według stopnia wyzwania i rodzaju stworzenia",
+          "hint": "Określa, w jaki sposób określane są istoty, które mają zostać przyzwane.",
+          "CR": "Według stopnia wyzwania i rodzaju istoty",
           "Direct": "Według bezpośredniego odnośnika"
         },
         "prompt": {
-          "label": "Monit o przywołanie",
-          "hint": "Czy gracz powinien zostać poproszony o umieszczenie przywołanego stworzenia? Gracze nadal będą mogli przywoływać z karty czatu, jeśli monit jest wyłączony."
+          "label": "Monit o przyzwanie",
+          "hint": "Czy gracz powinien zostać poproszony o umieszczenie przyzwanych istot? Gracze nadal będą mogli przyzywać z karty czatu, jeśli monit jest wyłączony."
         }
       },
       "tempHP": {
         "label": "Tymcz. PW",
-        "hint": "Przyznaj przywołanej istocie tymczasowe PW, zastępując nimi dotychczasowe tymczasowe PW."
+        "hint": "Przyznaj przyzwanej istocie tymczasowe PW, zastępując nimi dotychczasowe tymczasowe PW."
       }
     },
     "Action": {
-      "Place": "Umieść istoty do przywołania",
-      "Summon": "Przywołanie",
-      "View": "Podgląd przywołania"
+      "Place": "Umieść istoty do przyzwania",
+      "Summon": "Przyzwanie",
+      "View": "Podgląd przyzwania"
     },
     "CreatureChanges": {
       "Label": "Zmiany w istocie",
-      "Hint": "Zmiany, które zostaną wprowadzone w przywołanej istocie. Wszelkie odnośniki @ użyte w poniższych wzorach będą oparte na statystykach osoby przywołującej. Do statystyk przywołanych istot można odwoływać się za pomocą @summon (np. @summon.attributes.hd.max, aby odwołać się do liczby Kości Wytrzymałości istoty)."
+      "Hint": "Zmiany, które zostaną wprowadzone w przyzwanej istocie. Wszelkie odnośniki @ użyte w poniższych wzorach będą oparte na statystykach istoty przyzywającej. Do statystyk przyzwanych istot można odwoływać się za pomocą @summon (np. @summon.attributes.hd.max, aby odwołać się do liczby Kości Wytrzymałości istoty)."
     },
     "DamageChanges": {
       "Label": "Zmiany w obrażeniach"
     },
-    "Hint": "Przywołaj nową istotę do sceny.",
+    "Hint": "Przyzwij nową istotę do sceny.",
     "ItemChanges": {
       "Label": "Zmiany w przedmiotach",
-      "Hint": "Zmiany wprowadzone do wyposażenia przywołanej istoty."
+      "Hint": "Zmiany wprowadzone do wyposażenia przyzwanej istoty."
     },
     "Profile": {
-      "Label": "Profil przywoływania",
+      "Label": "Profil przyzywania",
       "Action": {
         "Create": "Utwórz profil",
         "Delete": "Usuń profil"
@@ -5445,23 +5445,23 @@
       "ChallengeRatingLabel": "Stopień wyzwania {cr} lub niższy",
       "DropHint": "Upuść istotę tutaj",
       "Empty": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej aby stworzyć profil.",
-      "EmptyDrop": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej, aby dodać profil lub upuść istotę, aby ją przywołać."
+      "EmptyDrop": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej, aby dodać profil lub upuść istotę, aby ją przyzwać."
     },
     "SECTIONS": {
       "Changes": "Zmiany",
       "Profiles": "Profile",
-      "Summoning": "Przywoływanie"
+      "Summoning": "Przyzywanie"
     },
-    "Title": "Przywołanie",
+    "Title": "Przyzwanie",
     "Warning": {
-      "NoOwnership": "Musisz mieć własność '{actor}', aby go przywołać.",
-      "NoProfile": "Nie można znaleźć profilu przywołania {profileId} w '{item}'.",
-      "PlaceTokens": "Błąd podczas umieszczania istot przywołanych na scenie.",
-      "Wildcard": "Musisz mieć uprawnienia \"Użyj przeglądarki plików\", aby przywoływać istoty ze zmiennymi grafikami."
+      "NoOwnership": "Musisz mieć własność '{actor}', aby go przyzwać.",
+      "NoProfile": "Nie można znaleźć profilu przyzwania {profileId} w '{item}'.",
+      "PlaceTokens": "Błąd podczas umieszczania istot przyzwanych na scenie.",
+      "Wildcard": "Musisz mieć uprawnienia \"Użyj przeglądarki plików\", aby przyzywać istoty ze zmiennymi grafikami."
     }
   },
   "DND5E.Summoning": {
-    "Label": "Przywoływanie"
+    "Label": "Przyzywanie"
   },
   "DND5E.Supply": "Zapas",
   "DND5E.Suppressed": "Stłumiony",
@@ -6102,11 +6102,11 @@
             "label": "Wyświetlana nazwa"
           },
           "sizes": {
-            "hint": "Lista rozmiarów stworzeń, z których można wybrać istotę źródłową.",
+            "hint": "Lista rozmiarów istot, z których można wybrać istotę źródłową.",
             "label": "Rozmiary istot"
           },
           "types": {
-            "hint": "Lista rodzajów stworzeń, z których można wybrać istotę źródłową.",
+            "hint": "Lista rodzajów istot, z których można wybrać istotę źródłową.",
             "label": "Rodzaje istot"
           },
           "uuid": {
@@ -6356,7 +6356,7 @@
   "DND5E.Type": "Typ",
   "DND5E.Uncrewed": "Bezzałogowy",
   "DND5E.Unequipped": "Niewyposażony",
-  "DND5E.Unidentified.DefaultName": "Niezidentyfikowany {name}",
+  "DND5E.Unidentified.DefaultName": "Niezidentyfikowany przedmiot ({name})",
   "DND5E.Unidentified.Notice": "Musisz zidentyfikować ten przedmiot, aby poznać jego szczegóły.",
   "DND5E.Unidentified.Title": "Niezidentyfikowany",
   "DND5E.Unidentified.Value": "???",
@@ -7363,8 +7363,8 @@
         "Name": "Zezwalaj na indywidualne odpoczynki"
       },
       "AllowSummoning": {
-        "Hint": "Pozwól graczom używać zdolności przywoływania, aby przywoływać aktorów. Gracze muszą również posiadać uprawnienie do tworzenia tokenów.",
-        "Name": "Zezwalaj na przywoływanie"
+        "Hint": "Pozwól graczom używać zdolności przyzywania, aby przyzywać aktorów. Gracze muszą również posiadać uprawnienie do tworzenia tokenów.",
+        "Name": "Zezwalaj na przyzywanie"
       },
       "AllowTransformation": {
         "Hint": "Pozwól graczom na transformację ich własnych aktorów. Gracze muszą również posiadać uprawnienia do tworzenia aktorów i tokenów.",
