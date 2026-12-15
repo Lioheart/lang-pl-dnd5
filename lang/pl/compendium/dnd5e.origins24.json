@@ -22,6 +22,7 @@
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",
@@ -609,7 +610,7 @@
         },
         "Luck": {
             "name": "Szczęście",
-            "description": "<p>Gdy wyrzucisz 1 na kości w &amp;Reference[D20 Test]{teście k20}, możesz przerzucić kość i musisz użyć nowego wyniku.</p>",
+            "description": "<p>Gdy wyrzucisz 1 na kości w &amp;Reference[D20 Test]{Teście K20}, możesz przerzucić kość i musisz użyć nowego wyniku.</p>",
             "requirements": "Niziołek",
             "effects": {
                 "Luck": {
@@ -679,6 +680,11 @@
             "name": "Gnom skalny",
             "description": "<p>Znasz sztuczki <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMending000]</em> i <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]</em>. Ponadto możesz przez 10 minut rzucać <em>Kuglarstwo</em>, by stworzyć Malutkie mechaniczne urządzenie (KP 5, 1 PW), takie jak zabawka, krzesiwo lub pozytywka. Tworząc urządzenie, określasz jego funkcję, wybierając jeden efekt <em>Kuglarstwa</em>; urządzenie wywołuje ten efekt za każdym razem, gdy ty lub inna istota aktywujecie je dotykiem Akcją dodatkową. Jeśli wybrany efekt ma kilka wariantów, przy tworzeniu urządzenia wybierasz jeden z nich. Na przykład jeśli wybierzesz efekt zapalania i gaszenia ognia, ustalasz, czy urządzenie zapala, czy gasi ogień; nie robi obu tych rzeczy. Możesz mieć jednocześnie trzy takie urządzenia, a każde rozpada się 8 godzin po stworzeniu albo gdy rozmontujesz je dotykiem, wykonując akcję &amp;Reference[Utilize]{Użycia}.</p>",
             "requirements": "Gnom",
+            "activities": {
+                "cast": {
+                    "description": "<p>Możesz przez 10 minut rzucać <em>Kuglarstwo</em>, by stworzyć Malutkie mechaniczne urządzenie (KP 5, 1 PW), takie jak zabawka, krzesiwo lub pozytywka. Tworząc urządzenie, określasz jego funkcję, wybierając jeden efekt <em>Kuglarstwa</em>; urządzenie wywołuje ten efekt za każdym razem, gdy ty lub inna istota aktywujecie je dotykiem Akcją dodatkową. Jeśli wybrany efekt ma kilka wariantów, przy tworzeniu urządzenia wybierasz jeden z nich. Na przykład jeśli wybierzesz efekt zapalania i gaszenia ognia, ustalasz, czy urządzenie zapala, czy gasi ogień; nie robi obu tych rzeczy. Możesz mieć jednocześnie trzy takie urządzenia, a każde rozpada się 8 godzin po stworzeniu albo gdy rozmontujesz je dotykiem, wykonując akcję &amp;Reference[Utilize]{Użycia}.</p>"
+                }
+            },
             "advancement": {
                 "RNvJhB97kaJrZTfU": {
                     "title": "Sztuczki"

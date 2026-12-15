@@ -22,6 +22,7 @@
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",
@@ -116,7 +117,7 @@
     "entries": {
         "Abjure Foes": {
             "name": "Odpędzenie wrogów",
-            "description": "<p>Akcją &amp;Reference[Magic]{Magii} możesz zużyć jedno użycie Aktu wiary tej klasy, aby wprawić wrogów w zachwyt. Prezentując swój święty symbol lub broń, możesz wskazać liczbę istot równą twojemu modyfikatorowi Charyzmy (minimum jedna istota), które widzisz w promieniu 60 stóp od siebie. Każdy cel musi wykonać rzut obronny na Mądrość lub otrzymuje stan &amp;Reference[Frightened apply=false] na 1 minutę lub do momentu, gdy otrzyma jakiekolwiek obrażenia. Mając w ten sposób stan Przerażony, cel może podczas swojej tury wykonać tylko jedną z następujących czynności: poruszyć się, wykonać akcję lub wykonać Akcję dodatkową.</p>",
+            "description": "<p>Akcją &amp;Reference[Magic]{Magii} możesz zużyć jedno użycie Aktu wiary tej klasy, aby wprawić wrogów w zachwyt. Prezentując swój święty symbol lub broń, możesz wskazać liczbę istot równą twojemu modyfikatorowi Charyzmy (minimum jedna istota), które widzisz w promieniu 60 stóp od siebie. Każdy cel musi wykonać rzut obronny na Mądrość lub ma stan &amp;Reference[Frightened apply=false] przez 1 minutę lub do momentu, gdy otrzyma jakiekolwiek obrażenia. Mając w ten sposób stan Przerażony, cel może podczas swojej tury wykonać tylko jedną z następujących czynności: poruszyć się, wykonać akcję lub wykonać Akcję dodatkową.</p>",
             "activities": {
                 "save": {
                     "target": "Którego widzisz",
@@ -194,10 +195,12 @@
             "requirements": "Druid",
             "activities": {
                 "Nature Magician": {
-                    "name": "Magik natury"
+                    "name": "Magik natury",
+                    "description": "<p>Możesz przekształcać użycia Dzikiej postaci w komórkę czaru (nie wymaga akcji). Wybierz dowolną liczbę niewykorzystanych użyć Dzikiej postaci i przekształć je w jedną komórkę czaru, przy czym każde użycie odpowiada 2 kręgom czaru. Na przykład jeśli przekształcisz dwa użycia Dzikiej postaci, otrzymasz komórkę czaru 4. kręgu. Po skorzystaniu z tej korzyści nie możesz zrobić tego ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>"
                 },
                 "Evergreen Wild Shape": {
-                    "name": "Rozkwitająca Dzika postać"
+                    "name": "Rozkwitająca Dzika postać",
+                    "description": "<p>Za każdym razem, gdy wykonujesz rzut na Inicjatywę i nie masz żadnych użyć Dzikiej postaci, odzyskujesz jedno jej zużyte użycie.</p>"
                 }
             }
         },
@@ -407,7 +410,7 @@
         },
         "Bardic Inspiration": {
             "name": "Bardowska inspiracja",
-            "description": "<p>Możesz nadnaturalnie inspirować innych słowami, muzyką lub tańcem. Inspiracja ta jest reprezentowana przez twoją kość Bardowskiej inspiracji, która początkowo jest k6 (obecnie [[lookup @scale.bard.inspiration.die]]).</p><p><em><strong>Użycie Bardowskiej inspiracji.</strong></em> Akcją dodatkową możesz zainspirować inną istotę w promieniu 60 stóp, która cię widzi lub słyszy. Ta istota zyskuje jedną z twoich kości Bardowskiej inspiracji. Istota może mieć tylko jedną kość Bardowskiej inspiracji naraz.</p><p>Raz w ciągu następnej godziny, gdy istocie nie powiedzie się w Teście k20, może ona rzucić kością Bardowskiej inspiracji i dodać wynik do rzutu k20, co może zamienić niepowodzenie w sukces. Kość Bardowskiej inspiracji zostaje zużyta w momencie jej rzucenia.</p><p><em><strong>Liczba użyć.</strong></em> Możesz przyznać kość Bardowskiej inspiracji liczbę razy równą swojemu modyfikatorowi Charyzmy (minimum raz). Odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku.</p><p><em><strong>Na wyższych poziomach.</strong></em><strong> </strong>Twoja kość Bardowskiej inspiracji zmienia się, gdy osiągasz określone poziomy Barda, jak pokazano w kolumnie „Kość bardowska” w tabeli Zdolności Barda. Kość staje się k8 na 5. poziomie, k10 na 10. poziomie i k12 na 15. poziomie.</p><section id=\"secret-PtUXhUXS84HSdaew\" class=\"secret\"><p><strong>Notatka Foundry</strong></p><p>Ta zdolność zawiera Aktywny efekt do śledzenia, kiedy postać ma dostępną Bardowską inspirację do użycia.</p></section>",
+            "description": "<p>Możesz nadnaturalnie inspirować innych słowami, muzyką lub tańcem. Inspiracja ta jest reprezentowana przez twoją kość Bardowskiej inspiracji, która początkowo jest k6 (obecnie [[lookup @scale.bard.inspiration.die]]).</p><p><em><strong>Użycie Bardowskiej inspiracji.</strong></em> Akcją dodatkową możesz zainspirować inną istotę w promieniu 60 stóp, która cię widzi lub słyszy. Ta istota zyskuje jedną z twoich kości Bardowskiej inspiracji. Istota może mieć tylko jedną kość Bardowskiej inspiracji naraz.</p><p>Raz w ciągu następnej godziny, gdy istocie nie powiedzie się w Teście K20, może ona rzucić kością Bardowskiej inspiracji i dodać wynik do rzutu k20, co może zamienić niepowodzenie w sukces. Kość Bardowskiej inspiracji zostaje zużyta w momencie jej rzucenia.</p><p><em><strong>Liczba użyć.</strong></em> Możesz przyznać kość Bardowskiej inspiracji liczbę razy równą swojemu modyfikatorowi Charyzmy (minimum raz). Odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku.</p><p><em><strong>Na wyższych poziomach.</strong></em><strong> </strong>Twoja kość Bardowskiej inspiracji zmienia się, gdy osiągasz określone poziomy Barda, jak pokazano w kolumnie „Kość bardowska” w tabeli Zdolności Barda. Kość staje się k8 na 5. poziomie, k10 na 10. poziomie i k12 na 15. poziomie.</p><section id=\"secret-PtUXhUXS84HSdaew\" class=\"secret\"><p><strong>Notatka Foundry</strong></p><p>Ta zdolność zawiera Aktywny efekt do śledzenia, kiedy postać ma dostępną Bardowską inspirację do użycia.</p></section>",
             "requirements": "Bard",
             "activities": {
                 "Inspire": {
@@ -415,7 +418,8 @@
                     "roll": "Bardowska inspiracja"
                 },
                 "Regain Inspiration": {
-                    "name": "Odzyskaj inspirację"
+                    "name": "Odzyskaj inspirację",
+                    "description": "<p>Kiedy wykonujesz rzut na Inicjatywę, odzyskujesz zużyte użycia Bardowskiej inspiracji, maksymalnie do dwóch, jeśli masz ich mniej.</p>"
                 }
             },
             "effects": {
@@ -466,6 +470,7 @@
                     "name": "Boskie uderzenie",
                     "condition": "Gdy trafisz istotę testem ataku, używając broni",
                     "activationCondition": "Gdy trafisz istotę testem ataku, używając broni",
+                    "description": "<p>Raz na każdą swoją turę, gdy trafisz istotę testem ataku używając broni, możesz spowodować, że cel otrzyma dodatkowe 1k8 obrażeń Nekrotycznych lub od Światłości (do wyboru).</p>",
                     "target": "Raz na turę, gdy trafisz istotę testem ataku używając broni",
                     "targetAffects": "Raz na turę, gdy trafisz istotę testem ataku bronią"
                 },
@@ -473,6 +478,7 @@
                     "name": "Ulepszone Boskie uderzenie",
                     "condition": "Gdy trafisz istotę testem ataku, używając broni",
                     "activationCondition": "Gdy trafisz istotę testem ataku, używając broni",
+                    "description": "<p>Raz na każdą swoją turę, gdy trafisz istotę testem ataku używając broni, możesz spowodować, że cel otrzyma dodatkowe 2k8 obrażeń Nekrotycznych lub od Światłości (do wyboru).</p>",
                     "target": "Raz na turę, gdy trafisz istotę testem ataku używając broni",
                     "targetAffects": "Raz na turę, gdy trafisz istotę testem ataku bronią"
                 }
@@ -530,19 +536,24 @@
             "requirements": "Barbarzyńca",
             "activities": {
                 "Extra Damage": {
-                    "name": "Dodatkowe obrażenia"
+                    "name": "Dodatkowe obrażenia",
+                    "description": "<p>Jeśli użyjesz [[/item Reckless Attack]]{Szaleńczego ataku}, możesz zrezygnować z Ułatwienia przy jednym wybranym teście ataku opartym na Sile w swojej turze. Wybrany test ataku nie może mieć Utrudnienia. Jeśli wybrany atak trafi, cel otrzymuje dodatkowe [[lookup @scale.brutal-strike.damage]]{1k10} obrażeń tego samego typu, co zadane przez broń lub Uderzenie bez broni.</p>"
                 },
                 "Forceful Blow": {
-                    "name": "Potężny cios"
+                    "name": "Potężny cios",
+                    "description": "<p>Cel zostaje odepchnięty na 15 stóp prosto od ciebie. Następnie możesz przesunąć się o maksymalnie połowę swojej &amp;Reference[Speed]{Szybkości} prosto w stronę celu, nie prowokując &amp;Reference[Opportunity Attacks]{Ataków okazyjnych}.</p>"
                 },
                 "Hamstring Blow": {
-                    "name": "Podcinający cios"
+                    "name": "Podcinający cios",
+                    "description": "<p>&amp;Reference[Speed]{Szybkość} celu zmniejsza się o 15 stóp do początku twojej następnej tury. Na cel może działać tylko jeden Podcinający cios naraz, ten najnowszy.</p>"
                 },
                 "Staggering Blow": {
-                    "name": "Oszałamiający cios"
+                    "name": "Oszałamiający cios",
+                    "description": "<p>Cel ma Utrudnienie do następnego rzutu obronnego, który wykona, i nie może wykonywać &amp;Reference[Opportunity Attacks]{Ataków okazyjnych} do początku twojej następnej tury.</p>"
                 },
                 "Sundering Blow": {
-                    "name": "Kruszący cios"
+                    "name": "Kruszący cios",
+                    "description": "<p>Do początku twojej następnej tury następny test ataku wykonany przez inną istotę przeciwko celowi zyskuje premię +5 do rzutu. Jeden test ataku może otrzymać tylko jedną premię Kruszącego ciosu.</p>"
                 }
             },
             "effects": {
@@ -745,12 +756,14 @@
                     "name": "Trucizna",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
                     "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Dodajesz truciznę do swojego uderzenia, zmuszając cel do wykonania rzutu obronnego na Kondycję. Przy nieudanym rzucie cel ma stan &amp;Reference[Poisoned apply=false] przez 1 minutę. Na końcu każdej swojej tury Zatruty cel powtarza rzut, kończąc efekt na sobie przy udanym rzucie.</p><p>Aby użyć tego efektu, musisz mieć przy sobie Zestaw truciciela.</p>",
                     "damageOnSave": "half"
                 },
                 "Trip": {
                     "name": "Podcięcie",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
                     "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Jeśli cel jest Duży lub mniejszy, musi odnieść sukces w rzucie obronnym na Zręczność, w przeciwnym razie otrzymuje stan &amp;Reference[Prone apply=false].</p>",
                     "target": "Duży lub mniejszy",
                     "targetAffects": "Duży lub mniejszy",
                     "damageOnSave": "half"
@@ -758,7 +771,8 @@
                 "Withdraw": {
                     "name": "Odwrót",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
-                    "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku"
+                    "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Natychmiast po ataku przemieszczasz się o maksymalnie połowę swojej &amp;Reference[Speed]{Szybkości}, nie prowokując Ataków okazyjnych.</p>"
                 }
             }
         },
@@ -817,7 +831,8 @@
                 "Multiattack Defense": {
                     "name": "Defensywa przed Wielokrotnym atakiem",
                     "condition": "Kiedy istota trafi cię testem ataku",
-                    "activationCondition": "Kiedy istota trafi cię testem ataku"
+                    "activationCondition": "Kiedy istota trafi cię testem ataku",
+                    "description": "<p>Gdy istota trafi cię testem ataku, ma Utrudnienie do wszystkich kolejnych testów ataku przeciwko tobie w tej turze.</p>"
                 }
             },
             "effects": {
@@ -892,18 +907,21 @@
                     "name": "Otępienie",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
                     "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Cel musi odnieść sukces w rzucie obronnym na Kondycję, w przeciwnym razie w swojej następnej turze może zrobić tylko jedną z następujących rzeczy: poruszyć się, wykonać akcję albo wykonać Akcję dodatkową.</p>",
                     "damageOnSave": "half"
                 },
                 "Knock Out": {
                     "name": "Znokautowanie",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
                     "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Cel musi odnieść sukces w rzucie obronnym na Kondycję, w przeciwnym razie ma stan &amp;Reference[Unconscious apply=false] przez 1 minutę lub do momentu, gdy otrzyma jakiekolwiek obrażenia. Nieprzytomny cel powtarza rzut na końcu każdej swojej tury, kończąc efekt na sobie przy udanym rzucie.</p>",
                     "damageOnSave": "half"
                 },
                 "Obscure": {
                     "name": "Oślepienie",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
                     "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Cel musi odnieść sukces w rzucie obronnym na Zręczność, w przeciwnym razie ma stan &amp;Reference[Blinded apply=false] do końca swojej następnej tury.</p>",
                     "damageOnSave": "half"
                 }
             },
@@ -924,7 +942,8 @@
             "requirements": "Domena życia",
             "activities": {
                 "Enchant Healing Spell": {
-                    "name": "Wzmocnij czar leczący"
+                    "name": "Wzmocnij czar leczący",
+                    "description": "<p>Zastosuj wzmocnienie Akolity życia do odpowiedniego czaru leczącego na karcie twojej postaci.</p>"
                 }
             },
             "effects": {
@@ -941,7 +960,8 @@
                 "Reroll Saving Throw": {
                     "name": "Przerzucenie rzutu obronnego",
                     "condition": "Gdy wykonasz rzut obronny i ci się nie powiedzie",
-                    "activationCondition": "Gdy wykonasz rzut obronny i ci się nie powiedzie"
+                    "activationCondition": "Gdy wykonasz rzut obronny i ci się nie powiedzie",
+                    "description": "<p>Ilekroć wykonasz rzut obronny i go nie zdasz, możesz wydać 1 Punkt skupienia, aby przerzucić ten rzut, ale musisz użyć nowego wyniku.</p>"
                 }
             },
             "effects": {
@@ -1326,13 +1346,14 @@
             "activities": {
                 "Primal Strike": {
                     "name": "Pierwotne uderzenie",
-                    "condition": "Kiedy trafisz istotę testem ataku uzywając broni lub ataku Formy bestii w Dzikiej postaci",
-                    "activationCondition": "Kiedy trafisz istotę testem ataku uzywając broni lub ataku Formy bestii w Dzikiej postaci"
+                    "condition": "Kiedy trafisz istotę testem ataku używając broni lub ataku formy zwierzęcej w Dzikiej postaci",
+                    "activationCondition": "Kiedy trafisz istotę testem ataku używając broni lub ataku formy zwierzęcej w Dzikiej postaci"
                 },
                 "Improved Primal Strike": {
                     "name": "Ulepszone Pierwotne uderzenie",
-                    "condition": "Kiedy trafisz istotę testem ataku uzywając broni lub ataku Formy bestii w Dzikiej postaci",
-                    "activationCondition": "Kiedy trafisz istotę testem ataku uzywając broni lub ataku Formy bestii w Dzikiej postaci"
+                    "condition": "Kiedy trafisz istotę testem ataku używając broni lub ataku formy zwierzęcej w Dzikiej postaci",
+                    "activationCondition": "Kiedy trafisz istotę testem ataku używając broni lub ataku formy zwierzęcej w Dzikiej postaci",
+                    "description": "<p>Raz na każdą ze swoich tur, gdy trafisz istotę testem ataku przy użyciu broni lub ataku formy Bestii w Dzikiej postaci, możesz sprawić, że cel otrzyma dodatkowe 2k8 obrażeń od Zimna, Ognia, Elektryczności lub Dźwięku (wybierz w momencie trafienia).</p>"
                 }
             }
         },
@@ -1419,10 +1440,12 @@
             "requirements": "Złodziej",
             "activities": {
                 "Sleight of Hand": {
-                    "name": "Zwinne dłonie"
+                    "name": "Zwinne dłonie",
+                    "description": "<p>Wykonaj test Zręczności (Zwinne dłonie), aby otworzyć zamek lub rozbroić pułapkę przy użyciu Narzędzi złodziejskich albo okraść kieszeń.</p>"
                 },
                 "Use an Object": {
-                    "name": "Użycie obiektu"
+                    "name": "Użycie obiektu",
+                    "description": "<p>Wykonaj akcję &amp;Reference[Utilize]{Użycia} albo akcję &amp;Reference[Magic]{Magii}, aby użyć magicznego przedmiotu wymagającego tej akcji.</p>"
                 }
             }
         },
@@ -1641,10 +1664,12 @@
             "requirements": "Zaklinacz",
             "activities": {
                 "Regain Spell Slot": {
-                    "name": "Odzyskanie komórki czaru"
+                    "name": "Odzyskanie komórki czaru",
+                    "description": "<p>Akcją dodatkową możesz przekształcić niezużyte Punkty zaklinania w jedną komórkę czaru. Tabela „Tworzenie komórek czarów” pokazuje koszt stworzenia komórki danego kręgu oraz minimalny poziom Zaklinacza wymagany do jej stworzenia. Nie możesz tworzyć komórek wyższych niż 5. kręgu.</p><p>Każda komórka czaru stworzona w ten sposób znika po zakończeniu Długiego odpoczynku.</p>"
                 },
                 "Regain Sorcery Points": {
-                    "name": "Odzyskanie Punktów zaklinania"
+                    "name": "Odzyskanie Punktów zaklinania",
+                    "description": "<p>Możesz zużyć komórkę czaru, aby zyskać liczbę Punktów zaklinania równą kręgowi tej komórki (nie wymaga akcji).</p>"
                 }
             }
         },
@@ -1768,7 +1793,8 @@
                 "Colossus Slayer": {
                     "name": "Zguba kolosów",
                     "condition": "Raz na turę, kiedy trafisz istotę bronią",
-                    "activationCondition": "Raz na turę, kiedy trafisz istotę bronią"
+                    "activationCondition": "Raz na turę, kiedy trafisz istotę bronią",
+                    "description": "<p>Twoja wytrwałość może osłabić nawet najbardziej odpornych wrogów. Gdy trafisz istotę bronią, broń zadaje celowi dodatkowe 1k8 obrażeń, jeśli brakuje mu jakichkolwiek Punktów wytrzymałości. Możesz zadać te dodatkowe obrażenia tylko raz na turę.</p>"
                 }
             }
         },
@@ -1869,7 +1895,7 @@
         },
         "Intimidating Presence": {
             "name": "Złowroga postawa",
-            "description": "<p>Akcją dodatkową możesz wzbudzić grozę w innych dzięki swojej złowrogiej postawie i pierwotnej mocy. Gdy to zrobisz, każda wybrana przez ciebie istota w Emanacji o promieniu 30 stóp, której punktem wyjścia jesteś ty, musi wykonać rzut obronny na Mądrość (ST równe 8 + twój modyfikator Siły + Premia z biegłości). Przy nieudanym rzucie istota otrzymuje stan &amp;Reference[Frightened apply=false] na 1 minutę. Na końcu każdej swojej tury istota ze stanem Przerażony powtarza rzut, kończąc efekt przy sukcesie.</p><p>Po użyciu tej zdolności nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku, chyba że wydasz jedno użycie swojego Szału (nie wymaga akcji), aby odzyskać możliwość jej użycia.</p>",
+            "description": "<p>Akcją dodatkową możesz wzbudzić grozę w innych dzięki swojej złowrogiej postawie i pierwotnej mocy. Gdy to zrobisz, każda wybrana przez ciebie istota w Emanacji o promieniu 30 stóp, której punktem wyjścia jesteś ty, musi wykonać rzut obronny na Mądrość (ST równe 8 + twój modyfikator Siły + Premia z biegłości). Przy nieudanym rzucie istota ma stan &amp;Reference[Frightened apply=false] przez 1 minutę. Na końcu każdej swojej tury istota ze stanem Przerażony powtarza rzut, kończąc efekt przy sukcesie.</p><p>Po użyciu tej zdolności nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku, chyba że wydasz jedno użycie swojego Szału (nie wymaga akcji), aby odzyskać możliwość jej użycia.</p>",
             "requirements": "Ścieżka berserkera",
             "activities": {
                 "save": {
@@ -1882,7 +1908,7 @@
             "effects": {
                 "Intimidated": {
                     "name": "Zastraszony",
-                    "description": "<p>Przy nieudanym rzucie istota otrzymuje stan &amp;Reference[Frightened apply=false] na 1 minutę. Na końcu każdej swojej tury istota ze stanem Przerażony powtarza rzut, kończąc efekt przy sukcesie.</p>"
+                    "description": "<p>Przy nieudanym rzucie istota ma stan &amp;Reference[Frightened apply=false] przez 1 minutę. Na końcu każdej swojej tury istota ze stanem Przerażony powtarza rzut, kończąc efekt przy sukcesie.</p>"
                 }
             }
         },
@@ -1892,6 +1918,7 @@
             "activities": {
                 "Resistance": {
                     "name": "Odporność",
+                    "description": "<p>Kiedy chowaniec otrzymuje obrażenia, możesz użyć Reakcji, aby dać mu Odporność na te obrażenia.</p>",
                     "target": "Twój chowaniec",
                     "targetAffects": "Twój chowaniec"
                 },
@@ -1908,6 +1935,7 @@
                 },
                 "Quick Attack": {
                     "name": "Szybki atak",
+                    "description": "<p>Akcją dodatkową możesz nakazać chowańcowi wykonanie akcji &amp;Reference[Attack]{Ataku}.</p>",
                     "chatFlavor": "Chowaniec wykonuje akcję Ataku",
                     "target": "chowaniec",
                     "targetAffects": "chowaniec"
@@ -2051,17 +2079,20 @@
                 "Extra Damage": {
                     "name": "Dodatkowe obrażenia",
                     "condition": "Kiedy trafisz istotę swoją bronią paktu",
-                    "activationCondition": "Kiedy trafisz istotę swoją bronią paktu"
+                    "activationCondition": "Kiedy trafisz istotę swoją bronią paktu",
+                    "description": "<p>Raz na turę, gdy trafisz istotę swoją bronią paktu, możesz zadać jej dodatkowe 1k6 obrażeń Nekrotycznych, Psychicznych lub od Światłości (do wyboru).</p>"
                 },
                 "Heal (Largest Hit Die)": {
-                    "name": "Leczenie (Największa kość wytrzymałości)",
+                    "name": "Leczenie (Największa Kość punktów wytrzymałości)",
                     "condition": "Raz na turę, kiedy trafisz istotę swoją bronią paktu",
-                    "activationCondition": "Raz na turę, kiedy trafisz istotę swoją bronią paktu"
+                    "activationCondition": "Raz na turę, kiedy trafisz istotę swoją bronią paktu",
+                    "description": "<p>Możesz zużyć jedną ze swoich Kości punktów wytrzymałości, aby nią rzucić i odzyskać liczbę Punktów wytrzymałości równą wynikowi rzutu plus twój modyfikator Kondycji (minimum 1 Punkt wytrzymałości).</p>"
                 },
                 "Heal (Smallest Hit Die)": {
-                    "name": "Leczenie (Najmniejsza kość wytrzymałości)",
+                    "name": "Leczenie (Najmniejsza Kość punktów wytrzymałości)",
                     "condition": "Raz na turę, kiedy trafisz istotę swoją bronią paktu",
-                    "activationCondition": "Raz na turę, kiedy trafisz istotę swoją bronią paktu"
+                    "activationCondition": "Raz na turę, kiedy trafisz istotę swoją bronią paktu",
+                    "description": "<p>Możesz zużyć jedną ze swoich Kości punktów wytrzymałości, aby nią rzucić i odzyskać liczbę Punktów wytrzymałości równą wynikowi rzutu plus twój modyfikator Kondycji (minimum 1 Punkt wytrzymałości).</p>"
                 }
             }
         },
@@ -2074,7 +2105,8 @@
                     "name": "Odpraw ezoteryczny rytuał"
                 },
                 "Perform Master Rite": {
-                    "name": "Odpraw mistrzowski rytuał"
+                    "name": "Odpraw mistrzowski rytuał",
+                    "description": "<p>Możesz odprawić ezoteryczny rytuał trwający 1 minutę. Po jego zakończeniu odzyskujesz wszystkie zużyte komórki czarów Magii paktu. Po użyciu tej zdolności nie możesz skorzystać z niej ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>"
                 }
             }
         },
@@ -2243,29 +2275,37 @@
             "activities": {
                 "Flurry of Blows": {
                     "name": "Grad ciosów",
+                    "description": "<p>Możesz wydać 1 Punkt skupienia, aby Akcją dodatkową wykonać dwa Uderzenia bez broni.</p>",
                     "chatFlavor": "Zrób dwa [[/item Unarmed Strike]]{Uderzenia bez broni}"
                 },
                 "Patient Defense (Focus Point)": {
-                    "name": "Cierpliwa obrona (Punkt skupienia)"
+                    "name": "Cierpliwa obrona (Punkt skupienia)",
+                    "description": "<p>Możesz wydać 1 Punkt skupienia, aby Akcją dodatkową wykonać zarówno akcję &amp;Reference[Disengage]{Odstąpienia}, jak i akcję &amp;Reference[Dodge]{Uniku}.</p>"
                 },
                 "Patient Defense": {
-                    "name": "Cierpliwa obrona"
+                    "name": "Cierpliwa obrona",
+                    "description": "<p>Możesz Akcją dodatkową wykonać akcję &amp;Reference[Disengage]{Odstąpienia}.</p>"
                 },
                 "Step of the Wind": {
-                    "name": "Krok w powietrzu"
+                    "name": "Krok w powietrzu",
+                    "description": "<p>Możesz Akcją dodatkową wykonać akcję &amp;Reference[Dash]{Sprintu}.</p>"
                 },
                 "Step of the Wind (Focus Point)": {
-                    "name": "Krok w powietrzu (Punkt skupienia)"
+                    "name": "Krok w powietrzu (Punkt skupienia)",
+                    "description": "<p>Możesz wydać 1 Punkt skupienia, aby Akcją dodatkową wykonać zarówno akcję &amp;Reference[Disengage]{Odstąpienia}, jak i akcję &amp;Reference[Dash]{Sprintu}, a twój dystans skoku w tej turze zostaje podwojony.</p>"
                 },
                 "Flurry of Blows (Heightened)": {
                     "name": "Grad ciosów (Zwiększone skupienie)",
+                    "description": "<p>Możesz wydać 1 Punkt skupienia, aby Akcją dodatkową wykonać trzy Uderzenia bez broni.</p>",
                     "chatFlavor": "Zrób dwa [[/item Unarmed Strike]]{Uderzenia bez broni}"
                 },
                 "Patient Defense (Focus Point, Heightened)": {
-                    "name": "Cierpliwa obrona (Punkt skupienia, Zwiększone skupienie)"
+                    "name": "Cierpliwa obrona (Punkt skupienia, Zwiększone skupienie)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbmnkMonksFocus.Activity.7xj7b6e8tDznDSrE inline classes=\"hide-in-embed\"]</p><p>Gdy wydajesz Punkt skupienia, aby użyć Cierpliwej obrony, zyskujesz liczbę Tymczasowych punktów wytrzymałości równą dwóm rzutom twoją Kością sztuk walki.</p>"
                 },
                 "Step of the Wind (Focus Point, Heightened)": {
-                    "name": "Krok w powietrzu (Punkt skupienia, Zwiększone skupienie)"
+                    "name": "Krok w powietrzu (Punkt skupienia, Zwiększone skupienie)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbmnkMonksFocus.Activity.Iv2YrISquTZWEjjN inline classes=\"hide-in-embed\"]</p><p>Gdy wydajesz Punkt skupienia, aby użyć Kroku w powietrzu, możesz wybrać przychylną istotę w odległości 5 stóp od siebie, która jest Duża lub mniejsza. Przemieszczasz tę istotę razem z sobą do końca swojej tury. Jej ruch nie prowokuje Ataków okazyjnych.</p>"
                 }
             }
         },
@@ -2298,10 +2338,12 @@
             "requirements": "Krąg Ziemi",
             "activities": {
                 "Cast Spell": {
-                    "name": "Rzuć czar"
+                    "name": "Rzuć czar",
+                    "description": "<p>Możesz rzucić jeden z czarów kręgu 1+ przygotowanych dzięki swojej zdolności Czary kręgu bez wydawania komórki czaru, a następnie musisz zakończyć Długi odpoczynek, zanim możesz to zrobić ponownie.</p>"
                 },
                 "Recover Spell Slots": {
-                    "name": "Odzyskaj komórki czaru"
+                    "name": "Odzyskaj komórki czaru",
+                    "description": "<p>Po zakończeniu Krótkiego odpoczynku możesz odzyskać zużyte komórki czarów. Komórki te mogą mieć łączny krąg równy lub mniejszy niż połowa twojego poziomu Druida (zaokrąglając w górę, obecnie [[lookup @classes.druid.levels]]), przy czym żadna z nich nie może być 6. kręgu ani wyższego. Na przykład, jeśli jesteś Druidem 6. poziomu, możesz odzyskać komórki czarów o łącznym poziomie trzech kręgów. Możesz odzyskać komórkę czaru 3. kręgu, komórki 2. i 1. kręgu lub trzy komórki 1. kręgu. Po odzyskaniu komórek czarów tą zdolnością nie możesz zrobić tego ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>"
                 }
             }
         },
@@ -2311,19 +2353,24 @@
             "requirements": "Krąg Ziemi",
             "activities": {
                 "Place Sanctuary (Arid)": {
-                    "name": "Umieść sanktuarium (suche)"
+                    "name": "Umieść sanktuarium (suche)",
+                    "description": "<p>Akcją &amp;Reference[Magic]{Magii} możesz wydać użycie swojej Dzikiej postaci i sprawić, że widmowe drzewa i pnącza pojawią się w Sześcianie o boku 15 stóp na gruncie w odległości do 120 stóp od ciebie. Utrzymują się tam przez 1 minutę lub do momentu, gdy otrzymasz stan &amp;Reference[Incapacitated apply=false] albo zginiesz. Ty i twoi sojusznicy macie &amp;Reference[Half Cover]{Połowiczną osłonę}, będąc w tym obszarze, a twoi sojusznicy, przebywając w nim, zyskują obecną &amp;Reference[Resistance]{Odporność} twojego Wybrańca dziczy.</p>"
                 },
                 "Move": {
-                    "name": "Przesuń"
+                    "name": "Przesuń",
+                    "description": "<p>Akcją dodatkową możesz przesunąć Sześcian o maksymalnie 60 stóp na grunt w odległości do 120 stóp od ciebie.</p>"
                 },
                 "Place Sanctuary (Polar)": {
-                    "name": "Umieść sanktuarium (polarne)"
+                    "name": "Umieść sanktuarium (polarne)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbdrdNaturesSan.Activity.dnd5eactivity000 inline]</p>"
                 },
                 "Place Sanctuary (Temperate)": {
-                    "name": "Umieść sanktuarium (umiarkowane)"
+                    "name": "Umieść sanktuarium (umiarkowane)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbdrdNaturesSan.Activity.dnd5eactivity000 inline]</p>"
                 },
                 "Place Sanctuary (Tropical)": {
-                    "name": "Umieść sanktuarium (tropikalne)"
+                    "name": "Umieść sanktuarium (tropikalne)",
+                    "description": "<p>@Embed[Compendium.dnd5e.classes24.Item.phbdrdNaturesSan.Activity.dnd5eactivity000 inline]</p>"
                 }
             }
         },
@@ -2408,18 +2455,21 @@
                 "Addle": {
                     "name": "Zamroczenie",
                     "condition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów",
-                    "activationCondition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów"
+                    "activationCondition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów",
+                    "description": "<p>Cel nie może wykonywać Ataków okazyjnych do początku swojej następnej tury.</p>"
                 },
                 "Push": {
                     "name": "Popchnięcie",
                     "condition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów",
                     "activationCondition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów",
+                    "description": "<p>Cel musi odnieść sukces w rzucie obronnym na Siłę albo zostaje odepchnięty o maksymalnie 15 stóp od ciebie.</p>",
                     "damageOnSave": "half"
                 },
                 "Topple": {
                     "name": "Obalenie",
                     "condition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów",
                     "activationCondition": "Za każdym razem, gdy trafisz istotę atakiem przyznanym przez twój Grad ciosów",
+                    "description": "<p>Cel musi odnieść sukces w rzucie obronnym na Zręczność albo otrzymuje stan &amp;Reference[Prone apply=false].</p>",
                     "damageOnSave": "half"
                 }
             },
@@ -2695,20 +2745,24 @@
             "requirements": "Kleryk",
             "activities": {
                 "Divine Spark: Heal": {
-                    "name": "Boska iskra: Leczenie"
+                    "name": "Boska iskra: Leczenie",
+                    "description": "<p>Akcją &amp;Reference[Magic]{Magii} wskazujesz swoim Świętym symbolem inną istotę, którą widzisz w odległości do 30 stóp od siebie, i skupiasz na niej boską energię. Rzuć 1k8 i dodaj swój modyfikator Mądrości. Przywracasz tej istocie Punkty wytrzymałości równe tej sumie albo zmuszasz ją do wykonania rzutu obronnego na Kondycję. Przy nieudanym rzucie istota otrzymuje obrażenia Nekrotyczne lub od Światłości (twój wybór) równe tej sumie. Przy udanym rzucie otrzymuje połowę tych obrażeń (zaokrąglając w dół).</p><p>Rzucasz dodatkową k8, gdy osiągniesz poziomy Kleryka 7 (2k8), 13 (3k8) i 18 (4k8).</p>"
                 },
                 "Divine Spark: Save": {
                     "name": "Boska iskra: Rzut obronny",
+                    "description": "<p>Akcją &amp;Reference[Magic]{Magii} wskazujesz swoim Świętym symbolem inną istotę, którą widzisz w odległości do 30 stóp od siebie, i skupiasz na niej boską energię. Rzuć 1k8 i dodaj swój modyfikator Mądrości. Przywracasz tej istocie Punkty wytrzymałości równe tej sumie albo zmuszasz ją do wykonania rzutu obronnego na Kondycję. Przy nieudanym rzucie istota otrzymuje obrażenia Nekrotyczne lub od Światłości (twój wybór) równe tej sumie. Przy udanym rzucie otrzymuje połowę tych obrażeń (zaokrąglając w dół).</p><p>Rzucasz dodatkową k8, gdy osiągniesz poziomy Kleryka 7 (2k8), 13 (3k8) i 18 (4k8).</p>",
                     "damageOnSave": "half"
                 },
                 "Turn Undead": {
                     "name": "Odpędzanie nieumarłych",
+                    "description": "<p>Akcją &amp;Reference[Magic]{Magii} prezentujesz swój Święty symbol i piętnujesz Nieumarłych. Każdy wybrany przez ciebie Nieumarły w promieniu 30 stóp od ciebie musi wykonać rzut obronny na Mądrość. Jeśli istocie nie powiedzie się rzut, ma stany &amp;Reference[Frightened apply=false] i &amp;Reference[Incapacitated apply=false] przez 1 minutę. Przez ten czas w swoich turach próbuje oddalić się od ciebie jak najdalej. Efekt kończy się dla niej wcześniej, jeśli otrzyma jakiekolwiek obrażenia, jeśli masz stan Obezwładniony albo jeśli zginiesz.</p>",
                     "target": "Nieumarły według własnego wyboru",
                     "targetAffects": "Wybrani przez ciebie Nieumarli",
                     "damageOnSave": "half"
                 },
                 "Sear Undead": {
                     "name": "Spopielenie Nieumarłych",
+                    "description": "<p>Akcją &amp;Reference[Magic]{Magii} prezentujesz swój Święty symbol i piętnujesz Nieumarłych. Każdy wybrany przez ciebie Nieumarły w promieniu 30 stóp od ciebie musi wykonać rzut obronny na Mądrość. Jeśli istocie nie powiedzie się rzut, ma stany &amp;Reference[Frightened apply=false] i &amp;Reference[Incapacitated apply=false] przez 1 minutę. Przez ten czas w swoich turach próbuje oddalić się od ciebie jak najdalej. Efekt kończy się dla niej wcześniej, jeśli otrzyma jakiekolwiek obrażenia, jeśli masz stan Obezwładniony albo jeśli zginiesz.</p><p>Zawsze gdy używasz Odpędzania nieumarłych, możesz rzucić kośćmi k8 w ilości równej twojemu modyfikatorowi z Mądrości (minimum 1k8, obecnie [[lookup @abilities.wis.mod]]) i zsumować wyniki. Każdy Nieumarły, któremu nie powiedzie się rzut obronny przeciwko temu użyciu Odpędzania nieumarłych, otrzymuje obrażenia od Światłości równe łącznemu wynikowi rzutu. Te obrażenia nie kończą efektu odpędzenia.</p>",
                     "target": "Nieumarły według własnego wyboru",
                     "targetAffects": "Wybrani przez ciebie Nieumarli",
                     "damageOnSave": "none"
@@ -2819,7 +2873,8 @@
             "description": "<p>Możesz skierować boską energię bezpośrednio ze Sfer zewnętrznych, używając jej do zasilania efektów magicznych. Zaczynasz z jednym takim efektem: Boski zmysł, który opisano poniżej. Inne zdolności Paladyna dają dodatkowe opcje efektów Aktu wiary. Za każdym razem, gdy używasz Aktu wiary tej klasy, wybierasz, który efekt tej klasy chcesz wywołać.</p><p>Możesz użyć Aktu wiary tej klasy dwa razy. Odzyskujesz jedno zużyte użycie, gdy zakończysz Krótki odpoczynek, i odzyskujesz wszystkie zużyte użycia, gdy zakończysz Długi odpoczynek. Zyskujesz dodatkowe użycie na 11. poziomie Paladyna.</p><p>Jeśli efekt Aktu wiary wymaga rzutu obronnego, ST równa ST rzutu przeciw czarom ze zdolności Rzucanie czarów tej klasy.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbpdnChannelDiv.Activity.kjHydAAcspH9wVPI caption=false cite=false nameStyle=inline]</p><section id=\"secret-lIHCt32JLE7PAUbn\" class=\"secret\"><p><strong>Notatka Foundry</strong></p><p>Aktywność <strong>Boski zmysł</strong> zawiera Aktywny efekt, ale nie ujawnia automatycznie wykrywanych istot.</p></section>",
             "activities": {
                 "Divine Sense": {
-                    "name": "Boski zmysł"
+                    "name": "Boski zmysł",
+                    "description": "<p>Akcją dodatkową możesz otworzyć swoją świadomość, aby wykrywać Niebian, Czarty i Nieumarłych. Przez następne 10 minut lub do momentu, gdy otrzymasz stan &amp;Reference[Incapacitated apply=false], znasz położenie każdej istoty tych typów w promieniu 60 stóp od siebie i znasz jej typ. W tym samym promieniu wyczuwasz także obecność każdego miejsca lub obiektu, który został konsekrowany lub zbezczeszczony, jak przy czarze @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHallow0000].</p>"
                 }
             },
             "effects": {
@@ -3564,8 +3619,8 @@
             "activities": {
                 "Stroke of Luck": {
                     "name": "Łut szczęścia",
-                    "condition": "Kiedy nie powiedzie ci się test K20",
-                    "activationCondition": "Kiedy nie powiedzie ci się test K20"
+                    "condition": "Kiedy nie powiedzie ci się Test K20",
+                    "activationCondition": "Kiedy nie powiedzie ci się Test K20"
                 }
             }
         },
@@ -3576,7 +3631,7 @@
         },
         "Stunning Strike": {
             "name": "Ogłuszający cios",
-            "description": "<p>Raz na turę, gdy trafisz istotę bronią Mnicha lub Uderzeniem bez broni, możesz wydać 1 Punkt skupienia, aby spróbować wykonać ogłuszający cios. Cel musi wykonać rzut obronny na Kondycję. Przy nieudanym rzucie cel otrzymuje stan &amp;Reference[Stunned apply=false] do początku twojej następnej tury. Przy udanym rzucie Szybkość celu zostaje zmniejszona o połowę do początku twojej następnej tury, a następny test ataku przeciwko niemu wykonany przed końcem tego czasu ma Ułatwienie.</p>",
+            "description": "<p>Raz na turę, gdy trafisz istotę bronią Mnicha lub Uderzeniem bez broni, możesz wydać 1 Punkt skupienia, aby spróbować wykonać ogłuszający cios. Cel musi wykonać rzut obronny na Kondycję. Przy nieudanym rzucie cel ma stan &amp;Reference[Stunned apply=false] do początku twojej następnej tury. Przy udanym rzucie Szybkość celu zostaje zmniejszona o połowę do początku twojej następnej tury, a następny test ataku przeciwko niemu wykonany przed końcem tego czasu ma Ułatwienie.</p>",
             "requirements": "Mnich",
             "activities": {
                 "save": {
@@ -3674,7 +3729,8 @@
                 "Stealth Attack": {
                     "name": "Atak z ukrycia",
                     "condition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
-                    "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku"
+                    "activationCondition": "Kiedy zadasz obrażenia z Ukradkowego ataku",
+                    "description": "<p>Jeśli masz stan &amp;Reference[Invisible apply=false] pochodzący z akcji &amp;Reference[Hide]{Ukrycia}, ten atak nie kończy na tobie tego stanu, jeśli zakończysz turę za &amp;Reference[Three-Quarters Cover]{Trzema czwartymi osłony} lub &amp;Reference[Total Cover]{Całkowitą osłoną}.</p>"
                 }
             }
         },
@@ -3686,7 +3742,8 @@
                 "Heroic Rally": {
                     "name": "Bohaterski zew",
                     "condition": "jeśli zakrwawiony",
-                    "activationCondition": "jeśli zakrwawiony"
+                    "activationCondition": "jeśli zakrwawiony",
+                    "description": "<p>Na początku każdej ze swoich tur odzyskujesz Punkty wytrzymałości równe 5 plus twój modyfikator Kondycji, jeśli jesteś &amp;Reference[Bloodied apply=false] i masz co najmniej 1 Punkt wytrzymałości.</p>"
                 }
             },
             "effects": {
@@ -3797,10 +3854,12 @@
             "description": "<p>Pradawne siły teraz wspierają cię w podróżach, dając ci następujące korzyści.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrTireless00.Activity.T17ZXCxvxeDwPoz5 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrTireless00.Activity.y2cSZJxteG7Yew0u caption=false cite=false nameStyle=inline]</p>",
             "activities": {
                 "Temporary Hit Points": {
-                    "name": "Tymczasowe punkty wytrzymałości"
+                    "name": "Tymczasowe punkty wytrzymałości",
+                    "description": "<p>Akcją &amp;Reference[Magic]{Magii} możesz przyznać sobie liczbę Tymczasowych punktów wytrzymałości równą 1k8 plus twój modyfikator Mądrości (minimum 1). Możesz użyć tej akcji liczbę razy równą twojemu modyfikatorowi Mądrości (minimum raz), a wszystkie zużyte użycia odzyskujesz po zakończeniu Długiego odpoczynku.</p>"
                 },
                 "Decrease Exhaustion": {
-                    "name": "Zmniejszenie Wyczerpania"
+                    "name": "Zmniejszenie Wyczerpania",
+                    "description": "<p>Za każdym razem, gdy zakończysz Krótki odpoczynek, twój poziom Wyczerpania, jeśli go masz, zmniejsza się o 1.</p>"
                 }
             }
         },
@@ -3896,7 +3955,8 @@
                 "Use Scroll": {
                     "name": "Użyj zwoju",
                     "condition": "Kiedy próbujesz użyć Magicznego zwoju z czarem kręgu wyższego niż 1.",
-                    "activationCondition": "Kiedy próbujesz użyć Magicznego zwoju z czarem kręgu wyższego niż 1."
+                    "activationCondition": "Kiedy próbujesz użyć Magicznego zwoju z czarem kręgu wyższego niż 1.",
+                    "description": "<p>Możesz używać dowolnego <em>Magicznego zwoju,</em> używając Inteligencji jako cechy bazowej do rzucenia czaru. Jeśli czar jest sztuczką lub czarem 1. kręgu, rzucasz go bez ryzyka. Jeśli zwój zawiera czar wyższego kręgu, musisz najpierw odnieść sukces w teście Inteligencji (Wiedza tajemna) (ST 10 plus krąg czaru). Po udanym teście rzucasz czar ze zwoju. Po nieudanym teście zwój się rozpada.</p>"
                 }
             },
             "effects": {
@@ -4016,18 +4076,20 @@
             "requirements": "Druid",
             "activities": {
                 "Regain Spell Slot": {
-                    "name": "Odzyskanie komórki czaru"
+                    "name": "Odzyskanie komórki czaru",
+                    "description": "<p>Możesz zużyć jedno użycie Dzikiej postaci (nie wymaga akcji), aby odzyskać komórkę czaru 1. kręgu, jednak nie możesz zrobić tego ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>"
                 },
                 "Regain Wild Shape": {
                     "name": "Odzyskanie Dzikiej postaci",
                     "condition": "Raz w każdej swojej turze",
-                    "activationCondition": "Raz w każdej swojej turze"
+                    "activationCondition": "Raz w każdej swojej turze",
+                    "description": "<p>Raz w każdej swojej turze, jeśli nie masz żadnych użyć Dzikiej postaci, możesz przyznać sobie jedno użycie, zużywając komórkę czaru (nie wymaga akcji).</p>"
                 }
             }
         },
         "Wild Shape": {
             "name": "Dzika postać",
-            "description": "<p>Moc natury pozwala ci przyjąć kształt zwierzęcia. Akcją dodatkową możesz przemienić się w zwierzę, które znasz w ramach tej zdolności (zobacz „Znane formy” poniżej). Pozostajesz w tej postaci przez liczbę godzin równą połowie twojego poziomu Druida (obecnie [[lookup @classes.druid.levels]]) lub do momentu, gdy ponownie użyjesz Dzikiej postaci, masz stan Obezwładniony, lub umrzesz. Możesz również zakończyć przemianę wcześniej Akcją dodatkową.</p><p><em><strong>Liczba użyć.</strong></em> Możesz użyć Dzikiej postaci dwa razy. Odzyskujesz jedno zużyte użycie po zakończeniu Krótkiego odpoczynku, a wszystkie zużyte użycia po zakończeniu Długiego odpoczynku.</p><p>Zyskujesz dodatkowe użycia po osiągnięciu określonych poziomów Druida, jak pokazano w kolumnie Dzika postać w tabeli @UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000.JournalEntryPage.UCOh3zlvGxyk5jLr#class-features]{Zdolności Druida}.</p><p><em><strong>Znane formy.</strong></em><strong> </strong>Znasz cztery Formy zwierzęce w ramach tej zdolności, wybrane spośród statystyk Zwierząt o maksymalnym Stopniu wyzwania 1/4, które nie mają szybkości lotu. Polecane są: @UUID[Compendium.dnd-monster-manual.actors.Actor.mmRat00000000000], @UUID[Compendium.dnd-monster-manual.actors.Actor.mmRidingHorse000], @UUID[Compendium.dnd-monster-manual.actors.Actor.mmSpider00000000] oraz @UUID[Compendium.dnd-monster-manual.actors.Actor.mmWolf0000000000]. Za każdym razem, gdy kończysz Długi odpoczynek, możesz zastąpić jedną ze znanych form inną, spełniającą warunki.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Automatyzacja Dzikiej postaci</h3><p>Ta zdolność zawiera aktywność <strong>Przemiana</strong>. Używając jej, możesz wybrać istotę, w którą chcesz się przemienić, korzystając z Przeglądarki Kompendium. Możesz cofnąć przemianę na górze swojej karty, klikając menu (trzy pionowe kropki) i wybierając <strong>Przywróć przemianę</strong>.</p></article></section><p>Gdy osiągasz określone poziomy Druida, liczba znanych form i maksymalny Stopień wyzwania tych form rośnie, jak pokazano w tabeli Formy zwierzęce. Ponadto, od 8. poziomu możesz przyjmować formę mającą szybkość lotu.</p><p><strong>Aktualny limit znanych form:</strong> [[lookup @scale.wild-shape.forms]]{4}</p><p><strong>Aktualny limit SW:</strong> [[lookup @scale.wild-shape.cr]]{1/4}</p><p>Wybierając znane formy, możesz – jeśli Mistrz podziemi na to pozwoli – korzystać z <em>Księgi Potworów</em> lub innych źródeł w poszukiwaniu odpowiednich Zwierząt.</p><table><caption><p>Formy zwierzęce</p></caption><thead><tr><td><p>Poziom Druida</p></td><td><p>Znane formy</p></td><td><p>Maks. SW</p></td><td><p>Szybkość lotu</p></td></tr></thead><tbody><tr><td><p>2</p></td><td><p>4</p></td><td><p>1/4</p></td><td><p>Nie</p></td></tr><tr><td><p>4</p></td><td><p>6</p></td><td><p>1/2</p></td><td><p>Nie</p></td></tr><tr><td><p>8</p></td><td><p>8</p></td><td><p>1</p></td><td><p>Tak</p></td></tr></tbody></table><p><em><strong>Zasady w zwierzęcej formie.</strong></em> W formie zwierzęcej, zachowujesz swoją osobowość, wspomnienia i zdolność mówienia, a także obowiązują poniższe zasady:</p><div class=\"subfeature\"><p><strong>Tymczasowe punkty wytrzymałości. </strong>Gdy przybierasz Dziką postać, zyskujesz liczbę Tymczasowych punktów wytrzymałości równą twojemu poziomowi Druida.</p><p><strong>Statystyki.</strong> Twoje statystyki zostają zastąpione statystykami Zwierzęcia, ale zachowujesz swój typ istoty, Punkty wytrzymałości, Kości punktów wytrzymałości, punkty Inteligencji, Mądrości i Charyzmy, zdolności klasowe, języki oraz atuty. Zachowujesz także swoje biegłości w umiejętnościach i rzutach obronnych oraz dodajesz do nich swoją Premię z biegłości, zyskując dodatkowo biegłości istoty. Jeśli modyfikator umiejętności lub rzutu obronnego w statystykach Zwierzęcia jest wyższy od twojego, używasz tego z bloku statystyk Zwierzęcia.</p><p><strong>Brak rzucania czarów.</strong> Nie możesz rzucać czarów, ale przemiana nie przerywa twojej Koncentracji ani w żaden inny sposób nie wpływa na już rzucone czary.</p><p><strong>Obiekty. </strong>Twoja zdolność do posługiwania się obiektami zależy od kończyn formy zwierzęcia, którą przybrałeś. Dodatkowo, wybierasz, czy twój ekwipunek spada na ziemię, stapia się z nową formą, czy jest przez nią noszony. Nosić można tylko ten sprzęt, który jest praktyczny dla nowej formy, o czym decyduje MP, biorąc pod uwagę rozmiar i kształt istoty. Twój ekwipunek nie zmienia rozmiaru ani kształtu, aby dopasować się do nowej formy, a sprzęt, którego nie można nosić, musi spaść na ziemię lub się z nią połączyć. Przedmioty, które połączą się z formą zwierzęcia, nie mają efektu, dopóki w niej pozostajesz.</p></div>",
+            "description": "<p>Moc natury pozwala ci przyjąć kształt zwierzęcia. Akcją dodatkową możesz przemienić się w zwierzę, które znasz w ramach tej zdolności (zobacz „Znane formy” poniżej). Pozostajesz w tej postaci przez liczbę godzin równą połowie twojego poziomu Druida (obecnie [[lookup @classes.druid.levels]]) lub do momentu, gdy ponownie użyjesz Dzikiej postaci, masz stan Obezwładniony, lub umrzesz. Możesz również zakończyć przemianę wcześniej Akcją dodatkową.</p><p><em><strong>Liczba użyć.</strong></em> Możesz użyć Dzikiej postaci dwa razy. Odzyskujesz jedno zużyte użycie po zakończeniu Krótkiego odpoczynku, a wszystkie zużyte użycia po zakończeniu Długiego odpoczynku.</p><p>Zyskujesz dodatkowe użycia po osiągnięciu określonych poziomów Druida, jak pokazano w kolumnie Dzika postać w tabeli @UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000.JournalEntryPage.UCOh3zlvGxyk5jLr#class-features]{Zdolności Druida}.</p><p><em><strong>Znane formy.</strong></em><strong> </strong>Znasz cztery Formy zwierzęce w ramach tej zdolności, wybrane spośród statystyk Zwierząt o maksymalnym Stopniu wyzwania 1/4, które nie mają szybkości lotu. Polecane są: @UUID[Compendium.dnd-monster-manual.actors.Actor.mmRat00000000000], @UUID[Compendium.dnd-monster-manual.actors.Actor.mmRidingHorse000], @UUID[Compendium.dnd-monster-manual.actors.Actor.mmSpider00000000] oraz @UUID[Compendium.dnd-monster-manual.actors.Actor.mmWolf0000000000]. Za każdym razem, gdy kończysz Długi odpoczynek, możesz zastąpić jedną ze znanych form inną, spełniającą warunki.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Automatyzacja Dzikiej postaci</h3><p>Ta zdolność zawiera aktywność <strong>Przemiana</strong>. Używając jej, możesz wybrać istotę, w którą chcesz się przemienić, korzystając z Przeglądarki Kompendium. Możesz cofnąć przemianę na górze swojej karty, klikając menu (trzy pionowe kropki) i wybierając <strong>Przywróć przemianę</strong>.</p></article></section><p>Gdy osiągasz określone poziomy Druida, liczba znanych form i maksymalny Stopień wyzwania tych form rośnie, jak pokazano w tabeli Formy zwierzęce. Ponadto, od 8. poziomu możesz przyjmować formę mającą szybkość lotu.</p><p><strong>Aktualny limit znanych form:</strong> [[lookup @scale.wild-shape.forms]]{4}</p><p><strong>Aktualny limit SW:</strong> [[lookup @scale.wild-shape.cr]]{1/4}</p><p>Wybierając znane formy, możesz – jeśli Mistrz podziemi na to pozwoli – korzystać z <em>Księgi Potworów</em> lub innych źródeł w poszukiwaniu odpowiednich Zwierząt.</p><table><caption><p>Formy zwierzęce</p></caption><thead><tr><td><p>Poziom Druida</p></td><td><p>Znane formy</p></td><td><p>Maks. SW</p></td><td><p>Szybkość lotu</p></td></tr></thead><tbody><tr><td><p>2</p></td><td><p>4</p></td><td><p>1/4</p></td><td><p>Nie</p></td></tr><tr><td><p>4</p></td><td><p>6</p></td><td><p>1/2</p></td><td><p>Nie</p></td></tr><tr><td><p>8</p></td><td><p>8</p></td><td><p>1</p></td><td><p>Tak</p></td></tr></tbody></table><p><em><strong>Zasady w formie zwierzęcej.</strong></em> W formie zwierzęcej zachowujesz swoją osobowość, wspomnienia i zdolność mówienia, a także obowiązują poniższe zasady:</p><div class=\"subfeature\"><p><strong>Tymczasowe punkty wytrzymałości. </strong>Gdy przybierasz Dziką postać, zyskujesz liczbę Tymczasowych punktów wytrzymałości równą twojemu poziomowi Druida.</p><p><strong>Statystyki.</strong> Twoje statystyki zostają zastąpione statystykami Zwierzęcia, ale zachowujesz swój typ istoty, Punkty wytrzymałości, Kości punktów wytrzymałości, punkty Inteligencji, Mądrości i Charyzmy, zdolności klasowe, języki oraz atuty. Zachowujesz także swoje biegłości w umiejętnościach i rzutach obronnych oraz dodajesz do nich swoją Premię z biegłości, zyskując dodatkowo biegłości istoty. Jeśli modyfikator umiejętności lub rzutu obronnego w statystykach Zwierzęcia jest wyższy od twojego, używasz tego z bloku statystyk Zwierzęcia.</p><p><strong>Brak rzucania czarów.</strong> Nie możesz rzucać czarów, ale przemiana nie przerywa twojej Koncentracji ani w żaden inny sposób nie wpływa na już rzucone czary.</p><p><strong>Obiekty. </strong>Twoja zdolność do posługiwania się obiektami zależy od kończyn formy zwierzęcej, którą przybrałeś. Dodatkowo, wybierasz, czy twój ekwipunek spada na ziemię, stapia się z nową formą, czy jest przez nią noszony. Nosić można tylko ten sprzęt, który jest praktyczny dla nowej formy, o czym decyduje MP, biorąc pod uwagę rozmiar i kształt istoty. Twój ekwipunek nie zmienia rozmiaru ani kształtu, aby dopasować się do nowej formy, a sprzęt, którego nie można nosić, musi spaść na ziemię lub się z nią połączyć. Przedmioty, które połączą się z formą zwierzęcą, nie mają efektu, dopóki w niej pozostajesz.</p></div>",
             "requirements": "Druid",
             "activities": {
                 "transform": {
