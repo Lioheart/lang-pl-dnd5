@@ -2569,5 +2569,16 @@
             "name": "Violet",
             "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>"
         }
+    },
+    "folders": {
+        "Bag of Tricks": "Bag of Tricks",
+        "Creating a Character": "Creating a Character",
+        "Item-Specific Tables": "Item-Specific Tables",
+        "Magic Items": "Magic Items",
+        "Monster Details": "Monster Details",
+        "Mysterious Deck": "Mysterious Deck",
+        "Random Magic Item Rarity by Level": "Random Magic Item Rarity by Level",
+        "Sentient Item Attributes": "Sentient Item Attributes",
+        "Spells": "Spells"
     }
 }

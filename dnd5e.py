@@ -1221,7 +1221,7 @@ def is_folder_record(record: dict) -> bool:
     if has_document_payload:
         return False
 
-    return (
+    return is_rolltable_folder(record) or (
             isinstance(record.get("_id"), str)
             and isinstance(record.get("name"), str)
             and "sorting" in record
@@ -1419,8 +1419,6 @@ def process_table_pack(data: list[dict], pack_name: str) -> dict:
         "label": TABLE_LABEL_OVERRIDES.get(pack_name, pack_name.title()),
         "entries": {},
     }
-
-    folders: dict[str, str] = {}
 
     table_records = [
         record for record in data
@@ -1666,8 +1664,8 @@ def collect_journal_folder_names(
         if not is_folder_record(record):
             continue
 
-        name = (record.get("name") or "").strip()
-        if not name:
+        name = record.get("name")
+        if not isinstance(name, str) or not name.strip():
             continue
 
         sort_value = record.get("sort")
@@ -2816,8 +2814,8 @@ def collect_folder_names(data: list[dict]) -> dict[str, str]:
         if not isinstance(folder_record, dict):
             return
 
-        folder_name = (folder_record.get("name") or "").strip()
-        if folder_name:
+        folder_name = folder_record.get("name")
+        if isinstance(folder_name, str) and folder_name.strip():
             folders[folder_name] = folder_name
 
         parent_folder_id = folder_record.get("folder")
@@ -2829,8 +2827,8 @@ def collect_folder_names(data: list[dict]) -> dict[str, str]:
             continue
 
         if is_folder_record(record):
-            folder_name = (record.get("name") or "").strip()
-            if folder_name:
+            folder_name = record.get("name")
+            if isinstance(folder_name, str) and folder_name.strip():
                 folders[folder_name] = folder_name
 
             parent_folder_id = record.get("folder")
@@ -2882,12 +2880,37 @@ def process_item_pack(data: list[dict], pack_name: str) -> dict:
     return remove_empty_keys(transifex_dict)
 
 
+def read_folder_sidecar(path: pathlib.Path) -> dict[str, str]:
+    """Wczytuje nazwy folderów z opcjonalnego pliku <pack>_folders.json."""
+    if not path.is_file():
+        return {}
+
+    with path.open(encoding="utf-8") as json_file:
+        records = json.load(json_file)
+    if not isinstance(records, list):
+        return {}
+
+    folder_names = {}
+    for record in records:
+        name = record.get("name") if isinstance(record, dict) else None
+        if isinstance(name, str) and name.strip():
+            folder_names[name] = name
+    return folder_names
+
+
+def write_compendium(path: str, catalog: dict, sidecar_folders: dict[str, str]) -> None:
+    if sidecar_folders:
+        catalog.setdefault("folders", {}).update(sidecar_folders)
+    with open(path, "w", encoding="utf-8") as outfile:
+        json.dump(catalog, outfile, ensure_ascii=False, indent=4)
+
+
 def process_files(folders: str, version: str) -> None:
     dict_key = []
 
     for root, dirs, files in os.walk(folders):
         for file in files:
-            if not file.endswith(".json"):
+            if not file.endswith(".json") or file.endswith("_folders.json"):
                 continue
 
             file_path = os.path.join(root, file)
@@ -2900,12 +2923,14 @@ def process_files(folders: str, version: str) -> None:
                 print(f"Pomijam {file}: plik nie zawiera listy rekordów.")
                 continue
 
-            id_index = build_id_index(data)
+            pack_name = file.split('.')[0]
+            sidecar_path = pathlib.Path(root) / f"{pack_name}_folders.json"
+            sidecar_folders = read_folder_sidecar(sidecar_path)
+            if not data and not sidecar_folders:
+                continue
 
-            try:
-                compendium = data[0]
-            except (KeyError, AttributeError, IndexError, TypeError):
-                compendium = data
+            id_index = build_id_index(data)
+            compendium = data[0] if data else {}
 
             if not isinstance(compendium, dict):
                 print(f"Pomijam {file}: nieprawidłowy format danych.")
@@ -2914,23 +2939,18 @@ def process_files(folders: str, version: str) -> None:
             keys = compendium.keys()
             print('Klucze pliku JSON:', list(keys))
 
-            pack_name = file.split('.')[0]
             new_name = f'{version}/dnd5e.{pack_name}.json'
             print('Nowy plik:', new_name)
             print()
 
-            folders_from_references = collect_folder_names(data)
-
             if pack_name == "effects" or looks_like_active_effect_pack(data):
                 transifex_dict = process_effect_pack(data, pack_name)
-                with open(new_name, "w", encoding="utf-8") as outfile:
-                    json.dump(transifex_dict, outfile, ensure_ascii=False, indent=4)
+                write_compendium(new_name, transifex_dict, sidecar_folders)
                 continue
 
             if pack_name in TABLE_LABEL_OVERRIDES:
                 transifex_dict = process_table_pack(data, pack_name)
-                with open(new_name, "w", encoding="utf-8") as outfile:
-                    json.dump(transifex_dict, outfile, ensure_ascii=False, indent=4)
+                write_compendium(new_name, transifex_dict, sidecar_folders)
                 continue
 
             if (
@@ -2938,53 +2958,25 @@ def process_files(folders: str, version: str) -> None:
                     or looks_like_journal_pack(data)
             ):
                 transifex_dict = process_rules_pack(data, pack_name)
-                with open(new_name, "w", encoding="utf-8") as outfile:
-                    json.dump(transifex_dict, outfile, ensure_ascii=False, indent=4)
+                write_compendium(new_name, transifex_dict, sidecar_folders)
                 continue
 
             if pack_name in ITEM_PACKS:
                 transifex_dict = process_item_pack(data, pack_name)
-                with open(new_name, "w", encoding="utf-8") as outfile:
-                    json.dump(transifex_dict, outfile, ensure_ascii=False, indent=4)
+                write_compendium(new_name, transifex_dict, sidecar_folders)
                 continue
 
             if looks_like_actor_pack(data, pack_name):
                 transifex_dict = process_actor_pack(data, pack_name)
-                with open(new_name, "w", encoding="utf-8") as outfile:
-                    json.dump(transifex_dict, outfile, ensure_ascii=False, indent=4)
+                write_compendium(new_name, transifex_dict, sidecar_folders)
                 continue
 
-            folder_json_path = pathlib.Path(root) / f'{pack_name}_folders.json'
-
-            if folder_json_path.is_file():
-                transifex_dict = {
-                    "label": pack_name.title(),
-                    "folders": {},
-                    "entries": {},
-                    "mapping": {}
-                }
-
-                with open(folder_json_path, 'r', encoding='utf-8') as json_file:
-                    data_folder = json.load(json_file)
-
-                for new_data in data_folder:
-                    name = (new_data.get("name") or "").strip()
-                    if name:
-                        transifex_dict["folders"][name] = name
-
-            if folders_from_references:
-                transifex_dict = {
-                    "label": pack_name.title(),
-                    "folders": folders_from_references,
-                    "entries": {},
-                    "mapping": {}
-                }
-            else:
-                transifex_dict = {
-                    "label": pack_name.title(),
-                    "entries": {},
-                    "mapping": {}
-                }
+            transifex_dict = {
+                "label": pack_name.title(),
+                "folders": collect_folder_names(data),
+                "entries": {},
+                "mapping": {}
+            }
 
             flag = []
 
@@ -3154,8 +3146,7 @@ def process_files(folders: str, version: str) -> None:
             transifex_dict = remove_empty_keys(transifex_dict)
             transifex_dict = sort_entries(transifex_dict)
 
-            with open(new_name, "w", encoding='utf-8') as outfile:
-                json.dump(transifex_dict, outfile, ensure_ascii=False, indent=4)
+            write_compendium(new_name, transifex_dict, sidecar_folders)
 
             dict_key.append(f'{compendium.keys()}')
 
