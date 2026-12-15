@@ -117,7 +117,7 @@
     "entries": {
         "Ability Score Improvement": {
             "name": "Zwiększenie cechy",
-            "description": "<p><em>Atut ogólny (Wymagania: poziom 4+)</em></p><p>Zwiększ jedną wybraną przez ciebie wartość cechy o 2 lub zwiększ dwie wybrane przez ciebie wartości cech o 1. Ten atut nie może podnieść wartości cechy powyżej 20.</p><p><strong>Powtarzalny.</strong> Możesz wybrać ten atut więcej niż raz.</p>"
+            "description": "<p><em>Atut ogólny (Wymagania: 4. poziom lub wyższy)</em></p><p>Zwiększ jedną wybraną przez ciebie wartość cechy o 2 lub zwiększ dwie wybrane przez ciebie wartości cech o 1. Ten atut nie może podnieść wartości cechy powyżej 20.</p><p><strong>Powtarzalny.</strong> Możesz wybrać ten atut więcej niż raz.</p>"
         },
         "Alert": {
             "name": "Czujność",
@@ -224,7 +224,7 @@
         },
         "Great Weapon Fighting": {
             "name": "Walka bronią dwuręczną",
-            "description": "<p><em>(Wymagania: zdolność Styl walki)</em></p><p>Gdy wykonujesz rzut na obrażenia ataku bronią do walki wręcz, którą trzymasz oburącz, możesz traktować każdy wynik 1 lub 2 na kości obrażeń jako 3. Broń musi posiadać cechę Dwuręczna lub Wszechstronna, aby skorzystać z tej korzyści.</p><section id=\"secret-jkbP75uR9eNGIRN0\" class=\"secret\"><p><strong>Notatka foundry</strong></p><p>Ten efekt nie jest zautomatyzowany.</p></section>"
+            "description": "<p><em>(Wymagania: zdolność Styl walki)</em></p><p>Gdy wykonujesz rzut na obrażenia ataku bronią do walki wręcz, którą trzymasz oburącz, możesz traktować każdy wynik 1 lub 2 na kości obrażeń jako 3. Broń musi mieć właściwość Dwuręczna lub Półtoraręczna, aby skorzystać z tej korzyści.</p><section id=\"secret-jkbP75uR9eNGIRN0\" class=\"secret\"><p><strong>Notatka foundry</strong></p><p>Ten efekt nie jest zautomatyzowany.</p></section>"
         },
         "Magic Initiate": {
             "name": "Wtajemniczony",
@@ -248,7 +248,7 @@
         },
         "Two-Weapon Fighting": {
             "name": "Walka dwiema broniami",
-            "description": "<p><em>(Wymagania: zdolność Styl walki)</em></p><p>Gdy wykonujesz dodatkowy atak w wyniku użycia broni posiadającej własność Lekka, możesz dodać swój modyfikator cechy do obrażeń tego ataku, jeśli jeszcze go nie dodajesz do obrażeń.</p><section class=\"secret\" id=\"secret-hYptyfGCa0gLDQRT\"><p><strong>Notatka foundry</strong></p><p>Ta cecha nie jest zautomatyzowana. Możesz dodać swój modyfikator w polu Premii Sytuacyjnej rzutu na obrażenia.</p></section>"
+            "description": "<p><em>(Wymagania: zdolność Styl walki)</em></p><p>Gdy wykonujesz dodatkowy atak w wyniku użycia broni mającej właściwość Lekka, możesz dodać swój modyfikator cechy do obrażeń tego ataku, jeśli jeszcze go nie dodajesz do obrażeń.</p><section class=\"secret\" id=\"secret-hYptyfGCa0gLDQRT\"><p><strong>Notatka foundry</strong></p><p>Ta cecha nie jest zautomatyzowana. Możesz dodać swój modyfikator w polu Premii Sytuacyjnej rzutu na obrażenia.</p></section>"
         }
     },
     "folders": {
