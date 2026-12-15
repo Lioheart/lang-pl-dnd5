@@ -2081,6 +2081,7 @@ def add_activities_to_item(entry: dict, item: dict) -> None:
         if isinstance(activation_value, str) and activation_value.strip():
             activity_entry["activationValue"] = activation_value.strip()
 
+        add_nested_string(activity_entry, "description", activity, "description.value")
         description = activity.get("description")
         chat_flavor = description.get("chatFlavor") if isinstance(description, dict) else None
         if isinstance(chat_flavor, str) and chat_flavor.strip():
@@ -2481,6 +2482,7 @@ def default_item_mapping() -> dict:
                 "condition": "activation.condition",
                 "activationCondition": "activation.condition",
                 "activationValue": "activation.value",
+                "description": "description.value",
                 "chatFlavor": "description.chatFlavor",
                 "duration": "duration.special",
                 "roll": "roll.name",
