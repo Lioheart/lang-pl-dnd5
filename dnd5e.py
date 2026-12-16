@@ -4,10 +4,9 @@ rozpakowuje paczki systemu i eksportuje zawartość LevelDB do plików JSON.
 
 Plik został przygotowany na podstawie skryptu crucible.py.
 
-Opcja --sync-pl-mappings aktualizuje mapowania opisów w kompendiach PL.
+Skrypt automatycznie synchronizuje sekcje mapping kompendiów PL z EN.
 """
 
-import argparse
 import json
 import os
 import pathlib
@@ -101,7 +100,8 @@ def download_and_extract_zip(zip_url: str, zip_filename: str, extract_folder_zip
     print('Pobrano i rozpakowano plik .zip')
 
 
-def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
+def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> dict[str, list[bytes]]:
+    """Zapisuje wartości do JSON i zachowuje klucze LevelDB w kolejności rekordów."""
     def list_subfolders(directory: str):
         try:
             return [f.name for f in os.scandir(directory) if f.is_dir()]
@@ -109,6 +109,7 @@ def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
             raise RuntimeError(f"Wystąpił błąd list_subfolders: {error}") from error
 
     folders_list = list_subfolders(leveldb_path.replace('\\', '/'))
+    keys_by_file = {}
 
     for sub_folder in folders_list:
         output_file = os.path.join(output_json_path, f"{sub_folder}.json").replace('\\', '/')
@@ -119,6 +120,7 @@ def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
         try:
             db = plyvel.DB(output_folder, create_if_missing=False)
             data = []
+            record_keys = []
 
             for key, value in db:
                 try:
@@ -129,11 +131,15 @@ def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
                         value_data = {"name": value_str}
 
                     data.append(value_data)
+                    record_keys.append(key)
                 except Exception as e:
                     print(f"Błąd dekodowania dla klucza {key}: {e}")
 
             with open(output_file, 'w', encoding='utf-8') as json_file:
                 json.dump(data, json_file, ensure_ascii=False, indent=4)
+
+            if any(b".effects!" in key for key in record_keys):
+                keys_by_file[f"{sub_folder}.json"] = record_keys
 
             print(f"Dane zostały zapisane do {output_file}")
 
@@ -142,6 +148,33 @@ def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
         finally:
             if db is not None:
                 db.close()
+
+    return keys_by_file
+
+
+def resolve_leveldb_effects(data: list[dict], record_keys: list[bytes]) -> None:
+    """Wiąże efekty z właścicielem, bo różne dokumenty mogą mieć efekty o tym samym _id."""
+    records = dict(zip(record_keys, data, strict=True))
+    for key, record in records.items():
+        effects = record.get("effects") if isinstance(record, dict) else None
+        if not isinstance(effects, list) or not effects:
+            continue
+
+        # !actors.items!A.I -> !actors.items.effects!A.I.E
+        collection, _, owner = key.rpartition(b"!")
+        if not collection or not owner:
+            continue
+        prefix = collection + b".effects!" + owner + b"."
+        resolved = []
+        for ref in effects:
+            if isinstance(ref, str):
+                effect_key = prefix + ref.encode("utf-8")
+                if effect_key not in records:
+                    print(f"OSTRZEŻENIE: Brak efektu {effect_key!r} w LevelDB.")
+                    continue
+                ref = records[effect_key]
+            resolved.append(ref)
+        record["effects"] = resolved
 
 
 def sort_entries(input_dict):
@@ -2905,7 +2938,7 @@ def write_compendium(path: str, catalog: dict, sidecar_folders: dict[str, str]) 
         json.dump(catalog, outfile, ensure_ascii=False, indent=4)
 
 
-def process_files(folders: str, version: str) -> None:
+def process_files(folders: str, version: str, keys_by_file: dict[str, list[bytes]] | None = None) -> None:
     dict_key = []
 
     for root, dirs, files in os.walk(folders):
@@ -2922,6 +2955,9 @@ def process_files(folders: str, version: str) -> None:
             if not isinstance(data, list):
                 print(f"Pomijam {file}: plik nie zawiera listy rekordów.")
                 continue
+
+            if keys_by_file and file in keys_by_file:
+                resolve_leveldb_effects(data, keys_by_file[file])
 
             pack_name = file.split('.')[0]
             sidecar_path = pathlib.Path(root) / f"{pack_name}_folders.json"
@@ -3212,52 +3248,46 @@ def move_json_files(version_dnd5e: str) -> None:
             print(f"Błąd przy pliku {file_path.name}: {e}")
 
 
-def sync_polish_compendium_mappings(compendium_dir: pathlib.Path) -> int:
-    """Uzupełnia mapowania opisów w katalogu PL po pobraniu tłumaczeń."""
-    if not compendium_dir.is_dir():
-        raise FileNotFoundError(f"Brak katalogu kompendiów: {compendium_dir}")
-
-    activity_description = default_item_mapping()["activities"]["mapping"]["description"]
-    effect_description = active_effect_mapping()["description"]
+def sync_polish_compendium_mappings(compendium_dir: pathlib.Path, *export_dirs: pathlib.Path) -> int:
+    """Kopiuje tylko mapping z bieżącego eksportu EN lub z lokalnego lang/en/compendium."""
+    en_dir = compendium_dir.parent.parent / "en" / "compendium"
+    sources = {
+        source.name: source
+        for directory in (en_dir, *export_dirs)
+        for source in directory.glob("*.json")
+    }
     updates: dict[pathlib.Path, bytes] = {}
 
     for path in sorted(compendium_dir.glob("*.json")):
+        source_path = sources.get(path.name)
+        if source_path is None:
+            continue
+
+        try:
+            source = json.loads(source_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as error:
+            raise ValueError(f"{source_path}: {error}") from error
+
+        mapping = source.get("mapping") if isinstance(source, dict) else None
+        if not isinstance(mapping, dict):
+            continue
+
         original = path.read_bytes().decode("utf-8")
         try:
             catalog = json.loads(original)
         except json.JSONDecodeError as error:
             raise ValueError(f"{path}: {error}") from error
 
-        if not isinstance(catalog, dict) or not isinstance(catalog.get("mapping"), dict):
+        if not isinstance(catalog, dict) or catalog.get("mapping") == mapping:
             continue
 
-        mapping = catalog["mapping"]
-        changed = False
-        for activity_path in ("activities", "items.mapping.activities"):
-            activities = get_nested_value(mapping, activity_path)
-            if (
-                not isinstance(activities, dict)
-                or activities.get("path") != "system.activities"
-                or activities.get("converter") != "structured"
-            ):
-                continue
-
-            fields = activities.get("mapping")
-            if isinstance(fields, dict) and "description" not in fields:
-                activities["mapping"] = {"description": activity_description, **fields}
-                changed = True
-
-        if path.name == "dnd5e.effects.json" and mapping.get("description") == "opis":
-            mapping["description"] = effect_description
-            changed = True
-
-        if changed:
-            indentation = re.search(r'(?m)^([ \t]+)"', original)
-            indent = indentation[1] if indentation else None
-            newline = "\r\n" if "\r\n" in original else "\n"
-            suffix = original[len(original.rstrip("\r\n")):]
-            updated = json.dumps(catalog, ensure_ascii=False, indent=indent)
-            updates[path] = (updated.replace("\n", newline) + suffix).encode("utf-8")
+        catalog["mapping"] = mapping
+        indentation = re.search(r'(?m)^([ \t]+)"', original)
+        indent = indentation[1] if indentation else None
+        newline = "\r\n" if "\r\n" in original else "\n"
+        suffix = original[len(original.rstrip("\r\n")):]
+        updated = json.dumps(catalog, ensure_ascii=False, indent=indent)
+        updates[path] = (updated.replace("\n", newline) + suffix).encode("utf-8")
 
     if updates:
         with tempfile.TemporaryDirectory(dir=compendium_dir) as temp_dir:
@@ -3296,28 +3326,18 @@ def generate_srd() -> None:
 
     download_and_extract_zip(zip_dnd5e, zip_dnd5e_filename, extract_folder)
 
-    read_leveldb_to_json(os.path.join(extract_folder, 'packs'), os.path.join(extract_folder, 'output'))
+    folder = os.path.join(extract_folder, 'output')
+    keys_by_file = read_leveldb_to_json(os.path.join(extract_folder, 'packs'), folder)
     print()
 
-    folder = os.path.join(extract_folder, 'output')
-    process_files(folder, version_dnd5e)
+    process_files(folder, version_dnd5e, keys_by_file=keys_by_file)
     move_json_files(version_dnd5e)
     copy_en_json(version_dnd5e)
 
+    pl_dir = pathlib.Path(__file__).resolve().parent / "lang" / "pl" / "compendium"
+    updated_count = sync_polish_compendium_mappings(pl_dir, pathlib.Path(version_dnd5e) / "compendium")
+    print(f"Zaktualizowano mapowania w {updated_count} plikach PL.")
+
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--sync-pl-mappings",
-        nargs="?",
-        type=pathlib.Path,
-        const=pathlib.Path(__file__).resolve().parent / "lang" / "pl" / "compendium",
-        metavar="KATALOG",
-        help="Uzupełnia mapowania opisów w PL. Domyślnie używa lang/pl/compendium.",
-    )
-    args = parser.parse_args()
-    if args.sync_pl_mappings is not None:
-        updated_count = sync_polish_compendium_mappings(args.sync_pl_mappings)
-        print(f"Zaktualizowano mapowania w {updated_count} plikach PL.")
-    else:
-        generate_srd()
+    generate_srd()
