@@ -5,6 +5,7 @@
             "path": "system.details.alignment",
             "converter": "alignment"
         },
+        "languages": "system.traits.languages.custom",
         "token": {
             "path": "prototypeToken.sight.range",
             "converter": "sightRange"
@@ -165,6 +166,7 @@
             "name": "Aboleth",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "telepathy 120 ft.",
             "items": {
                 "Amphibious": {
                     "name": "Amphibious",
@@ -431,8 +433,8 @@
                         }
                     },
                     "effects": {
-                        "Clouded": {
-                            "name": "Clouded",
+                        "Concentration Disadvantage": {
+                            "name": "Concentration Disadvantage",
                             "description": "<p>The target has Disadvantage on saving throws to maintain Concentration until the end of its next turn</p>"
                         }
                     }
@@ -732,7 +734,7 @@
                         },
                         "Unconscious": {
                             "name": "Unconscious",
-                            "description": "<p>The target has the &amp;Reference[Unconscious apply=false] condition for the duration (see source item for the length of the duration). </p>"
+                            "description": "<p>The target has the &amp;Reference[Unconscious apply=false] condition for the duration (see source item for the length of the duration). This effect ends for the target if it takes damage or a creature within 5 feet of it takes an action to wake it.</p>"
                         }
                     }
                 },
@@ -875,8 +877,8 @@
                         }
                     },
                     "effects": {
-                        "1/2 Speed": {
-                            "name": "1/2 Speed",
+                        "Failure: 1/2 Speed": {
+                            "name": "Failure: 1/2 Speed",
                             "description": "<p>The target’s Speed is halved until the end of its next turn</p>"
                         }
                     }
@@ -937,7 +939,7 @@
                     "effects": {
                         "Prone": {
                             "name": "Prone",
-                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition.</p>"
+                            "description": "<p>The target is pushed up to 30 feet straight away from the attacking creature and has the &amp;Reference[Prone apply=false] condition.</p>"
                         }
                     }
                 },
@@ -10591,6 +10593,7 @@
             "name": "Archmage",
             "description": "<h1>Mages</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.BRPgUa1VGeHBz5BR caption=false cite=false classes=\"no-embed mm\"]</p><p><em>Token artwork by </em><a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\"><em>Forgotten Adventures</em></a><em>.</em></p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus five other languages",
             "items": {
                 "Wand": {
                     "name": "Wand",
@@ -10982,6 +10985,7 @@
             "name": "Avatar of Death",
             "description": "<p>@Embed[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]{Skull (Deck of Many Things)}</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "All languages known to its summoner",
             "items": {
                 "Incorporeal Movement": {
                     "name": "Incorporeal Movement",
@@ -11019,6 +11023,7 @@
             "name": "Awakened Shrub",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "plus one other language;",
             "items": {
                 "Rake": {
                     "name": "Rake",
@@ -11030,6 +11035,7 @@
             "name": "Awakened Tree",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "plus one other language;",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -13187,7 +13193,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -14062,7 +14068,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -14540,6 +14546,7 @@
             "name": "Blink Dog",
             "description": "<h1>Blink Dog</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.mI5uYW2EOiR5fIG6 caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Good",
+            "languages": "Blink Dog; understands Elvish and Sylvan but can’t speak them",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -14632,9 +14639,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 }
@@ -14954,6 +14961,7 @@
             "name": "Bullywug Bog Sage",
             "description": "<div class=\"gear\"><p><strong>Gear:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagComponentPo]{Component Pouch}</p></div><h1>Bullywugs</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.PMD05f22oIhFXfR1 caption=false cite=false classes=\"no-embed mm\"]</p><h2>Bullywug Bog Sage</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.pkcKu5qmduJzTjMl caption=false cite=false classes=\"no-embed mm\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Bullywug",
             "items": {
                 "Component Pouch": {
                     "name": "Component Pouch",
@@ -15076,6 +15084,7 @@
             "name": "Bullywug Warrior",
             "description": "<h1>Bullywugs</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.PMD05f22oIhFXfR1 caption=false cite=false classes=\"no-embed mm\"]</p><h2>Bullywug Warrior</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.H5vEeQNCOqMvmsSt caption=false cite=false classes=\"no-embed mm\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Bullywug",
             "items": {
                 "Amphibious": {
                     "name": "Amphibious",
@@ -15235,6 +15244,7 @@
             "tokenName": "Otherworldly Steed",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplFindSteed0 caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Telepathy 1 mile (works only with you)",
             "items": {
                 "Life Bond": {
                     "name": "Life Bond",
@@ -15374,6 +15384,7 @@
             "name": "Chimera",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Understands Draconic but can’t speak",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -15467,7 +15478,7 @@
                     "effects": {
                         "Grappled": {
                             "name": "Grappled",
-                            "description": "<p>If the target is a Large or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC [[/check ability=str skill=ath format=long]], see source item for DC).</p>"
+                            "description": "<p>If the target is a Large or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC [[lookup @skills.ath.passive]]).</p>"
                         }
                     }
                 }
@@ -15477,6 +15488,7 @@
             "name": "Clay Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "plus one other language;",
             "items": {
                 "Acid Absorption": {
                     "name": "Acid Absorption",
@@ -15982,9 +15994,9 @@
                         }
                     },
                     "effects": {
-                        "Grappled and Restrained": {
-                            "name": "Grappled and Restrained",
-                            "description": "<p><strong>Escape Tests (see source item for DC)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
+                        "Grappled": {
+                            "name": "Grappled",
+                            "description": "<p>The target has the Grappled condition. Escape Tests (see source item for DC):</p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
                         }
                     }
                 }
@@ -16952,6 +16964,7 @@
             "name": "Doppelganger",
             "description": "<h1>Doppelganger</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.1HjQuidJ5OdJh2Nd caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus three other languages",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -17028,6 +17041,7 @@
             "name": "Draconic Spirit",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplSummonDrag caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "understands the languages you know",
             "items": {
                 "Shared Resistances": {
                     "name": "Shared Resistances",
@@ -17875,9 +17889,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 }
@@ -18099,6 +18113,7 @@
             "tokenName": "Otherworldly Steed",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplFindSteed0 caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Telepathy 1 mile (works only with you)",
             "items": {
                 "Life Bond": {
                     "name": "Life Bond",
@@ -18125,6 +18140,7 @@
             "tokenName": "Otherworldly Steed",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplFindSteed0 caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Telepathy 1 mile (works only with you)",
             "items": {
                 "Life Bond": {
                     "name": "Life Bond",
@@ -18264,6 +18280,7 @@
             "name": "Flesh Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "plus one other language;",
             "items": {
                 "Aversion to Fire": {
                     "name": "Aversion to Fire",
@@ -18506,9 +18523,9 @@
                         }
                     },
                     "effects": {
-                        "Grappled, Blinded & Restrained": {
-                            "name": "Grappled, Blinded & Restrained",
-                            "description": "<p>Until the grapple ends, the target has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, and it takes [[/damage average 3d6 type=lightning]] damage at the start of each of its turns.</p>"
+                        "Total Cover, Suffocating & Restrained": {
+                            "name": "Total Cover, Suffocating & Restrained",
+                            "description": "<p>An engulfed target is &amp;Reference[suffocating], can’t cast spells with a Verbal component, has the &amp;Reference[Restrained apply=false] condition, and takes [[/damage average 3d6 type=acid]] damage at the start of each of the user's turns.</p>"
                         }
                     }
                 }
@@ -18559,6 +18576,7 @@
             "name": "Ghost",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Ethereal Sight": {
                     "name": "Ethereal Sight",
@@ -18765,9 +18783,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 }
@@ -18805,9 +18823,9 @@
                         }
                     },
                     "effects": {
-                        "Grappled and Restrained": {
-                            "name": "Grappled and Restrained",
-                            "description": "<p><strong>Escape Tests (see source item for DC)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
+                        "Grappled": {
+                            "name": "Grappled",
+                            "description": "<p>The target has the &amp;Reference[Grappled apply=false] condition (escape DC [[/check ability=str skill=ath format=long]], see source item for DC).</p><p><strong>Escape Tests (see source item for DC)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
                         }
                     }
                 }
@@ -19062,6 +19080,7 @@
             "name": "Giant Insect",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplGiantInsec caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Spider Climb": {
                     "name": "Spider Climb",
@@ -19142,9 +19161,9 @@
                         }
                     },
                     "effects": {
-                        "Grappled": {
-                            "name": "Grappled",
-                            "description": "<p>If the target is a Medium or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC [[/check ability=str skill=ath format=long]], see source item for DC).</p>"
+                        "Grappled & Restrained": {
+                            "name": "Grappled & Restrained",
+                            "description": "<p>The target has the &amp;Reference[Grappled apply=false] condition (escape DC [[/check ability=str skill=ath format=long]], see source item for DC).While Grappled, the target has the &amp;Reference[Restrained apply=false] condition.</p>"
                         }
                     }
                 },
@@ -19954,9 +19973,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 },
@@ -20671,6 +20690,7 @@
             "name": "Hell Hound",
             "description": "<h1>Hell Hound</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.sTelJLU6cHPQ8gzx caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Understands Infernal but can’t speak",
             "items": {
                 "Pack Tactics": {
                     "name": "Pack Tactics",
@@ -20911,6 +20931,7 @@
             "name": "Homunculus",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "plus one other language;",
             "items": {
                 "Telepathic Bond": {
                     "name": "Telepathic Bond",
@@ -20991,6 +21012,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplAnimateObj caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -21458,6 +21480,7 @@
             "name": "Iron Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "plus two other languages;",
             "items": {
                 "Fire Absorption": {
                     "name": "Fire Absorption",
@@ -21534,6 +21557,7 @@
             "name": "Knight",
             "description": "<h1>Knights</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.G5uYpVQgKpPIkFQY caption=false cite=false classes=\"no-embed mm\"]</p><h2>Knight</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.8ypc00V48Je5p3JY caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Greatsword": {
                     "name": "Greatsword",
@@ -21594,6 +21618,7 @@
             "name": "Kraken",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Understands Abyssal, Celestial, Infernal, and Primordial but can’t speak",
             "items": {
                 "Amphibious": {
                     "name": "Amphibious",
@@ -21632,9 +21657,9 @@
                         }
                     },
                     "effects": {
-                        "Grappled": {
-                            "name": "Grappled",
-                            "description": "<p><strong>Escape Tests (see origin item for DC)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
+                        "Grappled & Restrained": {
+                            "name": "Grappled & Restrained",
+                            "description": "<p><span style=\"font-family:'Roboto Condensed', sans-serif\">The target has the </span>&amp;Reference[Grappled apply=false] <span style=\"font-family:'Roboto Condensed', sans-serif\">condition </span>(escape DC [[/check ability=str skill=ath format=long]], see source item for DC)<span style=\"font-family:'Roboto Condensed', sans-serif\"> from one of ten tentacles, and it has the &amp;Reference[Restrained apply=false] condition until the grapple ends.</span></p><p><strong>Escape Tests (see origin item for DC)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
                         }
                     }
                 },
@@ -21691,9 +21716,9 @@
                         }
                     },
                     "effects": {
-                        "Blinded, Restrained, and Total Cover": {
-                            "name": "Blinded, Restrained, and Total Cover",
-                            "description": "<p>While swallowed, a creature has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, has &amp;Reference[Total Cover apply=false] against attacks.</p>"
+                        "Restrained & Total Cover": {
+                            "name": "Restrained & Total Cover",
+                            "description": "<p>While swallowed, a creature has the &amp;Reference[Restrained apply=false] condition, has &amp;Reference[Total Cover apply=false] against attacks.</p>"
                         },
                         "Prone": {
                             "name": "Prone",
@@ -24394,6 +24419,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplAnimateObj caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -24405,6 +24431,7 @@
             "name": "Lemure",
             "description": "<h1>Lemures</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.StGSoy9GntE0mCiY caption=false cite=false classes=\"no-embed mm\"]</p><h2>Lemure</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.HJOkVF1j68fs3m7Y caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Understands Infernal but can’t speak",
             "items": {
                 "Hellish Restoration": {
                     "name": "Hellish Restoration",
@@ -24880,7 +24907,7 @@
                     "effects": {
                         "Frightened": {
                             "name": "Frightened",
-                            "description": "<p>The target has the &amp;Reference[Frightened apply=false] condition for 1 minute.</p>"
+                            "description": "<p>The target has the &amp;Reference[Frightened apply=false] condition until the start of the attacking creature’s next turn.</p>"
                         },
                         "Paralyzed": {
                             "name": "Paralyzed",
@@ -24917,6 +24944,7 @@
             "name": "Mage",
             "description": "<h1>Mages</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.BRPgUa1VGeHBz5BR caption=false cite=false classes=\"no-embed mm\"]</p><h2>Mage</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.G2fA16d9pkedAKnr caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus three other languages",
             "items": {
                 "Wand": {
                     "name": "Wand",
@@ -25222,9 +25250,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 },
@@ -25360,6 +25388,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplAnimateObj caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -25371,6 +25400,7 @@
             "name": "Medusa",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Common plus one other language",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -27514,9 +27544,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 }
@@ -27526,6 +27556,7 @@
             "name": "Minotaur Skeleton",
             "description": "<h1>Skeletons</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.w1RMyPzpjolhQMVX caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Understands Abyssal but can’t speak",
             "items": {
                 "Gore": {
                     "name": "Gore",
@@ -27541,9 +27572,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 },
@@ -29518,7 +29549,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -30512,7 +30543,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -31004,6 +31035,7 @@
             "name": "Mummy",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Common plus two other languages",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -31040,9 +31072,9 @@
                         }
                     },
                     "effects": {
-                        "Paralyzed": {
-                            "name": "Paralyzed",
-                            "description": "<p>The target has the &amp;Reference[<span style=\"font-family:'Roboto Condensed', sans-serif\">Paralyzed</span> apply=false] condition until the attacking creature's next turn.</p>"
+                        "Frightened": {
+                            "name": "Frightened",
+                            "description": "<p>The target has the &amp;Reference[Frightened apply=false] condition until the end of the attacking creature's next turn.</p>"
                         }
                     }
                 }
@@ -31052,6 +31084,7 @@
             "name": "Mummy Lord",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Common plus three other languages",
             "items": {
                 "Legendary Resistance": {
                     "name": "Legendary Resistance",
@@ -31605,6 +31638,7 @@
             "name": "Nightmare",
             "description": "<h1>Nightmare</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.TEIsR6Zs2MO6qtpO caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Understands Abyssal, Common, and Infernal but can’t speak",
             "items": {
                 "Confer Fire Resistance": {
                     "name": "Confer Fire Resistance",
@@ -31639,6 +31673,7 @@
             "name": "Noble",
             "description": "<h1>Nobles</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.TVskfAu471arcBTq caption=false cite=false classes=\"no-embed mm\"]</p><h2>Noble</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.mZUN05Y3B77gCkk6 caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus two other languages",
             "items": {
                 "Rapier": {
                     "name": "Rapier",
@@ -31791,6 +31826,7 @@
             "name": "Ogre Zombie",
             "description": "<h1>Zombies</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.2xCqDBEM46bLXD4q caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><h2>Ogre Zombie</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.0T8giAslc7JILSGC caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Understands Common and Giant but can’t speak",
             "items": {
                 "Undead Fortitude": {
                     "name": "Undead Fortitude",
@@ -34729,6 +34765,7 @@
             "tokenName": "Giant Insect",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplGiantInsec caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Spider Climb": {
                     "name": "Spider Climb",
@@ -34769,6 +34806,7 @@
             "tokenName": "Giant Insect",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplGiantInsec caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Spider Climb": {
                     "name": "Spider Climb",
@@ -34804,6 +34842,7 @@
             "tokenName": "Giant Insect",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplGiantInsec caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Spider Climb": {
                     "name": "Spider Climb",
@@ -34853,6 +34892,7 @@
             "name": "Pirate",
             "description": "<h1>Pirates</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.quXy2WM17LbbHjxu caption=false cite=false classes=\"no-embed mm\"]</p><h2>Pirate</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.0wZfG9paOUWsIK3C caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Dagger": {
                     "name": "Dagger",
@@ -34892,6 +34932,7 @@
             "name": "Pirate Captain",
             "description": "<h1>Pirates</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.quXy2WM17LbbHjxu caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><h2>Pirate Captain</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.OI716HLJMqdzlKdZ caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Rapier": {
                     "name": "Rapier",
@@ -35382,6 +35423,7 @@
             "name": "Priest",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Mace": {
                     "name": "Mace",
@@ -35605,6 +35647,7 @@
             "name": "Pseudodragon",
             "description": "<h1>Pseudodragon</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.NhqYPD69TqlVJpKV caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Good",
+            "languages": "Understands Common and Draconic but can’t speak",
             "items": {
                 "Magic Resistance": {
                     "name": "Magic Resistance",
@@ -35724,7 +35767,7 @@
                     "effects": {
                         "Blinded, Restrained, and Total Cover": {
                             "name": "Blinded, Restrained, and Total Cover",
-                            "description": "<p>While swallowed, a creature has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, has &amp;Reference[Total Cover apply=false] against attacks.</p>"
+                            "description": "<p>While swallowed, a creature has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, has Total Cover against attacks.</p>"
                         },
                         "Prone": {
                             "name": "Prone",
@@ -40507,9 +40550,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 }
@@ -43376,6 +43419,7 @@
             "name": "Sahuagin Warrior",
             "description": "<h1>Sahuagin</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.6GoEsoHTiVUdeAKu caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><h2>Sahuagin Warrior</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.e7E1JhVR2AaUl70T caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Sahuagin",
             "items": {
                 "Blood Frenzy": {
                     "name": "Blood Frenzy",
@@ -43503,6 +43547,7 @@
             "name": "Scout",
             "description": "<h1>Scouts</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.Ia0dhEMIJJ7PVLVn caption=false cite=false classes=\"no-embed mm\"]</p><h2>Scout</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.AXb6rgRnpN7qGWWX caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Shortsword": {
                     "name": "Shortsword",
@@ -47576,6 +47621,7 @@
             "name": "Skeleton",
             "description": "<h1>Skeletons</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.w1RMyPzpjolhQMVX caption=false cite=false classes=\"no-embed mm\"]</p><h2>Skeleton</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.pm1ZyudVsOl0ve5C caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Understands Common plus one other language but can’t speak",
             "items": {
                 "Shortsword": {
                     "name": "Shortsword",
@@ -47607,6 +47653,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplAnimateObj caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -47851,6 +47898,7 @@
             "name": "Specter",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Understands Common plus one other language but can’t speak",
             "items": {
                 "Incorporeal Movement": {
                     "name": "Incorporeal Movement",
@@ -48577,6 +48625,7 @@
             "name": "Spy",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Shortsword": {
                     "name": "Shortsword",
@@ -48714,6 +48763,7 @@
             "name": "Stone Golem",
             "description": "<h1>Stone Golem</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.XW2WF8vjTcmnKF17 caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "plus two other languages;",
             "items": {
                 "Immutable Form": {
                     "name": "Immutable Form",
@@ -49318,6 +49368,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells24.Item.phbsplAnimateObj caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -49352,6 +49403,7 @@
             "name": "Tough Boss",
             "description": "<h1>Toughs</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.UqOqk409VNapbgEM caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><h2>Tough Boss</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.T47eTnRd4tadGFU9 caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Warhammer": {
                     "name": "Warhammer",
@@ -49452,9 +49504,9 @@
                         }
                     },
                     "effects": {
-                        "Cursed": {
-                            "name": "Cursed",
-                            "description": "<p>The target is &amp;Reference[cursed apply=false] if they fail their saving throw.</p>"
+                        "Prone": {
+                            "name": "Prone",
+                            "description": "<p>The target has the &amp;Reference[Prone apply=false] condition if the attacking creature used its moving attack feature.</p>"
                         }
                     }
                 }
@@ -49852,6 +49904,7 @@
             "name": "Vampire",
             "description": "<h1>Vampires</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.y4ooBM6PNZfWH3Tv caption=false cite=false classes=\"no-embed mm\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Common plus two other languages",
             "items": {
                 "Legendary Resistance": {
                     "name": "Legendary Resistance",
@@ -50012,6 +50065,7 @@
             "name": "Vampire Familiar",
             "description": "<h1>Vampires</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.y4ooBM6PNZfWH3Tv caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><h2>Vampire Familiar</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.iWbAQD1GN6bn7JeU caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Common plus one other language",
             "items": {
                 "Vampiric Connection": {
                     "name": "Vampiric Connection",
@@ -50051,6 +50105,7 @@
             "name": "Vampire Spawn",
             "description": "<h1>Vampires</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.y4ooBM6PNZfWH3Tv caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Common plus one other language",
             "items": {
                 "Spider Climb": {
                     "name": "Spider Climb",
@@ -50302,6 +50357,7 @@
             "name": "Warrior Veteran",
             "description": "<h1>Warriors</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.3Il3CvacAVpf6Rch caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Common plus one other language",
             "items": {
                 "Greatsword": {
                     "name": "Greatsword",
@@ -50420,6 +50476,7 @@
             "name": "Werebear",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Good",
+            "languages": "can’t speak in bear form",
             "items": {
                 "Handaxe (Humanoid or Hybrid Form Only)": {
                     "name": "Handaxe (Humanoid or Hybrid Form Only)",
@@ -50492,6 +50549,7 @@
             "name": "Wereboar",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Can’t speak in boar form",
             "items": {
                 "Javelin (Humanoid or Hybrid Form Only)": {
                     "name": "Javelin (Humanoid or Hybrid Form Only)",
@@ -50568,6 +50626,7 @@
             "name": "Wererat",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Can't speak in rat form",
             "items": {
                 "Hand Crossbow (Humanoid or Hybrid Form Only)": {
                     "name": "Hand Crossbow (Humanoid or Hybrid Form Only)",
@@ -50619,6 +50678,7 @@
             "name": "Weretiger",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "can’t speak in tiger form",
             "items": {
                 "Longbow (Humanoid or Hybrid Form Only)": {
                     "name": "Longbow (Humanoid or Hybrid Form Only)",
@@ -50679,6 +50739,7 @@
             "name": "Werewolf",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "can’t speak in wolf form",
             "items": {
                 "Longbow": {
                     "name": "Longbow",
@@ -50773,6 +50834,7 @@
             "name": "Wight",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Common plus one other language",
             "items": {
                 "Studded Leather Armor": {
                     "name": "Studded Leather Armor"
@@ -50817,6 +50879,7 @@
             "name": "Will-o'-Wisp",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Common plus one other language",
             "items": {
                 "Ephemeral": {
                     "name": "Ephemeral",
@@ -50929,6 +50992,7 @@
             "name": "Worg",
             "description": "<h1>Worgs</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.9wPwyBWpNGzAL7yb caption=false cite=false classes=\"no-embed mm\"]</p><h2>Worg</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.KQj16GboSsgX6Jhe caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Worg",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -50940,6 +51004,7 @@
             "name": "Wraith",
             "description": "<h1>Wraith</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.MjPLUclFHalyuLor caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Common plus two other languages",
             "items": {
                 "Incorporeal Movement": {
                     "name": "Incorporeal Movement",
@@ -52311,7 +52376,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -52858,7 +52923,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -53677,7 +53742,7 @@
                     "effects": {
                         "Slowed": {
                             "name": "Slowed",
-                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
+                            "description": "<p>An affected target’s Speed is halved, it takes a −2 penalty to AC and Dexterity saving throws, and it can’t take Reactions. On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action. If it casts a spell with a Somatic component, there is a [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percent} chance the spell fails as a result of the target making the spell’s gestures too slowly.</p><p>An affected target repeats the [[/save ability=wis]] save at the end of each of its turns, ending the spell on itself on a success.</p>"
                         }
                     }
                 },
@@ -54410,6 +54475,7 @@
             "name": "Zombie",
             "description": "<h1>Zombies</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.2xCqDBEM46bLXD4q caption=false cite=false classes=\"no-embed mm\"]</p><h2>Zombie</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.WuSY8kEg0E7DusN5 caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Understands Common plus one other language but can’t speak",
             "items": {
                 "Undead Fortitude": {
                     "name": "Undead Fortitude",

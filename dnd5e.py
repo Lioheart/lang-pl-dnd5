@@ -19,6 +19,8 @@ from urllib.request import urlretrieve
 import plyvel
 import requests
 
+ACTOR_LANGUAGES_PATH = "system.traits.languages.custom"
+
 CAPTION_ACTOR_MAPPING = {
     "tokenName": {
         "path": "prototypeToken.name",
@@ -56,6 +58,7 @@ CAPTION_ACTOR_MAPPING = {
         "path": "system.details.alignment",
         "converter": "alignment"
     },
+    "languages": ACTOR_LANGUAGES_PATH,
 }
 
 
@@ -782,6 +785,9 @@ def populate_prototype_fields(
     if alignment:
         entry["alignment"] = alignment
 
+    transifex_dict["mapping"]["languages"] = ACTOR_LANGUAGES_PATH
+    add_nested_string(entry, "languages", new_data, ACTOR_LANGUAGES_PATH)
+
     for field_name in ["ancestry", "background", "biography", "archetype", "taxonomy"]:
         source_value = details.get(field_name)
 
@@ -873,6 +879,7 @@ def ensure_caption_actor_mapping(transifex_dict: dict) -> None:
                 "path": "system.details.alignment",
                 "converter": "alignment"
             },
+            "languages": ACTOR_LANGUAGES_PATH,
         }
     }
 
@@ -887,6 +894,7 @@ def populate_caption_actor(
         actor_entry["name"] = actor_name
 
     ensure_caption_actor_mapping(transifex_dict)
+    add_nested_string(actor_entry, "languages", actor_data, ACTOR_LANGUAGES_PATH)
 
     prototype = actor_data.get("prototypeToken", {})
     token_name = prototype.get("name")
@@ -1941,6 +1949,7 @@ def actor_mapping_for_pack(pack_name: str) -> dict:
             "path": "system.details.alignment",
             "converter": "alignment"
         },
+        "languages": ACTOR_LANGUAGES_PATH,
         "token": {
             "path": "prototypeToken.sight.range",
             "converter": "sightRange"
@@ -1965,6 +1974,7 @@ def actor_mapping_for_pack(pack_name: str) -> dict:
     if pack_name == "actors24":
         return {
             "alignment": base["alignment"],
+            "languages": base["languages"],
             "token": base["token"],
             "movement": base["movement"],
             "senses": base["senses"],
@@ -2344,6 +2354,8 @@ def populate_dnd5e_actor(
     alignment = extract_alignment(actor)
     if alignment:
         entry["alignment"] = alignment
+
+    add_nested_string(entry, "languages", actor, ACTOR_LANGUAGES_PATH)
 
     items = resolve_actor_item_records(
         actor,
@@ -3047,12 +3059,13 @@ def process_files(folders: str, version: str, keys_by_file: dict[str, list[bytes
                 entry["name"] = name
 
                 # Rekordy przygód / playtestów
-                if 'caption' in keys:
+                is_adventure = "caption" in new_data or isinstance(new_data.get("actors"), list)
+                if is_adventure:
                     populate_caption_entry(entry, new_data, id_index, transifex_dict)
 
                 # zwykłe opisy
                 if 'prototypeToken' not in keys and pack_name not in ['weapon']:
-                    if 'caption' not in keys:
+                    if not is_adventure:
                         flag.append('description')
 
                     description = extract_description_value(new_data)
@@ -3098,7 +3111,7 @@ def process_files(folders: str, version: str, keys_by_file: dict[str, list[bytes
                             default_item_mapping()["advancement"]
                         )
 
-                if 'description' in flag and 'caption' not in keys:
+                if 'description' in flag and not is_adventure:
                     has_structured_description = any(
                         isinstance(item, dict)
                         and (

@@ -720,8 +720,8 @@
             "name": "Belt of Giant Strength (cloud)",
             "description": "<div><p><em>See: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>While wearing this belt, your Strength changes to 27. The type of giant determines the score. The item has no effect on you if your Strength without the belt is equal to or greater than 27.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
-                    "name": "Stone Giant Strength"
+                "Cloud Giant Strength": {
+                    "name": "Cloud Giant Strength"
                 }
             }
         },
@@ -729,8 +729,8 @@
             "name": "Belt of Giant Strength (fire)",
             "description": "<div><p><em>See: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>While wearing this belt, your Strength changes to 25. The type of giant determines the score. The item has no effect on you if your Strength without the belt is equal to or greater than 25.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
-                    "name": "Stone Giant Strength"
+                "Fire Giant Strength": {
+                    "name": "Fire Giant Strength"
                 }
             }
         },
@@ -738,8 +738,8 @@
             "name": "Belt of Giant Strength (frost)",
             "description": "<div><p><em>See: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>While wearing this belt, your Strength changes to 23. The type of giant determines the score. The item has no effect on you if your Strength without the belt is equal to or greater than 23.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
-                    "name": "Stone Giant Strength"
+                "Frost Giant Strength": {
+                    "name": "Frost Giant Strength"
                 }
             }
         },
@@ -765,8 +765,8 @@
             "name": "Belt of Giant Strength (storm)",
             "description": "<div><p><em>See: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>While wearing this belt, your Strength changes to 29. The type of giant determines the score. The item has no effect on you if your Strength without the belt is equal to or greater than 29.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
-                    "name": "Stone Giant Strength"
+                "Storm Giant Strength": {
+                    "name": "Storm Giant Strength"
                 }
             }
         },

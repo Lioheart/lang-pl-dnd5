@@ -5,6 +5,7 @@
             "path": "system.details.alignment",
             "converter": "alignment"
         },
+        "languages": "system.traits.languages.custom",
         "token": {
             "path": "prototypeToken.sight.range",
             "converter": "sightRange"

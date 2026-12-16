@@ -5,6 +5,7 @@
             "path": "system.details.alignment",
             "converter": "alignment"
         },
+        "languages": "system.traits.languages.custom",
         "token": {
             "path": "prototypeToken.sight.range",
             "converter": "sightRange"
@@ -257,6 +258,7 @@
             "name": "Acolyte",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any",
+            "languages": "Any one language (usually common)",
             "items": {
                 "Spellcasting": {
                     "name": "Spellcasting",
@@ -2613,6 +2615,7 @@
             "name": "Androsphinx",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Neutral",
+            "languages": "Sphinx",
             "items": {
                 "Inscrutable": {
                     "name": "Inscrutable",
@@ -2927,6 +2930,7 @@
         "Archmage": {
             "name": "Archmage",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
+            "languages": "(Any 6 Languages)",
             "items": {
                 "Spellcasting": {
                     "name": "Spellcasting",
@@ -3120,6 +3124,7 @@
             "name": "Assassin",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any non-good",
+            "languages": "any two languages",
             "items": {
                 "Studded Leather Armor": {
                     "name": "Studded Leather Armor",
@@ -3182,6 +3187,7 @@
             "name": "Avatar of Death",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "All languages known to its summoner",
             "items": {
                 "Turn Immunity": {
                     "name": "Turn Immunity",
@@ -3221,6 +3227,7 @@
             "name": "Awakened Shrub",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "one language known by its creator",
             "items": {
                 "Rake": {
                     "name": "Rake",
@@ -3237,6 +3244,7 @@
             "name": "Awakened Tree",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "one language known by its creator",
             "items": {
                 "False Appearance": {
                     "name": "False Appearance",
@@ -3404,6 +3412,7 @@
             "name": "Bandit",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Non-Lawful",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Scimitar": {
                     "name": "Scimitar",
@@ -3425,6 +3434,7 @@
             "name": "Bandit Captain",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Non-Lawful Alignment",
+            "languages": "any two languages",
             "items": {
                 "Studded Leather Armor": {
                     "name": "Studded Leather Armor",
@@ -3705,6 +3715,7 @@
             "name": "Berserker",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Chaotic",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Hide Armor": {
                     "name": "Hide Armor",
@@ -3725,7 +3736,7 @@
                         },
                         "mc0qfRRq1rZXrJbi": {
                             "name": "Reckless",
-                            "description": "<p>You have advantage on all melee weapon attack rolls during your turn, but attack rolls against you have advantage until the start of your next turn.</p>"
+                            "description": "<p>You have advantag eon all melee weapon attack rolls during your turn, but attack rolls against you have advantage until the start of your next turn.</p>"
                         }
                     }
                 },
@@ -3848,13 +3859,13 @@
                         }
                     },
                     "effects": {
-                        "Split Medium Jellies": {
-                            "name": "Split Medium Jellies",
-                            "description": "<p>You have been created by a Large @UUID[Compendium.dnd5e.monsters.Actor.xBhG7Dos3tkg9jWz]{Ochre Jelly} splitting into two.</p>"
+                        "Split Medium Puddings": {
+                            "name": "Split Medium Puddings",
+                            "description": "<p>You have been created by a Large @UUID[Compendium.dnd5e.monsters.Actor.NwQpeeaMxAC3fRft]{Black Pudding} splitting into two.</p>"
                         },
-                        "Split Small Jellies": {
-                            "name": "Split Small Jellies",
-                            "description": "<p>You have been created by a Medium @UUID[Compendium.dnd5e.monsters.Actor.xBhG7Dos3tkg9jWz]{Ochre Jelly} splitting into two.</p>"
+                        "Split Small Puddings": {
+                            "name": "Split Small Puddings",
+                            "description": "<p>You have been created by a Medium @UUID[Compendium.dnd5e.monsters.Actor.NwQpeeaMxAC3fRft]{Black Pudding} splitting into two.</p>"
                         }
                     }
                 }
@@ -3864,6 +3875,7 @@
             "name": "Blink Dog",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Good",
+            "languages": "Blink Dog;understands Sylvan but can't speak it",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -4038,7 +4050,7 @@
                     "effects": {
                         "Sleep Breath": {
                             "name": "Sleep Breath",
-                            "description": "<p>You are &amp;reference[unconcious apply=false] for 10 minutes. This effect ends for you when you take damage or when someone uses and action to wake you.</p>"
+                            "description": "<p>You are &amp;reference[unconcious apply=false] for 1 minute. This effect ends for you when you take damage or when someone uses and action to wake you.</p>"
                         }
                     }
                 }
@@ -4308,6 +4320,7 @@
             "name": "Chimera",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Understands Draconic but can't speak",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -4345,6 +4358,7 @@
             "name": "Chuul",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Understands Deep Speech but can't speak",
             "items": {
                 "Pincer": {
                     "name": "Pincer",
@@ -4392,6 +4406,7 @@
             "name": "Clay Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages of its creator but can't speak",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -4676,6 +4691,7 @@
             "name": "Commoner",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Club": {
                     "name": "Club",
@@ -4928,6 +4944,7 @@
             "name": "Cult Fanatic",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Non-Good",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Leather Armor": {
                     "name": "Leather Armor",
@@ -5012,6 +5029,7 @@
             "name": "Cultist",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Non-Good Alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Leather Armor": {
                     "name": "Leather Armor",
@@ -5550,6 +5568,7 @@
             "name": "Dretch",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Telepathy 60 ft. (works only with creatures that understand Abyssal)",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -5730,6 +5749,7 @@
             "name": "Druid",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "any alignment",
+            "languages": "any two languages",
             "items": {
                 "Spellcasting": {
                     "name": "Spellcasting",
@@ -6345,9 +6365,9 @@
                         }
                     },
                     "effects": {
-                        "Restrained by Webbing": {
-                            "name": "Restrained by Webbing",
-                            "description": "<p>You are &amp;reference[restrained apply=false] by webbing. As an action, you can make a [[/check 12 str]] check, bursting the webbing on a success.</p><p>The webbing can also be attacked and destroyed (AC 10; HP 5; vulnerabiltiy to fire damage; immunity to bludgeoning, poison, and psychic damage).</p>"
+                        "Restrained by Ettercap Webbing": {
+                            "name": "Restrained by Ettercap Webbing",
+                            "description": "<p>You are &amp;reference[restrained apply=false] by webbing. As an action, you can make a [[/check 11 str]] check, bursting the webbing on a success.</p><p>The webbing can also be attacked and destroyed (AC 10; HP 5; vulnerabiltiy to fire damage; immunity to bludgeoning damage).</p>"
                         }
                     }
                 }
@@ -6521,6 +6541,7 @@
             "name": "Flesh Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "understands the languages of its creator but can't speak",
             "items": {
                 "Aversion of Fire": {
                     "name": "Aversion of Fire",
@@ -6828,6 +6849,7 @@
             "name": "Ghost",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any languages it knew in life",
             "items": {
                 "Ethereal Sight": {
                     "name": "Ethereal Sight",
@@ -7155,6 +7177,7 @@
             "name": "Giant Eagle",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Good",
+            "languages": "Giant Eagle; Common and Auran (understands but cannot speak)",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -7180,6 +7203,7 @@
             "name": "Giant Elk",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Giant Elk; Understands Common, Elvish, and Sylvan but can't speak them",
             "items": {
                 "Charge": {
                     "name": "Charge",
@@ -7389,6 +7413,7 @@
             "name": "Giant Owl",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Giant Owl; Understands Common, Elvish, and Sylvan but can't speak them",
             "items": {
                 "Talons": {
                     "name": "Talons",
@@ -7633,7 +7658,7 @@
                     "effects": {
                         "Grappled by Bite": {
                             "name": "Grappled by Bite",
-                            "description": "<p>You are &amp;reference[grappled apply=false] (escape DC 11). While grappled in this way, you are also &amp;reference[restrained apply=false].</p>"
+                            "description": "<p>You are &amp;reference[grappled apply=false] (escape DC 13). While grappled in this way, you are also &amp;reference[restrained apply=false].</p>"
                         }
                     }
                 },
@@ -7656,7 +7681,7 @@
                     "effects": {
                         "Swallowed": {
                             "name": "Swallowed",
-                            "description": "<p>You have been swallowed by the giant toad. You are &amp;reference[blinded apply=false], &amp;reference[restrained apply=false], and have &amp;reference[total cover] against attacks and other effects outsdie the giant toad.</p><p>You also take [[/damage average 2d6 acid]] damage at the start of each of the giant toad's turns.</p>"
+                            "description": "<p>You have been swallowed by the giant toad. You are &amp;reference[blinded apply=false], &amp;reference[restrained apply=false], and have &amp;reference[total cover] against attacks and other effects outsdie the giant toad.</p><p>You also take [[/damage average 3d6 acid]] damage at the start of each of the giant toad's turns.</p>"
                         }
                     }
                 },
@@ -7674,6 +7699,7 @@
             "name": "Giant Vulture",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Understands Common but can't speak",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -7936,6 +7962,7 @@
             "name": "Gladiator",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Studded Leather Armor": {
                     "name": "Studded Leather Armor",
@@ -8414,6 +8441,7 @@
             "name": "Guard",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Chain Shirt": {
                     "name": "Chain Shirt",
@@ -8611,6 +8639,7 @@
             "name": "Gynosphinx",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Neutral",
+            "languages": "Sphinx",
             "items": {
                 "Spellcasting": {
                     "name": "Spellcasting",
@@ -8855,6 +8884,7 @@
             "name": "Hell Hound",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "understands Infernal but can't speak it",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -9013,6 +9043,7 @@
             "name": "Homunculus",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Understands the languages of its creator but cannot speak",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -9100,6 +9131,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells.Item.ATo0Eb63TDtnu6iA caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -9388,6 +9420,7 @@
             "name": "Invisible Stalker",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "understands Common but doesn't speak it",
             "items": {
                 "Faultless Tracker": {
                     "name": "Faultless Tracker",
@@ -9419,6 +9452,7 @@
             "name": "Iron Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "understands the languages of its creator but can't speak",
             "items": {
                 "Fire Absorption": {
                     "name": "Fire Absorption",
@@ -9524,6 +9558,7 @@
             "name": "Knight",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Plate Armor": {
                     "name": "Plate Armor",
@@ -9605,6 +9640,7 @@
             "name": "Kraken",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "understands Abyssal, Celestial, Infernal, and Primordial but can't speak",
             "items": {
                 "Freedom of Movement": {
                     "name": "Freedom of Movement",
@@ -9820,6 +9856,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells.Item.ATo0Eb63TDtnu6iA caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -9831,6 +9868,7 @@
             "name": "Lemure",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Cannot Speak",
             "items": {
                 "Hellish Rejuvenation": {
                     "name": "Hellish Rejuvenation",
@@ -9852,6 +9890,7 @@
             "name": "Lich",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Evil Alignment",
+            "languages": "5 other languages",
             "items": {
                 "Cantrip": {
                     "name": "Cantrip",
@@ -10233,6 +10272,7 @@
             "name": "Mage",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any four languages",
             "items": {
                 "Spellcasting": {
                     "name": "Spellcasting",
@@ -10536,6 +10576,7 @@
             "name": "Marilith",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Telepathy 120 ft.",
             "items": {
                 "Reactive": {
                     "name": "Reactive",
@@ -10615,6 +10656,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells.Item.ATo0Eb63TDtnu6iA caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -10823,6 +10865,7 @@
             "name": "Minotaur Skeleton",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "understands but can't speak",
             "items": {
                 "Charge": {
                     "name": "Charge",
@@ -10873,6 +10916,7 @@
             "name": "Mummy",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "the languages it knew in life",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -10925,6 +10969,7 @@
             "name": "Mummy Lord",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "the languages it knew in life",
             "items": {
                 "Blinding Dust": {
                     "name": "Blinding Dust",
@@ -11163,6 +11208,7 @@
             "name": "Nalfeshnee",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Telepathy 120 ft.",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -11294,6 +11340,7 @@
             "name": "Nightmare",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "understands Abyssal, Common, and Infernal but can't speak",
             "items": {
                 "Confer Fire Resistance": {
                     "name": "Confer Fire Resistance",
@@ -11336,6 +11383,7 @@
             "name": "Noble",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any two languages",
             "items": {
                 "Breastplate": {
                     "name": "Breastplate",
@@ -11419,7 +11467,7 @@
                     "effects": {
                         "Grappled by Tentacles": {
                             "name": "Grappled by Tentacles",
-                            "description": "<p>You are &amp;reference[grappled apply=false] (escape DC 16).</p>"
+                            "description": "<p>You are &amp;reference[grappled apply=false] (escape DC 10).</p>"
                         }
                     }
                 },
@@ -11477,6 +11525,7 @@
             "name": "Ogre Zombie",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "understands Common and Giant but can't speak",
             "items": {
                 "Morningstar": {
                     "name": "Morningstar",
@@ -11631,6 +11680,7 @@
             "name": "Otyugh",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "Otyugh",
             "items": {
                 "Limited Telepathy": {
                     "name": "Limited Telepathy",
@@ -11772,6 +11822,7 @@
             "name": "Pegasus",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Good",
+            "languages": "understands Celestial, Common, Elvish, and Sylvan but can't speak",
             "items": {
                 "Hooves": {
                     "name": "Hooves",
@@ -12121,6 +12172,7 @@
             "name": "Priest",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any two languages",
             "items": {
                 "Spellcasting": {
                     "name": "Spellcasting",
@@ -12229,6 +12281,7 @@
             "name": "Pseudodragon",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Good",
+            "languages": "can't speak",
             "items": {
                 "Keen Senses": {
                     "name": "Keen Senses",
@@ -12350,7 +12403,7 @@
                     "effects": {
                         "Invisibility": {
                             "name": "Invisibility",
-                            "description": "<p>You are &amp;reference[invisible] until you attack or until your concentration ends (as if concentrating on a spell). Any equipment you are wearing or carrying is invisible as well.</p>"
+                            "description": "<p>You are &amp;reference[invisible] until you attack or use @UUID[Compendium.dnd5e.monsters.Actor.bwtkdzavdNHISgp4.Item.1YhP86rTuRIXKFi2]{Scare}, or until your concentration ends (as if concentrating on a spell). Any equipment you are wearing or carrying is invisible as well.</p>"
                         }
                     }
                 },
@@ -12674,7 +12727,7 @@
                     "effects": {
                         "Swallowed": {
                             "name": "Swallowed",
-                            "description": "<p>You have been swallowed by the giant toad. You are &amp;reference[blinded apply=false], &amp;reference[restrained apply=false], and have &amp;reference[total cover] against attacks and other effects outsdie the giant toad.</p><p>You also take [[/damage average 2d6 acid]] damage at the start of each of the giant toad's turns.</p>"
+                            "description": "<p>You have been swallowed by the remorhaz. You are &amp;reference[blinded apply=false], &amp;reference[restrained apply=false], and have &amp;reference[total cover] against attacks and other effects outsdie the remorhaz.</p><p>You also take [[/damage average 6d6 acid]] damage at the start of each of the remorhaz's turns.</p>"
                         }
                     }
                 }
@@ -12955,6 +13008,7 @@
             "name": "Sahuagin",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Sahuagin",
             "items": {
                 "Spear": {
                     "name": "Spear",
@@ -13086,6 +13140,7 @@
             "name": "Scout",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Leather Armor": {
                     "name": "Leather Armor",
@@ -13299,6 +13354,7 @@
             "name": "Shield Guardian",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "understands commands given in any language but can't speak",
             "items": {
                 "Bound": {
                     "name": "Bound",
@@ -13409,6 +13465,7 @@
             "name": "Skeleton",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "Understands all languages it knew in life but can't speak",
             "items": {
                 "Shortbow": {
                     "name": "Shortbow",
@@ -13427,6 +13484,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells.Item.ATo0Eb63TDtnu6iA caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -13597,6 +13655,7 @@
             "name": "Specter",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Understands all languages it knew in life but can't speak",
             "items": {
                 "Incorporeal Movement": {
                     "name": "Incorporeal Movement",
@@ -13871,6 +13930,7 @@
             "name": "Spy",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any two",
             "items": {
                 "Cunning Action": {
                     "name": "Cunning Action",
@@ -14034,6 +14094,7 @@
             "name": "Stone Golem",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "understands the languages of its creator but can't speak",
             "items": {
                 "Multiattack": {
                     "name": "Multiattack",
@@ -14632,7 +14693,7 @@
                     "effects": {
                         "Frightful Presence": {
                             "name": "Frightful Presence",
-                            "description": "<p>You are &amp;reference[frightened apply=false] for 1 minute.</p><p>You can repeat the saving throw at the end of each of your turns, ending the effect on yourself on a success. If your saving throw is successful or the effect ends for you, you are immune to the dragon's Frightful Presence for the next 24 hours.</p>"
+                            "description": "<p>You are &amp;reference[frightened apply=false] for 1 minute.</p><p>You can repeat the saving throw at the end of each of your turns, ending the effect on yourself on a success. If your saving throw is successful or the effect ends for you, you are immune to the tarrasque's Frightful Presence for the next 24 hours.</p>"
                         }
                     }
                 },
@@ -14663,7 +14724,7 @@
                     "effects": {
                         "Swallowed": {
                             "name": "Swallowed",
-                            "description": "<p>You have been swallowed by the behir. You are &amp;reference[blinded apply=false], &amp;reference[restrained apply=false], and have &amp;reference[total cover] against attacks and other effects outsdie the behir.</p><p>You also take [[/damage average 6d6 acid]] damage at the start of each of the behir's turns.</p><p>If the behir takes 30 damage or more on a single turn from you, the behir must succceed on a Constitution saving throw or regurgitate you, causing you to fall &amp;reference[prone] in a space within 10 feet of the behir. If the behir dies, you are no longer restrained by it and can escape from the corpse by using 15 feet of movement, exiting &amp;reference[prone].</p>"
+                            "description": "<p>You have been swallowed by the tarrasque. You are &amp;reference[blinded apply=false], &amp;reference[restrained apply=false], and have &amp;reference[total cover] against attacks and other effects outsdie the tarrasque.</p><p>You also take [[/damage average 16d6 acid]] damage at the start of each of the tarrasque's turns.</p><p>If the tarrasque takes 60 damage or more on a single turn from you, the tarrasque must succceed on a Constitution saving throw or regurgitate you, causing you to fall &amp;reference[prone] in a space within 10 feet of the tarrasque. If the tarrasque dies, you are no longer restrained by it and can escape from the corpse by using 30 feet of movement, exiting &amp;reference[prone].</p>"
                         }
                     }
                 }
@@ -14673,6 +14734,7 @@
             "name": "Thug",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any non-good alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Leather Armor": {
                     "name": "Leather Armor",
@@ -14737,6 +14799,7 @@
             "tokenName": "Animated Object",
             "description": "<p>@Embed[Compendium.dnd5e.spells.Item.ATo0Eb63TDtnu6iA caption=false]</p><p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Unaligned",
+            "languages": "Understands the languages you know",
             "items": {
                 "Slam": {
                     "name": "Slam",
@@ -14793,6 +14856,7 @@
             "name": "Tribal Warrior",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "any alignment",
+            "languages": "any one language",
             "items": {
                 "Hide Armor": {
                     "name": "Hide Armor",
@@ -15065,6 +15129,7 @@
             "name": "Vampire",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "the languages it knew in life",
             "items": {
                 "Shapechanger": {
                     "name": "Shapechanger",
@@ -15245,6 +15310,7 @@
             "name": "Vampire Spawn",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "the languages it knew in life",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -15316,6 +15382,7 @@
             "name": "Veteran",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Any Alignment",
+            "languages": "any one language (usually Common)",
             "items": {
                 "Splint Armor": {
                     "name": "Splint Armor",
@@ -15571,6 +15638,7 @@
             "name": "Werebear",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Good",
+            "languages": "(can't speak in bear form)",
             "items": {
                 "Shapechanger": {
                     "name": "Shapechanger",
@@ -15640,6 +15708,7 @@
             "name": "Wereboar",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "(can't speak in boar form)",
             "items": {
                 "Charge (Boar or Hybrid Form Only)": {
                     "name": "Charge (Boar or Hybrid Form Only)",
@@ -15725,6 +15794,7 @@
             "name": "Wererat",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Lawful Evil",
+            "languages": "(can't speak in rat form)",
             "items": {
                 "Shapechanger": {
                     "name": "Shapechanger",
@@ -15794,6 +15864,7 @@
             "name": "Weretiger",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral",
+            "languages": "(can't speak in tiger form)",
             "items": {
                 "Shapechanger": {
                     "name": "Shapechanger",
@@ -15888,6 +15959,7 @@
             "name": "Werewolf",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "(can't speak in wolf form)",
             "items": {
                 "Bite (Wolf or Hybrid Form Only)": {
                     "name": "Bite (Wolf or Hybrid Form Only)",
@@ -15980,6 +16052,7 @@
             "name": "Wight",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "the languages it knew in life",
             "items": {
                 "Studded Leather Armor": {
                     "name": "Studded Leather Armor",
@@ -16028,6 +16101,7 @@
             "name": "Will-o'-Wisp",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Chaotic Evil",
+            "languages": "Languages it knew in life",
             "items": {
                 "Consume Life": {
                     "name": "Consume Life",
@@ -16141,6 +16215,7 @@
             "name": "Winter Wolf",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Winter Wolf",
             "items": {
                 "Snow Camouflage": {
                     "name": "Snow Camouflage",
@@ -16214,6 +16289,7 @@
             "name": "Worg",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "Worg",
             "items": {
                 "Bite": {
                     "name": "Bite",
@@ -16239,6 +16315,7 @@
             "name": "Wraith",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "the languages it knew in life",
             "items": {
                 "Create Specter": {
                     "name": "Create Specter",
@@ -16463,7 +16540,7 @@
                     "effects": {
                         "Sleep Breath": {
                             "name": "Sleep Breath",
-                            "description": "<p>You are &amp;reference[unconcious apply=false] for 10 minutes. This effect ends for you when you take damage or when someone uses and action to wake you.</p>"
+                            "description": "<p>You are &amp;reference[unconcious apply=false] for 5 minutes. This effect ends for you when you take damage or when someone uses and action to wake you.</p>"
                         }
                     }
                 }
@@ -16770,6 +16847,7 @@
             "name": "Zombie",
             "description": "<p><em>Token artwork by <a href=\"https://www.forgotten-adventures.net/\" target=\"_blank\" rel=\"noopener\">Forgotten Adventures</a>.</em></p>",
             "alignment": "Neutral Evil",
+            "languages": "understands the languages it knew in life but can't speak",
             "items": {
                 "Slam": {
                     "name": "Slam",
