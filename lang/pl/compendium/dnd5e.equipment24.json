@@ -720,7 +720,7 @@
             "name": "Pas siły giganta (chmurowego)",
             "description": "<div><p><em>Zobacz: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>Gdy nosisz ten pas, twoja Siła ma wartość 27. Wartość ta zależy od rodzaju giganta. Pas nie działa na ciebie, jeśli bez niego twoja Siła wynosi 27 lub więcej.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
+                "Cloud Giant Strength": {
                     "name": "Siła giganta chmurowego"
                 }
             }
@@ -729,7 +729,7 @@
             "name": "Pas siły giganta (ogniowego)",
             "description": "<div><p><em>Zobacz: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>Gdy nosisz ten pas, twoja Siła ma wartość 25. Wartość ta zależy od rodzaju giganta. Pas nie działa na ciebie, jeśli bez niego twoja Siła wynosi 25 lub więcej.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
+                "Fire Giant Strength": {
                     "name": "Siła giganta ogniowego"
                 }
             }
@@ -738,7 +738,7 @@
             "name": "Pas siły giganta (lodowego)",
             "description": "<div><p><em>Zobacz: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>Gdy nosisz ten pas, twoja Siła ma wartość 23. Wartość ta zależy od rodzaju giganta. Pas nie działa na ciebie, jeśli bez niego twoja Siła wynosi 23 lub więcej.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
+                "Frost Giant Strength": {
                     "name": "Siła giganta lodowego"
                 }
             }
@@ -765,7 +765,7 @@
             "name": "Pas siły giganta (burzowego)",
             "description": "<div><p><em>Zobacz: @UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</em></p><p>Gdy nosisz ten pas, twoja Siła ma wartość 29. Wartość ta zależy od rodzaju giganta. Pas nie działa na ciebie, jeśli bez niego twoja Siła wynosi 29 lub więcej.</p></div>",
             "effects": {
-                "Stone Giant Strength": {
+                "Storm Giant Strength": {
                     "name": "Siła giganta burzowego"
                 }
             }
