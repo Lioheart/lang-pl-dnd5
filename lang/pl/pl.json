@@ -15,8 +15,8 @@
     "factionPl": "Frakcje",
     "group": "Grupa",
     "groupPl": "Grupy",
-    "npc": "Postać NPC",
-    "npcPl": "Postacie NPC",
+    "npc": "Bohater niezależny",
+    "npcPl": "Bohaterowie niezależni",
     "vehicle": "Pojazd",
     "vehiclePl": "Pojazdy"
   },
@@ -27,7 +27,7 @@
   "TYPES.ChatMessage": {
     "item": "Wiadomość o przedmiocie",
     "prompt": "Wiadomość monitu",
-    "request": "Prośba o wiadomość",
+    "request": "Wiadomość z prośbą",
     "rest": "Komunikat o odpoczynku",
     "timePassed": "Wiadomość o upływie czasu",
     "turn": "Komunikat o turze walki",
@@ -48,8 +48,8 @@
     "facilityPl": "Struktury",
     "feat": "Zdolność",
     "featurePl": "Zdolności",
-    "loot": "Przedmiot",
-    "lootPl": "Przedmiot",
+    "loot": "Łup",
+    "lootPl": "Łupy",
     "race": "Gatunek",
     "racePl": "Gatunki",
     "raceLegacy": "Rasa",
@@ -75,11 +75,11 @@
     "RegionBehavior": {
       "dnd5e.antimagic": "Uniemożliwia używanie wszelkich magicznych zdolności lub przedmiotów w obrębie regionu.",
       "dnd5e.applyActiveEffect": "Zastosuj Aktywne Efekty do tokenów, gdy znajdują się one w obrębie regionu i spełniają określone kryteria.",
-      "dnd5e.difficultTerrain": "Oznacz region jako trudny teren, ustaw jego rodzaj i na kogo ma wypływ.",
+      "dnd5e.difficultTerrain": "Oznacz region jako trudny teren, ustaw jego rodzaj i na kogo ma wpływ.",
       "dnd5e.rotateArea": "Obracaj tokeny, kafelki, ściany i inne obiekty wokół centralnego punktu obrotu."
     }
   },
-  "DND5E.title": "Dungeons & Dragons 5 Edycja",
+  "DND5E.title": "Dungeons & Dragons: Piąta Edycja",
   "DND5E.AbbreviationCR": "SW",
   "DND5E.AbbreviationConc": "Konc.",
   "DND5E.AbbreviationDC": "ST",
@@ -325,9 +325,9 @@
       "Mythic": {
         "Counted": {
           "one": "{number} akcja mityczna",
-          "other": "{number} akcji mityczych",
+          "other": "{number} akcji mitycznych",
           "few": "{number} akcje mityczne",
-          "many": "{number} akcji mityczych"
+          "many": "{number} akcji mitycznych"
         },
         "Header": "Akcje mityczne",
         "Label": "Akcja mityczna"
@@ -347,8 +347,8 @@
       }
     },
     "Warning": {
-      "NoActions": "Brak dostępnych {type}, ale aktywacja wymaga co najmniej {required}.",
-      "NotEnoughActions": "Za mało {type} do aktywacji, {required} wymagane, ale dostępne jest tylko {available}."
+      "NoActions": "Brak: {type}. Aktywacja wymaga co najmniej: {required}.",
+      "NotEnoughActions": "Za mało: {type}. Wymagane: {required}, dostępne: {available}."
     }
   },
   "DND5E.ACTIVITY": {
@@ -380,7 +380,7 @@
             "label": "Nazwa"
           }
         },
-        "label": "Zachowanie działania obszarowego"
+        "label": "Zachowania obszaru działania"
       },
       "description": {
         "label": "Opis",
@@ -412,7 +412,7 @@
       },
       "visibility": {
         "identifier": {
-          "hint": "Identyfikator klasy, do której odnoszą się limity poziomów Jeśli pole będzie puste, zostanie zastosowany poziom postaci.",
+          "hint": "Identyfikator klasy, do której odnoszą się limity poziomów. Jeśli pole będzie puste, zostanie zastosowany poziom postaci.",
           "label": "Identyfikator Klasy"
         },
         "label": "Widoczność",
@@ -427,15 +427,15 @@
           }
         },
         "requireAttunement": {
-          "hint": "Aktywności nie można użyć jeśli przedmiot wymaga zestrojenia, ale nie jest zestrojony.",
+          "hint": "Aktywności nie można użyć, jeśli przedmiot wymaga zestrojenia, ale nie jest zestrojony.",
           "label": "Wymaga zestrojenia"
         },
         "requireIdentification": {
-          "hint": "Aktywności nie można użyć jeśli przedmiot, ale nie jest zidentyfikowany.",
+          "hint": "Aktywności nie można użyć, jeśli przedmiot nie jest zidentyfikowany.",
           "label": "Wymaga identyfikacji"
         },
         "requireMagic": {
-          "hint": "Aktywności nie można użyć jeśli magia jest niedostępna.",
+          "hint": "Aktywności nie można użyć, jeśli magia jest niedostępna.",
           "label": "Wymaga magii"
         }
       }
@@ -469,7 +469,7 @@
         "Select": "Wybierz Atut"
       },
       "CapDisplay": {
-        "one": "Maks. {points} punktów na Cechę",
+        "one": "Maks. {points} punkt na Cechę",
         "other": "Maks. {points} punktów na Cechę",
         "few": "Maks. {points} punkty na Cechę",
         "many": "Maks. {points} punktów na Cechę"
@@ -496,7 +496,7 @@
           "unlocked": "Można zwiększyć Cechę."
         },
         "max": {
-          "hint": "Zwiększ maksymalną liczbę punktów, które można przyznać aktorowi.",
+          "hint": "Zwiększ maksymalną wartość Cechy ponad tę, na którą pozwala aktor.",
           "label": "Maksymalne"
         },
         "points": {
@@ -514,8 +514,8 @@
       "Journal": {
         "DescriptionEpic": "<p>Zyskujesz Epickie Dobrodziejstwo lub inny wybrany atut, którego wymagania spełniasz.</p>",
         "DescriptionEpicRecommendation": "<p>Zyskujesz Epickie Dobrodziejstwo lub inny wybrany atut, którego wymagania spełniasz. Zalecane: {recommendation}</p>",
-        "DescriptionLegacy": "<p>Kiedy awansujesz na poziom {firstLevelOrdinal}, a następnie na poziomy {otherLevelsOrdinal}, możesz zwiększyć jedną Cechę o 2 albo dwie Cechy o 1. Standardowo nie można zwiększyć wartości danej Cechy powyżej {maxAbilityScore} za pomocą tej właściwości.</p><p>Korzystając z zasady opcjonalnych atutów, można zrezygnować z korzystania z tej właściwości i zamiast niej wybrać atut.</p>",
-        "DescriptionModern": "<p>Zyskujesz Zwiększenie wartości Cechy lub inny wybrany atut, którego wymagania spełniasz. Zyskujesz tę właściwość ponownie na poziomach {otherLevels} klasy {class}.</p>",
+        "DescriptionLegacy": "<p>Kiedy awansujesz na poziom {firstLevelOrdinal}, a następnie na poziomy {otherLevelsOrdinal}, możesz zwiększyć jedną Cechę o 2 albo dwie Cechy o 1. Standardowo nie można zwiększyć wartości danej Cechy powyżej {maxAbilityScore} za pomocą tej zdolności.</p><p>Korzystając z zasady opcjonalnych atutów, można zrezygnować z korzystania z tej właściwości i zamiast niej wybrać atut.</p>",
+        "DescriptionModern": "<p>Zyskujesz Zwiększenie wartości Cechy lub inny wybrany atut, którego wymagania spełniasz. Zyskujesz tę zdolność ponownie na poziomach {otherLevels} klasy {class}.</p>",
         "Name": "Zwiększenie wartości Cech"
       },
       "LockedHint": "Wartości nie mogą być zmieniane, gdy został wybrany Atut.",
@@ -546,7 +546,7 @@
         "Complete": "W pełni skonfigurowany",
         "Incomplete": "Nieskonfigurowany"
       },
-      "Title": "Skonfiguruj rozwój: {item}"
+      "Title": "Skonfiguruj awans: {item}"
     },
     "Defaults": {
       "BackgroundFeat": "Atut z pochodzenia",
@@ -605,7 +605,7 @@
       "Options": "Opcje",
       "Starting": "Punkty wytrzymałości na 1. poziomie",
       "TakeAverage": "Weź średnią",
-      "Title": "Punkty Wytrzymałości",
+      "Title": "Punkty wytrzymałości",
       "Warning": {
         "Empty": "Należy wylosować punkty wytrzymałości lub przyjąć średnią wartość.",
         "Invalid": "Punkty wytrzymałości muszą być prawidłową liczbą całkowitą."
@@ -626,7 +626,7 @@
           "label": "Zezwalaj na upuszczanie"
         },
         "choices": {
-          "hint": "Określ ilu wyborów można dokonać na poziom postaci.",
+          "hint": "Określ, ilu wyborów można dokonać na poziom postaci.",
           "label": "Wybory",
           "FIELDS": {
             "count": {
@@ -671,7 +671,7 @@
           "label": "Rodzaj przedmiotu"
         }
       },
-      "Hint": "Zaprezentuj graczowi zestaw przedmiotów (takich jak wyposażenie, zdolności lub czary), z pośród których może wybierać przy okazji awansu postaci.",
+      "Hint": "Zaprezentuj graczowi zestaw przedmiotów (takich jak wyposażenie, zdolności lub czary), spośród których może wybierać przy okazji awansu postaci.",
       "Options": "Opcje",
       "Replacement": {
         "None": "Bez wymiany",
@@ -682,8 +682,8 @@
         "InvalidType": "Tylko przedmioty rodzaju {type} mogą być wybrane.",
         "MaxSelected": "Nie można wybrać dodatkowych przedmiotów, odznacz wybrane przedmioty przed wybraniem kolejnych.",
         "NoOriginal": "Nie można już zastąpić poprzednio wybranej opcji.",
-        "SpellLevelAvailable": "Tylko czary {level} lub niższego kręgu mogą być wybrane przy tym awansie.",
-        "SpellLevelSpecific": "Tylko czary {level} kręgu mogą być wybrane przy tym awansie.",
+        "SpellLevelAvailable": "Przy tym awansie dozwolone są czary nie wyższe niż: {level}.",
+        "SpellLevelSpecific": "Przy tym awansie dozwolone są tylko czary: {level}.",
         "SpellList": "W ramach tego awansu można wybierać tylko czary z listy czarów {lists}.",
         "SpellSchool": "Do tego awansu można wybrać tylko czary szkoły: {schools}."
       }
@@ -707,7 +707,7 @@
           "label": "Tryb sortowania"
         }
       },
-      "Hint": "Przyznaj przedmioty postaci (takich jak wyposażenie, zdolności lub czary), kiedy osiągną dany poziom.",
+      "Hint": "Przyznaj przedmioty postaci (takie jak wyposażenie, zdolności lub czary), kiedy osiągną dany poziom.",
       "Title": "Przyznaj przedmioty",
       "Warning": {
         "Container": "Zawartość pojemnika nie będzie dodawana wraz z samym pojemnikiem.",
@@ -753,7 +753,7 @@
       "Action": {
         "Confirm": "Zastosuj migracje"
       },
-      "Hint": "Wybierz, które z poniższych rozwojów zostaną dodane do {name}.",
+      "Hint": "Wybierz, które z poniższych awansów zostaną dodane do {name}.",
       "Selection": "Wybór awansu",
       "Title": "Przenieś awans"
     },
@@ -831,7 +831,7 @@
           "Label": "Kość"
         },
         "Distance": {
-          "Hint": "Użyj dla wartości liczbowych przedstawiających dystans, takich jak prędkość ruchu bez zbroi, czy promień aury ochrony.",
+          "Hint": "Użyj dla wartości liczbowych przedstawiających dystans, takich jak szybkość ruchu bez pancerza, czy promień aury ochrony.",
           "Label": "Odległość"
         },
         "Number": {
@@ -935,7 +935,7 @@
           "label": "Zezwalaj na wymianę"
         },
         "choices": {
-          "hint": "Następujące zdolności zostaną przedstawione graczowi do wyboru.",
+          "hint": "Gracz będzie mógł wybrać spośród następujących cech.",
           "label": "Wybory",
           "element": {
             "count": {
@@ -947,25 +947,25 @@
           }
         },
         "grants": {
-          "hint": "Następujące zdolności zostaną przyznane postaci, o ile już jej nie posiada.",
+          "hint": "Postać otrzyma następujące cechy, o ile jeszcze ich nie ma.",
           "label": "Gwarantowany"
         },
         "mode": {
           "label": "Tryb"
         }
       },
-      "Hint": "Przyznaj postaci pewne zdolności lub daj jej możliwość wyboru zdolności (takich jak biegłość, umiejętności, języki).",
+      "Hint": "Przyznaj postaci określone cechy lub pozwól jej je wybrać (np. biegłości, umiejętności, języki).",
       "Mode": {
         "Default": {
-          "Hint": "Zyskaj zdolność lub biegłość.",
+          "Hint": "Zyskaj cechę lub biegłość.",
           "Label": "Domyślne"
         },
         "Expertise": {
-          "Hint": "Zyskaj podwójną biegłość w zdolności, w której już masz zwykłą biegłość.",
+          "Hint": "Cecha, w której masz już biegłość, zyskuje Znawstwo.",
           "Label": "Znawstwo"
         },
         "Force": {
-          "Hint": "Zyskaj podwójną biegłość w zdolności, niezależnie od wcześniejszego poziomu biegłości.",
+          "Hint": "Cecha zyskuje Znawstwo niezależnie od wcześniejszego poziomu biegłości.",
           "Label": "Wymuszone Znawstwo"
         },
         "Mastery": {
@@ -973,7 +973,7 @@
           "Label": "Mistrzostwo"
         },
         "Upgrade": {
-          "Hint": "Zyskaj biegłość w umiejętności, chyba że już ją masz. W takim wypadku zyskaj podwójną biegłość.",
+          "Hint": "Cecha zyskuje biegłość, a jeśli już ją masz, zyskuje Znawstwo.",
           "Label": "Ulepszenie"
         }
       },
@@ -1176,7 +1176,7 @@
           }
         },
         "flat": {
-          "label": "Stały Bonus do Trafienia",
+          "label": "Stała Premia do Trafienia",
           "hint": "Zignoruj modyfikator z Cech, biegłość i wszelkie inne premie Aktora i korzystaj tylko z premii określonej przez aktywność podczas obliczania trafienia."
         },
         "type": {
@@ -1196,12 +1196,12 @@
         "critical": {
           "bonus": {
             "label": "Dodatkowe obrażenia trafienia krytycznego",
-            "hint": "Dodatkowe obrażenia zadawane jak wypadnie trafienie krytyczne. Dodawane do obrażeń bazowych lub pierwszego składnika obrażeń."
+            "hint": "Dodatkowe obrażenia zadawane, gdy wypadnie trafienie krytyczne. Dodawane do obrażeń bazowych lub pierwszego składnika obrażeń."
           }
         },
         "includeBase": {
           "label": "Uwzględnij obrażenia podstawowe",
-          "hint": "Uwzględnij podstawowe obrażenia przedmiotu razem z dodatkowymi partiami obrażeń."
+          "hint": "Uwzględnij podstawowe obrażenia przedmiotu razem z dodatkowymi składnikami obrażeń."
         },
         "parts": {
           "label": "Składniki obrażeń",
@@ -1286,7 +1286,7 @@
         "Deaths": {
           "one": "<strong>{deaths}</strong> obrońca został zabity w ataku na Bastion!",
           "other": "<strong>{deaths}</strong> obrońców zostało zabitych w ataku na Bastion!",
-          "few": "<strong>{deaths}</strong> obrońców zostało zabitych w ataku na Bastion!",
+          "few": "<strong>{deaths}</strong> obrońcy zostali zabici w ataku na Bastion!",
           "many": "<strong>{deaths}</strong> obrońców zostało zabitych w ataku na Bastion!"
         },
         "NoDeaths": "Odparto atak na Bastion bez strat!",
@@ -1312,7 +1312,7 @@
         "label": "Czas trwania tury Bastionu (dni)"
       },
       "enabled": {
-        "hint": "Po włączeniu tej opcji postacie graczy będą miały dostęp do nowej karty Bastionu na swoich kartach postaci po osiągnięciu 5. poziomu i będą mogły budować struktury oraz dodawać do nich rozkazy.",
+        "hint": "Po włączeniu tej opcji postacie graczy będą miały dostęp do nowej karty Bastionu na swoich kartach postaci po osiągnięciu 5. poziomu i będą mogły budować struktury oraz wydawać im rozkazy.",
         "label": "Włącz funkcjonalność Bastionu"
       },
       "reminder": {
@@ -1476,10 +1476,10 @@
         "Freeday": "Dzień wolny"
       },
       "Festival": {
-        "Needfest": "Święto potrzeb",
+        "Needfest": "Święto Potrzeby",
         "Growfest": "Święto wzrostu",
         "Richfest": "Święto obfitości",
-        "Brewfest": "Święto warzenia"
+        "Brewfest": "Święto Piwa"
       },
       "Formatters": {
         "MonthDay": "{B} {d}",
@@ -1497,7 +1497,7 @@
         "Harvester": "Żniwa",
         "Patchwall": "Łatanie ścian",
         "Readyreat": "Zapasy",
-        "Sunsebb": "Zamglone słońce"
+        "Sunsebb": "Gasnące słońce"
       },
       "Name": "Kalendarz Greyhawk",
       "Season": {
@@ -1531,7 +1531,7 @@
       "Formatters": {
         "DayMonth": "{d} {B}",
         "DayMonthYear": "{d} {B}, {y} DR",
-        "FestivalDayYear": "{day}, {i} DR"
+        "FestivalDayYear": "{day}, {y} DR"
       },
       "Month": {
         "Hammer": "Młot",
@@ -1609,10 +1609,10 @@
       "Sunset": "Słońce zaszło.",
       "SunsetSunrise": "Słońce zaszło i nadszedł świt nowego dnia.",
       "TimePassed": {
-        "one": "Upłynął {number}.",
-        "other": "Upłynęło {number}.",
-        "few": "Upłynęły {number}.",
-        "many": "Upłynęło {number}."
+        "one": "Upłynął {numberLc}.",
+        "other": "Upłynęło {numberLc}.",
+        "few": "Upłynęły {numberLc}.",
+        "many": "Upłynęło {numberLc}."
       },
       "Title": "Upływ czasu"
     }
@@ -1630,7 +1630,7 @@
         "label": "Szczegóły rzucania",
         "ability": {
           "label": "Cecha bazowa rzucania czarów",
-          "hint": "Możliwość nadpisania standardowej Cechy bazowej istoty."
+          "hint": "Cecha używana zamiast standardowej Cechy bazowej rzucania czarów istoty."
         },
         "challenge": {
           "attack": {
@@ -1643,16 +1643,16 @@
           },
           "override": {
             "label": "Nadpisz wartości",
-            "hint": "Zastąp normalny bonus do ataku czarem i ST podczas rzucania."
+            "hint": "Zastąp normalną premię do ataku czarem i ST podczas rzucania."
           }
         },
         "level": {
-          "label": "Poziom komórki czaru",
-          "hint": "Poziom podstawowy do rzucenia czaru, jeśli różni się od poziomu komórki czaru."
+          "label": "Krąg rzucania czaru",
+          "hint": "Podstawowy krąg, z którego rzucany jest czar, jeśli różni się od kręgu czaru."
         },
         "properties": {
           "label": "Zignorowane właściwości",
-          "hint": "Komponenty czaru i tagi, do pominięcia podczas rzucania czaru."
+          "hint": "Komponenty czaru i tagi do pominięcia podczas rzucania czaru."
         },
         "spellbook": {
           "label": "Wyświetlaj w zakładce czarów",
@@ -1715,7 +1715,7 @@
     "MiddleClick": "Środkowy przycisk myszy",
     "Name": "Włącz wskazówki dotyczące sterowania",
     "Activity": {
-      "FastForwardHint": "<kbd>Shift</kbd> +<left-click>przedmiot, aby pominąć ten monit"
+      "FastForwardHint": "<kbd>Shift</kbd> + <left-click> przedmiot, aby pominąć to okno"
     }
   },
   "DND5E.Challenge": "Wyzwanie",
@@ -1772,7 +1772,7 @@
       },
       "rollSave": {
         "Full": "Rzut obronny",
-        "Short": "Obrona"
+        "Short": "Rzut obronny"
       }
     },
     "Deltas": {
@@ -1827,7 +1827,7 @@
           "label": "Stopień Trudności",
           "calculation": {
             "label": "Obliczanie ST",
-            "hint": "Metoda lub zdolność używana do obliczania stopnia trudności."
+            "hint": "Metoda lub Cecha używana do obliczania stopnia trudności."
           },
           "formula": {
             "label": "Wzór rzutu na ST",
@@ -1846,17 +1846,17 @@
   },
   "DND5E.CLASS": {
     "Multiclass": {
-      "Title": "Wielokasowość"
+      "Title": "Wieloklasowość"
     },
     "FIELDS": {
       "hd": {
-        "label": "Kość Punktów Wytrzymałości",
+        "label": "Kość punktów wytrzymałości",
         "additional": {
-          "label": "Dodatkowe Kości wytrzymałości",
-          "hint": "Wzór na Kości wytrzymałości, które są dostępne dla tej klasy w ilości przekraczającej normalną."
+          "label": "Dodatkowe Kości punktów wytrzymałości",
+          "hint": "Wzór na Kości punktów wytrzymałości, które są dostępne dla tej klasy w ilości przekraczającej normalną."
         },
         "spent": {
-          "label": "Zużyte Kości wytrzymałości"
+          "label": "Zużyte Kości punktów wytrzymałości"
         }
       },
       "levels": {
@@ -1869,7 +1869,7 @@
         },
         "value": {
           "label": "Cecha podstawowa",
-          "hint": "Cechy najczęściej wykorzystywane przez tą klasę. Służy do określania ograniczeń w tworzeniu postaci wieloklasowej."
+          "hint": "Cechy najczęściej wykorzystywane przez tę klasę. Służy do określania ograniczeń w tworzeniu postaci wieloklasowej."
         }
       },
       "properties": {
@@ -1967,7 +1967,7 @@
   "DND5E.Container": "Pojemnik",
   "DND5E.ContainerDeleteMessage": "Ten pojemnik zostanie trwale usunięty i nie będzie można go odzyskać, a {count} przedmiotów w nim zawartych zostanie przeniesionych do ekwipunku.",
   "DND5E.ContainerDeleteContents": "Usuń również wszystkie przedmioty w pojemniku.",
-  "DND5E.ContainerMaxDepth": "Pojemniki nie mogą być zagnieżdżone na głębiej niż {depth} poziomów.",
+  "DND5E.ContainerMaxDepth": "Pojemniki nie mogą być zagnieżdżone głębiej niż {depth} poziomów.",
   "DND5E.ContainerRecursiveError": "Pojemniki nie mogą zawierać samych siebie.",
   "DND5E.Contents": "Zawartość",
   "DND5E.ContextMenuActionEdit": "Edytuj",
@@ -1983,7 +1983,7 @@
   "DND5E.ContextMenuActionUnattune": "Cofnij zestrojenie",
   "DND5E.ContextMenuActionEnable": "Włącz",
   "DND5E.ContextMenuActionDisable": "Wyłącz",
-  "DND5E.ContextMenuActionView": "Widok",
+  "DND5E.ContextMenuActionView": "Wyświetl",
   "DND5E.Contiguous": "Przyległy",
   "DND5E.ConBlinded": "Oślepiony",
   "DND5E.ConCharmed": "Zauroczony",
@@ -2007,13 +2007,13 @@
     "Action": {
       "Break": {
         "Full": "Przerwij koncentrację",
-        "Short": "Przerwa"
+        "Short": "Przerwij"
       },
       "End": "Zakończ koncentrację"
     },
     "Description": "Koncentrujesz się na efektach: \"{name}\" - {type}.",
     "Duration": {
-      "Scalar": "Koncentracja, aż do {duration}",
+      "Scalar": "Koncentracja, maksymalnie {duration}",
       "Special": "Koncentracja, {durationLc}"
     },
     "EndChoice": "Koncentrujesz się na efektach z więcej niż jednego źródła. Wybierz, który efekt ma się zakończyć.",
@@ -2067,11 +2067,11 @@
   "DND5E.ConsumeType": "Kategoria zużycia",
   "DND5E.ConsumeAmmunition": "Amunicja",
   "DND5E.ConsumeAttribute": "Atrybut",
-  "DND5E.ConsumeHitDice": "Kości wytrzymałości",
+  "DND5E.ConsumeHitDice": "Kości punktów wytrzymałości",
   "DND5E.ConsumeHitDiceLargest": "Największa dostępna",
-  "DND5E.ConsumeHitDiceLargestLong": "Największa dostępna Kość wytrzymałości",
+  "DND5E.ConsumeHitDiceLargestLong": "Największa dostępna Kość punktów wytrzymałości",
   "DND5E.ConsumeHitDiceSmallest": "Najmniejsza dostępna",
-  "DND5E.ConsumeHitDiceSmallestLong": "Najmniejsza dostępna Kość wytrzymałości",
+  "DND5E.ConsumeHitDiceSmallestLong": "Najmniejsza dostępna Kość punktów wytrzymałości",
   "DND5E.ConsumeMaterial": "Komponent",
   "DND5E.ConsumeCharges": "Użycia przedmiotu",
   "DND5E.ConsumeResource": "Zużyć zasoby?",
@@ -2158,7 +2158,7 @@
         "Contact": "Przez skórę",
         "Ingested": "Przez połknięcie",
         "Inhaled": "Przez wdech",
-        "Injury": "Kontuzja"
+        "Injury": "Przez zranienie"
       },
       "Potion": {
         "Label": "Mikstura"
@@ -2198,7 +2198,7 @@
           },
           "max": {
             "label": "Maksymalne skalowanie",
-            "hint": "Maksymalna liczba poziomów skalowania dla tego elementu, wliczając poziom bazowy."
+            "hint": "Maksymalna liczba poziomów skalowania dla tego przedmiotu, wliczając poziom bazowy."
           }
         },
         "spellSlot": {
@@ -2207,7 +2207,7 @@
         },
         "targets": {
           "label": "Cele zużycia",
-          "hint": "Cele możliwego zużycia zasobów, gdy włącza się tą aktywność.",
+          "hint": "Cele możliwego zużycia zasobów, gdy włącza się tę aktywność.",
           "FIELDS": {
             "type": {
               "label": "Rodzaj zużycia",
@@ -2239,7 +2239,7 @@
     "Action": {
       "ConsumeResource": {
         "Full": "Zużycie zasobu",
-        "Short": "Spożycie"
+        "Short": "Zużyj"
       },
       "Create": "Utwórz cel zużycia",
       "Delete": "Usuń cel zużycia",
@@ -2261,8 +2261,8 @@
     },
     "Type": {
       "Action": {
-        "Prompt": "Zużyj {type}?",
-        "PromptHint": "Wydaj {cost} ({available} dostępne)."
+        "Prompt": "Zużyć: {type}?",
+        "PromptHint": "Wydaj: {cost} (dostępne: {available})."
       },
       "ActivityUses": {
         "Label": "Użycia aktywności",
@@ -2270,7 +2270,7 @@
         "PromptIncrease": "Przywrócić użycie aktywności?",
         "PromptHintDecrease": "Wydaj <strong>{cost}</strong> {use} z tej aktywności ({available} {availableUse} dostępne).",
         "PromptHintIncrease": "Odzyskaj <strong>{cost}</strong> {use} tej aktywności.",
-        "Warning": "użycia aktywności {activity} na przedmiocie {item}"
+        "Warning": "użycia aktywności {activity} ({item})"
       },
       "Attribute": {
         "Label": "Atrybut",
@@ -2279,53 +2279,53 @@
         "PromptIncrease": "Przywrócić atrybut?",
         "PromptHintDecrease": "Zmniejsz <code>{attribute}</code> o <strong>{cost}</strong> (obecnie {current}).",
         "PromptHintIncrease": "Zwiększ <code>{attribute}</code> o <strong>{cost}</strong> (obecnie {current}).",
-        "Warning": "ilość {attribute}"
+        "Warning": "atrybut {attribute}"
       },
       "HitDice": {
-        "Label": "Kości wytrzymałości",
-        "PromptDecrease": "Zużyć Kość wytrzymałości?",
-        "PromptIncrease": "Przywrócić Kość wytrzymałości?",
-        "PromptHintDecrease": "Wydaj <strong>{cost}</strong> {denomination} {die} (pozostało {available}).",
-        "PromptHintIncrease": "Odzyskaj <strong>{cost}</strong> {denomination} {die}.",
-        "Warning": "Kości wytrzymałości {denomination}"
+        "Label": "Kości punktów wytrzymałości",
+        "PromptDecrease": "Zużyć Kość punktów wytrzymałości?",
+        "PromptIncrease": "Przywrócić Kość punktów wytrzymałości?",
+        "PromptHintDecrease": "Wydaj: <strong>{cost}</strong> {die} {denomination} (pozostało {available}).",
+        "PromptHintIncrease": "Odzyskaj: <strong>{cost}</strong> {die} {denomination}.",
+        "Warning": "Kości punktów wytrzymałości {denomination}"
       },
       "HitDie": {
-        "one": "Kość wytrzymałości",
-        "other": "kości wytrzymałości",
-        "few": "kości wytrzymałości",
-        "many": "kości wytrzymałości"
+        "one": "Kość punktów wytrzymałości",
+        "other": "kości punktów wytrzymałości",
+        "few": "kości punktów wytrzymałości",
+        "many": "kości punktów wytrzymałości"
       },
       "ItemUses": {
         "Label": "Użycia przedmiotu",
         "NonEmbeddedHint": "Identyfikator lub UUID przedmiotu w kompendium, który automatycznie zostanie sparowany z pasującym przedmiotem na karcie.",
         "PromptDecrease": "Zużyć ładunek przedmiotu?",
         "PromptIncrease": "Przywrócić użycie przedmiotu?",
-        "PromptHintDecrease": "Wydaj <strong>{cost}</strong> {use} z {item}. ({available} {availableUse} dostępne).",
-        "PromptHintIncrease": "Odzyskaj <strong>{cost}</strong> {use} tego {item}.",
-        "Warning": "użycia na {name}"
+        "PromptHintDecrease": "Wydaj <strong>{cost}</strong> {use}: {item} ({available} {availableUse} dostępne).",
+        "PromptHintIncrease": "Odzyskaj <strong>{cost}</strong> {use}: {item}.",
+        "Warning": "użycia ({name})"
       },
       "Material": {
         "Label": "Komponent",
         "NonEmbeddedHint": "Identyfikator lub UUID przedmiotu w kompendium, który automatycznie zostanie sparowany z pasującym przedmiotem na karcie.",
         "PromptDecrease": "Zużyć komponent?",
         "PromptIncrease": "Przywrócić komponent?",
-        "PromptHintDecrease": "Zmniejsz ilość {item} o <strong>{cost}</strong> ({quantity} pozostało).",
-        "PromptHintIncrease": "Zwiększ ilość {item} o <strong>{cost}</strong>.",
-        "Warning": "z {name}"
+        "PromptHintDecrease": "Zmniejsz ilość ({item}) o <strong>{cost}</strong> (pozostało {quantity}).",
+        "PromptHintIncrease": "Zwiększ ilość ({item}) o <strong>{cost}</strong>.",
+        "Warning": "{name}"
       },
       "SpellSlot": {
-        "one": "komórka {level} poziomu",
-        "other": "komórki {level} poziomu",
-        "few": "komórki {level} poziomu",
-        "many": "komórek {level} poziomu"
+        "one": "komórka czarów ({level})",
+        "other": "komórki czarów ({level})",
+        "few": "komórki czarów ({level})",
+        "many": "komórek czarów ({level})"
       },
       "SpellSlots": {
         "Label": "Komórki czarów",
         "PromptDecrease": "Zużyć komórkę czarów?",
         "PromptIncrease": "Przywrócić komórkę czarów?",
-        "PromptHintDecrease": "Wydaj <strong>{cost}</strong> {slot} (pozostało {available}).",
-        "PromptHintIncrease": "Odzyskaj <strong>{cost}</strong> {slot}.",
-        "Warning": "komórki {level} poziomu"
+        "PromptHintDecrease": "Wydaj: <strong>{cost}</strong> {slot} (pozostało {available}).",
+        "PromptHintIncrease": "Odzyskaj: <strong>{cost}</strong> {slot}.",
+        "Warning": "komórki czarów ({level})"
       },
       "Use": {
         "one": "użycie",
@@ -2336,11 +2336,11 @@
     },
     "Warning": {
       "MissingAttribute": "Nie można znaleźć atrybutu {attribute} skonfigurowanego do zużycia przez aktywność {activity} na {item}.",
-      "MissingHitDice": "Aktor nie ma klasy z Kością wytrzymałości {denomination}.",
+      "MissingHitDice": "Aktor nie ma klasy z Kością punktów wytrzymałości {denomination}.",
       "MissingItem": "Nie można znaleźć przedmiotu skonfigurowanego do zużycia przez aktywność {activity} na {item}.",
-      "MissingSpellSlot": "Brak dostępnych komórek {level} poziomu.",
-      "None": "Brak dostępnych {type} do wydania, {cost} jest wymaganych.",
-      "NotEnough": "Za mało {type} dostępnych do wydania, {cost} jest wymaganych wymagane, a dostępnych tylko {available}.",
+      "MissingSpellSlot": "Brak dostępnych komórek czarów ({level}).",
+      "None": "Brak: {type}. Wymagane: {cost}.",
+      "NotEnough": "Za mało: {type}. Wymagane: {cost}, dostępne: {available}.",
       "WillDestroy": "Wykorzystanie {item} spowoduje wykorzystanie ostatniego użycia i zniszczenie przedmiotu."
     }
   },
@@ -2383,7 +2383,7 @@
   "DND5E.CreatureTypeTitle": "Skonfiguruj typ istoty",
   "DND5E.CreatureSwarm": "Rój",
   "DND5E.CreatureSwarmSize": "Rozmiar roju",
-  "DND5E.CreatureSwarmPhrase": "Rój {size} {type}",
+  "DND5E.CreatureSwarmPhrase": "Rój: {type} ({size})",
   "DND5E.CreatureTag": "{size} {type}, {alignment}",
   "DND5E.CreatureTypeConfig": "Skonfiguruj typ istoty",
   "DND5E.CreatureTypeSelectorCustom": "Niestandardowy rodzaj",
@@ -2436,7 +2436,7 @@
           },
           "bonus": {
             "label": "Dodatkowe obrażenia trafienia krytycznego",
-            "hint": "Dodatkowe obrażenia stosowane do pierwszej partii obrażeń, gdy wypadnie trafienie krytyczne."
+            "hint": "Dodatkowe obrażenia stosowane do pierwszego składnika obrażeń, gdy wypadnie trafienie krytyczne."
           }
         },
         "parts": {
@@ -2506,8 +2506,8 @@
       }
     },
     "PhysicalBypass": {
-      "Description": "{damageTypes} od ataków, które nie są ignorowane przez {bypassTypes}",
-      "DescriptionShort": "Ignorowane przez źródła {type}",
+      "Description": "{damageTypes} od ataków, które nie mają właściwości: {bypassTypes}",
+      "DescriptionShort": "Ignorowane przez źródła z właściwością: {type}",
       "Hint": "Te właściwości broni spowodują ignorowanie odporności na obrażenia fizyczne.",
       "Label": "Pominięcie odporności na obrażenia fizyczne"
     },
@@ -2591,7 +2591,7 @@
   "DND5E.DeathSaveFailures": "Porażki",
   "DND5E.DeathSaveRoll": "Rzuć przeciw śmierci",
   "DND5E.DeathSavingThrow": "Rzut przeciw śmierci",
-  "DND5E.DeathSaveUnnecessary": "Nie musisz rzucać przeciw śmierci, ponieważ masz dodatnią liczbę punktów życia albo 3 sukcesy lub porażki.",
+  "DND5E.DeathSaveUnnecessary": "Nie musisz rzucać przeciw śmierci, ponieważ masz dodatnią liczbę Punktów wytrzymałości albo 3 sukcesy lub porażki.",
   "DND5E.DEATH": {
     "FIELDS": {
       "attributes": {
@@ -2615,7 +2615,7 @@
     },
     "Outcome": {
       "death": "{name} zmarł z powodu 3 porażek w rzutach przeciw śmierci!",
-      "revive": "{name} odniósł(a) krytyczny sukces w rzucie obronnym przeciw śmierci i odzyskał(a) 1 Punkt Wytrzymałości!",
+      "revive": "{name} odniósł(a) krytyczny sukces w rzucie obronnym przeciw śmierci i odzyskał(a) 1 Punkt wytrzymałości!",
       "stable": "{name} przeżył(a) dzięki 3 sukcesom w rzutach przeciw śmierci i jest teraz stabilny(a)!"
     }
   },
@@ -2663,7 +2663,7 @@
         },
         "override": {
           "label": "Nadpisz czas trwania",
-          "hint": "Korzystaj z powyższego czasu trwania podczas korzystania z aktywności."
+          "hint": "Podczas korzystania z tej aktywności użyj tego czasu trwania zamiast czasu trwania przedmiotu."
         },
         "special": {
           "label": "Specjalny czas trwania",
@@ -2865,7 +2865,7 @@
       "ChangeActive": "Zmiana aktywna",
       "ChangeInactive": "Zmiana nieaktywna",
       "DeleteDialog": {
-        "hint": "Jesteś pod wypływem działania stanu z więcej niż jednego źródła. Wybierz, który efekt ma się zakończyć.",
+        "hint": "Jesteś pod wpływem tego stanu z więcej niż jednego źródła. Wybierz, który efekt ma się zakończyć.",
         "title": "Usuń efekt"
       },
       "Inactive": "Nieaktywny",
@@ -2897,7 +2897,7 @@
           }
         },
         "riders": {
-          "label": "Załączony",
+          "label": "Dołączone",
           "activity": {
             "label": "Dodatkowe aktywności",
             "hint": "Te dodatkowe aktywności zostaną dodane do zaklętego przedmiotu po nałożeniu tego zaklinania i usunięte po jego usunięciu."
@@ -2919,7 +2919,7 @@
           "hint": "Identyfikator używany do określenia, czy poziom postaci lub określony poziom klasy powinien być stosowany do limitów poziomu zaklinania."
         },
         "self": {
-          "label": "Automatyczne zaklinanie siebie",
+          "label": "Automatycznie zaklinaj ten przedmiot",
           "hint": "Automatycznie nałóż wybrane zaklinanie na przedmiot zawierający tę aktywność, gdy zostanie użyta, i usuń je przy jej ponownym użyciu."
         }
       },
@@ -3003,7 +3003,7 @@
           "hint": "Te dodatkowe przedmioty zostaną dodane do istoty, gdy jeden z jej przedmiotów zostanie zaklęty, i usunięte, jeśli zaklinanie zostanie usunięte.",
           "label": "Dodatkowe przedmioty"
         },
-        "label": "Załączony"
+        "label": "Dołączone"
       }
     },
     "Items": {
@@ -3011,7 +3011,7 @@
     },
     "Label": "Zaklinanie",
     "Period": {
-      "AtWill": "Natychmiastowy",
+      "AtWill": "Do woli",
       "LongRest": "Długi Odpoczynek",
       "Never": "Nigdy",
       "ShortRest": "Krótki Odpoczynek"
@@ -3041,7 +3041,7 @@
     },
     "Tab": {
       "Description": "Opis",
-      "Loot": "Przedmiot",
+      "Loot": "Łupy",
       "Members": "Członkowie"
     }
   },
@@ -3188,7 +3188,7 @@
       },
       "disabled": {
         "hint": "Uszkodzone struktury nie mogą przyjmować rozkazów i zostaną naprawione na początku następnej tury.",
-        "label": "Wyłączone"
+        "label": "Uszkodzona"
       },
       "enlargeable": {
         "hint": "Niektóre struktury specjalne mogą mieć zwiększone kategorie wielkości za opłatą.",
@@ -3337,7 +3337,7 @@
       },
       "Stocked": {
         "Label": "W pełni zaopatrzona",
-        "Hint": "Wprowadź koszt poniżej, aby w pełni zaopatrzyć tą strukturę.",
+        "Hint": "Wprowadź koszt poniżej, aby w pełni zaopatrzyć tę strukturę.",
         "Supplement": "Pełne zapasy"
       }
     },
@@ -3363,7 +3363,7 @@
           "few": "Struktury specjalne",
           "many": "Struktur specjalnych"
         },
-        "ArcaneStudy": "Pracownia magiczna",
+        "ArcaneStudy": "Pracownia wiedzy tajemnej",
         "Armory": "Zbrojownia",
         "Barrack": "Koszary",
         "Garden": "Ogród",
@@ -3380,18 +3380,18 @@
         "Stable": "Stajnia",
         "TeleportationCircle": "Krąg teleportacyjny",
         "Theater": "Teatr",
-        "TrainingArea": "Poligon szkoleniowy",
+        "TrainingArea": "Obszar treningowy",
         "TrophyRoom": "Sala trofeów",
         "Archive": "Archiwum",
-        "MeditationChamber": "Komora medytacji",
+        "MeditationChamber": "Komnata medytacyjna",
         "Menagerie": "Menażeria",
         "Observatory": "Obserwatorium",
         "Pub": "Pub",
         "Reliquary": "Relikwiarz",
         "Demiplane": "Demisfera",
         "Guildhall": "Sala gildii",
-        "Sanctum": "Sanktuarium",
-        "WarRoom": "Sala wojenna"
+        "Sanctum": "Samotnia",
+        "WarRoom": "Pokój wojenny"
       }
     },
     "Use": {
@@ -3411,7 +3411,7 @@
     }
   },
   "DND5E.Favorite": "Dodaj do ulubionych",
-  "DND5E.FavoriteDrop": "Upuść ulubione",
+  "DND5E.FavoriteDrop": "Upuść tutaj ulubione",
   "DND5E.FavoriteRemove": "Usuń ulubione",
   "DND5E.Favorites": "Ulubione",
   "DND5E.FeatureActionRecharge": "Odnowienie Akcji",
@@ -3448,7 +3448,7 @@
   "DND5E.Feature": {
     "Background": "Korzyść z pochodzenia",
     "Class": {
-      "Label": "Właściwość klasy",
+      "Label": "Zdolność klasy",
       "ArcaneShot": "Mistyczny strzał",
       "ArtificerInfusion": "Infuzja Wynalazcy",
       "ArtificerPlan": "Plan Wynalazcy",
@@ -3482,10 +3482,10 @@
       "Lineage": "Rodowód"
     },
     "SupernaturalGift": {
-      "Label": "Nadprzyrodzony dar",
+      "Label": "Nadnaturalny dar",
       "Blessing": "Błogosławieństwo",
-      "Charm": "Urok",
-      "EpicBoon": "Epickie Dobrodziejstwo"
+      "Charm": "Fenomen",
+      "EpicBoon": "Epickie dobrodziejstwo"
     },
     "Vehicle": {
       "Label": "Właściwość pojazdu"
@@ -3530,16 +3530,16 @@
   "DND5E.FeatureUsage": "Użycia zdolności",
   "DND5E.Features": "Zdolności",
   "DND5E.FeaturesBackground": "Korzyści z pochodzenia",
-  "DND5E.FeaturesClass": "Właściwości: {class}",
-  "DND5E.FeaturesOther": "Inne właściwości",
+  "DND5E.FeaturesClass": "Zdolności: {class}",
+  "DND5E.FeaturesOther": "Inne zdolności",
   "DND5E.Feats": "Atuty",
   "DND5E.FeetAbbr": "stopy",
   "DND5E.Filter": "Filtr",
   "DND5E.FilterClear": "Wyczyść filtry",
-  "DND5E.FilterGroupCategory": "Sortuj wg. kategorii",
-  "DND5E.FilterGroupFaction": "Sortuj wg. frakcji",
-  "DND5E.FilterGroupOrigin": "Sortuj wg. źródła",
-  "DND5E.FilterGroupAction": "Sortuj wg. akcji",
+  "DND5E.FilterGroupCategory": "Grupuj wg kategorii",
+  "DND5E.FilterGroupFaction": "Grupuj wg frakcji",
+  "DND5E.FilterGroupOrigin": "Grupuj wg źródła",
+  "DND5E.FilterGroupAction": "Grupuj wg akcji",
   "DND5E.FilterNoSpells": "Nie znaleziono czarów dla tego zestawu filtrów.",
   "DND5E.FILTER": {
     "Action": {
@@ -3553,10 +3553,10 @@
       "Or": "lub"
     }
   },
-  "DND5E.NoSpellLevels": "Ta postać nie ma żadnych komórek czarów, ale możesz dodać czary ręcznie.",
+  "DND5E.NoSpellLevels": "Ta postać nie ma poziomów klas rzucających czary, ale możesz dodać czary ręcznie.",
   "DND5E.FLAGS": {
     "EnhancedDualWielding": {
-      "Name": "Ulepszona Walka dwiema broniami",
+      "Name": "Wzmocniona oburęczność",
       "Hint": "Zezwalaj na dodatkowe ataki w ramach akcji dodatkowej przy użyciu dowolnej broni białej bez właściwości 'Dwuręczna'."
     },
     "IgnoreArmorSpeedReduction": {
@@ -3570,18 +3570,18 @@
   "DND5E.FlagsDiamondSoul": "Diamentowa dusza",
   "DND5E.FlagsDiamondSoulHint": "Zyskaj biegłość we wszystkich rzutach obronnych.",
   "DND5E.FlagsPowerfulBuild": "Potężna budowa",
-  "DND5E.FlagsPowerfulBuildHint": "Zapewnia zwiększoną nośność.",
+  "DND5E.FlagsPowerfulBuildHint": "Zapewnia zwiększony udźwig.",
   "DND5E.FlagsElvenAccuracy": "Elfia celność",
   "DND5E.FlagsElvenAccuracyHint": "Gdy masz ułatwienie, możesz przerzucić jedną k20 przy każdym teście Ataku korzystającym z Zrc, Int, Mdr czy Cha.",
-  "DND5E.FlagsHalflingLucky": "Szczęście nizołka",
+  "DND5E.FlagsHalflingLucky": "Szczęście niziołka",
   "DND5E.FlagsHalflingLuckyHint": "Możesz przerzucić jedynki, kiedy wykonujesz test k20.",
   "DND5E.FlagsHalflingNimbleness": "Zwinność niziołka",
   "DND5E.FlagsHalflingNimblenessHint": "Ruch przez większe istoty nie jest blokowany.",
-  "DND5E.FlagsAlert": "Atut: Czujny",
+  "DND5E.FlagsAlert": "Atut: Czujność",
   "DND5E.FlagsAlertHint": "Biegłość w rzutach na inicjatywę.",
   "DND5E.FlagsAlertHintLegacy": "Zapewnia +5 do Inicjatywy.",
   "DND5E.FlagsJOAT": "Wszechstronność",
-  "DND5E.FlagsJOATHint": "Połowa premii z biegłości do dowolnego testu umiejętności, w której nie masz biegłości.",
+  "DND5E.FlagsJOATHint": "Połowa premii z biegłości do testów Cech, w których nie masz biegłości.",
   "DND5E.FlagsObservant": "Atut: Spostrzegawczy",
   "DND5E.FlagsObservantHint": "Zapewnia +5 do pasywnej Percepcji i pasywnego Śledztwa.",
   "DND5E.FlagsTavernBrawler": "Atut: Zabijaka",
@@ -3614,9 +3614,9 @@
   "DND5E.GlobalBonus": "Premia globalna",
   "DND5E.GrantedAbilities": "Przyznane zdolności",
   "DND5E.GroupInventory": "Ekwipunek",
-  "DND5E.GroupHP": "Średnia Punktów wytrzymałości",
+  "DND5E.GroupHP": "Łączne Punkty wytrzymałości",
   "DND5E.GroupSummary": "Grupa {members}",
-  "DND5E.GroupSummaryEmpty": "Wyczyść grupę",
+  "DND5E.GroupSummaryEmpty": "Pusta grupa",
   "DND5E.GroupControls": "Sterowanie",
   "DND5E.Group": {
     "Action": {
@@ -3627,7 +3627,7 @@
       },
       "Remove": "Usuń członka",
       "SetPrimaryVehicle": "Ustaw główny pojazd",
-      "UnsetPrimaryVehicle": "Usuń główny pojazd",
+      "UnsetPrimaryVehicle": "Cofnij wybór głównego pojazdu",
       "View": "Wyświetl członka"
     },
     "Config": {
@@ -3671,31 +3671,31 @@
     },
     "Warning": {
       "PlaceMembers": "Błąd przy dodawaniu tokenów do sceny.",
-      "SupportedItemOnly": "Obsługiwane są tylko przedmioty fizyczne i związane ze sławą."
+      "SupportedItemOnly": "Obsługiwane są tylko przedmioty fizyczne i związane z renomą."
     }
   },
   "DND5E.Habitat": {
     "Categories": {
-      "Any": "Dowolny",
-      "Arctic": "Arktyczne",
-      "Coastal": "Przybrzeżne",
-      "Desert": "Pustynne",
-      "Forest": "Leśne",
-      "Grassland": "Stepowe",
-      "Hill": "Wzgórzowe",
-      "Mountain": "Górskie",
-      "Planar": "Sferalne",
-      "Swamp": "Bagienne",
-      "Underdark": "Podmroczne",
-      "Underwater": "Podwodne",
-      "Urban": "Miejskie"
+      "Any": "Dowolne",
+      "Arctic": "Arktyka",
+      "Coastal": "Wybrzeże",
+      "Desert": "Pustynia",
+      "Forest": "Las",
+      "Grassland": "Stepy",
+      "Hill": "Wzgórza",
+      "Mountain": "Góry",
+      "Planar": "Sfery",
+      "Swamp": "Bagna",
+      "Underdark": "Podmrok",
+      "Underwater": "Pod wodą",
+      "Urban": "Miasto"
     },
     "Configuration": {
       "Custom": "Niestandardowe",
-      "Label": "Środowisko",
+      "Label": "Siedlisko",
       "Legend": "Kategorie",
       "Subtype": "Podtyp {type}",
-      "Title": "Skonfiguruj środowisko"
+      "Title": "Skonfiguruj siedlisko"
     },
     "Subtype": "{type} ({subtype})"
   },
@@ -3791,7 +3791,7 @@
   "DND5E.HitPointsMax": "Maks. ilość Punktów wytrzymałości",
   "DND5E.HitPointsMin": "Minimalna ilość Punktów wytrzymałości",
   "DND5E.HitPointsOverride": "Nadpisz maksymalne PW",
-  "DND5E.HitPointsOverrideHint": "Zastąp automatycznie obliczone Punkty wytrzymałości, ignorując PW z klas, premii i modyfikatorów ze zdolności.",
+  "DND5E.HitPointsOverrideHint": "Zastąp automatycznie obliczone Punkty wytrzymałości, ignorując PW z klas, premii i modyfikatora z Cechy.",
   "DND5E.HitPointsTemp": "Tymczasowe Punkty wytrzymałości",
   "DND5E.HitPointsTempShort": "Tymczasowe PW",
   "DND5E.HitPointsTempMax": "Tymczasowa maks. PW",
@@ -3808,23 +3808,23 @@
       "Increase": "Zwiększ"
     },
     "Available": "Dostępne {number}",
-    "Config": "Dostosuj Kości wytrzymałości",
+    "Config": "Dostosuj Kości punktów wytrzymałości",
     "Counted": {
-      "one": "{number} Kość wytrzymałości",
-      "other": "{number} Kości wytrzymałości",
-      "few": "{number} Kości wytrzymałości",
-      "many": "{number} Kości wytrzymałości"
+      "one": "{number} Kość punktów wytrzymałości",
+      "other": "{number} Kości punktów wytrzymałości",
+      "few": "{number} Kości punktów wytrzymałości",
+      "many": "{number} Kości punktów wytrzymałości"
     }
   },
-  "DND5E.HitDie": "Kość wytrzymałości",
-  "DND5E.HitDice": "Kości wytrzymałości",
-  "DND5E.HitDiceConfig": "Dostosuj Kości wytrzymałości",
-  "DND5E.HitDiceConfigHint": "Dostosuj pozostałe poziomy Kości wytrzymałości dla każdej klasy.",
-  "DND5E.HitDiceMax": "Maksymalne Kości wytrzymałości",
-  "DND5E.HitDiceRemaining": "Pozostałe Kości wytrzymałości",
-  "DND5E.HitDiceRoll": "Rzuć Kośćmi wytrzymałości",
-  "DND5E.HitDiceWarn": "{name} nie ma już dostępnych Kości wytrzymałości {formula}!",
-  "DND5E.HitDiceNPCWarn": "{name} nie ma już dostępnych Kości wytrzymałości!",
+  "DND5E.HitDie": "Kość punktów wytrzymałości",
+  "DND5E.HitDice": "Kości punktów wytrzymałości",
+  "DND5E.HitDiceConfig": "Dostosuj Kości punktów wytrzymałości",
+  "DND5E.HitDiceConfigHint": "Dostosuj pozostałe poziomy Kości punktów wytrzymałości dla każdej klasy.",
+  "DND5E.HitDiceMax": "Maksymalne Kości punktów wytrzymałości",
+  "DND5E.HitDiceRemaining": "Pozostałe Kości punktów wytrzymałości",
+  "DND5E.HitDiceRoll": "Rzuć Kośćmi punktów wytrzymałości",
+  "DND5E.HitDiceWarn": "{name} nie ma już dostępnych Kości punktów wytrzymałości {formula}!",
+  "DND5E.HitDiceNPCWarn": "{name} nie ma już dostępnych Kości punktów wytrzymałości!",
   "DND5E.Ideals": "Ideały",
   "DND5E.Identified": "Zidentyfikowany",
   "DND5E.Identifier": "Identyfikator",
@@ -3901,10 +3901,10 @@
   "DND5E.ItemFeatureProperties": "Właściwości zdolności",
   "DND5E.ItemFeatureSubtype": "Rodzaj {category}",
   "DND5E.ItemFeatureType": "Rodzaj zdolności",
-  "DND5E.ItemLootDetails": "Szczegóły przedmiotu",
-  "DND5E.ItemLootProperties": "Właściwości przedmiotu",
+  "DND5E.ItemLootDetails": "Szczegóły łupu",
+  "DND5E.ItemLootProperties": "Właściwości łupu",
   "DND5E.ItemLootSubtype": "Rodzaj {category}",
-  "DND5E.ItemLootType": "Rodzaj przedmiotu",
+  "DND5E.ItemLootType": "Rodzaj łupu",
   "DND5E.ItemName": "Nazwa przedmiotu",
   "DND5E.ItemNew": "Przedmiot: {type}",
   "DND5E.ItemRechargeCheck": "Test ładowania {name} - {result}",
@@ -3916,7 +3916,7 @@
   "DND5E.ItemRecoveryFormulaWarning": "{name} nie może odzyskać ładunków użyć. Nieprawidłowy wzór rzutu na odzyskiwanie \"{formula}\" ({uuid}).",
   "DND5E.ItemRequiredStr": "Wymagana Siła",
   "DND5E.Items": "Przedmioty",
-  "DND5E.ItemSiegeProperties": "Właściwości oblężenia",
+  "DND5E.ItemSiegeProperties": "Właściwości oblężnicze",
   "DND5E.ItemSpeciesDetails": "Szczegóły gatunku",
   "DND5E.ItemSpeciesDetailsLegacy": "Szczegóły rasy",
   "DND5E.ItemSubclassDetails": "Szczegóły podklasy",
@@ -4034,28 +4034,28 @@
     "Language": {
       "Aarakocra": "Aarakokrański",
       "Abyssal": "Otchłanny",
-      "Aquan": "Aquatyczny",
-      "Auran": "Aurański",
+      "Aquan": "Wodny",
+      "Auran": "Powietrzny",
       "Celestial": "Niebiański",
       "Common": "Wspólny",
       "CommonSign": "Wspólny język migowy",
       "DeepSpeech": "Głębiowy",
       "Draconic": "Smoczy",
-      "Druidic": "Druidzki",
+      "Druidic": "Druidyczny",
       "Dwarvish": "Krasnoludzki",
-      "Elvish": "Elficki",
+      "Elvish": "Elfi",
       "Giant": "Giganci",
       "Gith": "Githci",
       "Gnoll": "Gnolli",
       "Gnomish": "Gnomi",
-      "Goblin": "Goblin",
+      "Goblin": "Gobliński",
       "Halfling": "Niziołczy",
-      "Ignan": "Ignański",
+      "Ignan": "Płomienny",
       "Infernal": "Piekielny",
-      "Orc": "Ork",
+      "Orc": "Orczy",
       "Primordial": "Pierwotny",
       "Sylvan": "Leśny",
-      "Terran": "Terrański",
+      "Terran": "Ziemny",
       "ThievesCant": "Grypsera",
       "Undercommon": "Podwspólny"
     }
@@ -4063,17 +4063,17 @@
   "DND5E.Languages": "Języki",
   "DND5E.LegendaryAction": {
     "Description": "Użycia legendarnej akcji: {uses}. Natychmiast po zakończeniu tury innej istoty, {name} może wydać ładunek, aby wykonać jedną z poniższych akcji. {name} odzyskuje wszystkie wykorzystane ładunki na początku każdej swojej tury.",
-    "DescriptionLegacy": "{name} może wykonać {usesNamed}, wybierając jedną z poniższych opcji. Tylko jedna Akcja Legendarna może być wykonana na raz i tylko na końcu tury innej istoty. {name} odzyskuje wykorzystane Akcje Legendarne na początku swojej tury.",
+    "DescriptionLegacy": "{name} może wykonać {usesNamed}, wybierając jedną z poniższych opcji. Tylko jedna Akcja Legendarna może być wykonana naraz i tylko na końcu tury innej istoty. {name} odzyskuje wykorzystane Akcje Legendarne na początku swojej tury.",
     "Label": "Akcja Legendarna",
     "LabelPl": "Akcje legendarne",
     "LairUses": "{normal} ({lair} w Leżu)",
     "Max": "Maksymalna liczba akcji legendarnych",
     "Ordinal": {
-      "one": "{n} Legendarna Akcja",
-      "two": "{n} Legendarna Akcja",
-      "few": "{n} Akcje Legendarne",
-      "other": "{n} Legendarna Akcja",
-      "many": "{n} Akcji Legendarnych"
+      "one": "{n}. Legendarna Akcja",
+      "two": "{n}. Legendarna Akcja",
+      "few": "{n}. Legendarna Akcja",
+      "other": "{n}. Legendarna Akcja",
+      "many": "{n}. Legendarna Akcja"
     },
     "Remaining": "Pozostałe Akcje Legendarne",
     "Spent": "Wykorzystane Akcje Legendarne"
@@ -4090,11 +4090,11 @@
     "LairUses": "{normal}/dzień, lub {lair}/dzień w Leżu",
     "Max": "Maksymalne Legendarne Odporności",
     "Ordinal": {
-      "one": "{n} Legendarna Odporność",
-      "two": "{n} Legendarna Odporność",
-      "few": "{n} Legendarne Odporności",
-      "other": "{n} Legendarna Odporność",
-      "many": "{n} Legendarnych Odporności"
+      "one": "{n}. Legendarna Odporność",
+      "two": "{n}. Legendarna Odporność",
+      "few": "{n}. Legendarna Odporność",
+      "other": "{n}. Legendarna Odporność",
+      "many": "{n}. Legendarna Odporność"
     },
     "Remaining": "Pozostałe Legendarne Odporności",
     "Resisted": "Użyto Legendarnej Odporności",
@@ -4161,7 +4161,7 @@
       },
       "traits": {
         "important": {
-          "hint": "Ważni bohaterowie niezależni śledzą rzuty śmierci, Kości Wytrzymałości i lojalność (jeśli włączone). Każdy NPC z poziomami klasy jest uważany za ważny niezależnie od tego ustawienia.",
+          "hint": "Ważni bohaterowie niezależni śledzą rzuty przeciw śmierci, Kości punktów wytrzymałości i lojalność (jeśli włączone). Każdy BN z poziomami klasy jest uważany za ważny niezależnie od tego ustawienia.",
           "label": "Ważny BN"
         }
       }
@@ -4227,12 +4227,12 @@
         "level": {
           "display": "Poziom {level}+",
           "displayLegacy": "{levelOrdinal} poziom",
-          "hint": "Poziom postaci lub klasy wymagany do wybrania tej właściwości podczas awansu.",
+          "hint": "Poziom postaci lub klasy wymagany do wybrania tej zdolności podczas awansu.",
           "label": "Wymagany poziom"
         },
         "repeatable": {
           "display": "Jeszcze niewybrany",
-          "hint": "Tą właściwość można wybrać więcej niż raz.",
+          "hint": "Tę zdolność można wybrać więcej niż raz.",
           "label": "Powtarzalny"
         }
       }
@@ -4244,14 +4244,14 @@
     },
     "Warning": {
       "InvalidLevel": "musi być co najmniej na poziomie {level}",
-      "Message": "{actor} {requirements}, aby wybrać ten {type}.",
+      "Message": "{actor} {requirements}, aby wybrać: {type}.",
       "MissingItem": "musi poprzednio wybrać {items}",
       "NotRepeatable": "nie może wcześniej wybrać {name}"
     }
   },
   "DND5E.Price": "Cena",
   "DND5E.Proficiency": "Biegłość",
-  "DND5E.ProficiencyBonus": "Premia do biegłości",
+  "DND5E.ProficiencyBonus": "Premia z biegłości",
   "DND5E.ProficiencyBonusAbbr": "PB",
   "DND5E.ProficiencyConfigurationHint": "Skonfiguruj biegłość i premie.",
   "DND5E.ProficiencyConfigureTitle": "Skonfiguruj {label}",
@@ -4275,11 +4275,11 @@
         "label": "Zasięg",
         "long": {
           "label": "Daleki Zasięg",
-          "hint": "Daleki zasięg ataku broni, jeśli broń ma tą właściwość."
+          "hint": "Daleki zasięg ataku broni, jeśli broń ma tę właściwość."
         },
         "override": {
           "label": "Nadpisz zasięg",
-          "hint": "Korzystaj z powyższego zasięgu podczas korzystania z aktywności."
+          "hint": "Podczas korzystania z tej aktywności użyj tego zasięgu zamiast zasięgu przedmiotu."
         },
         "reach": {
           "label": "Dalekosiężna"
@@ -4341,8 +4341,8 @@
     "DIFFICULTTERRAIN": {
       "FIELDS": {
         "ignoredDispositions": {
-          "hint": "Ten trudny teren nie spowalnia tokenów z tymi dyspozycjami.",
-          "label": "Zignorowane dyspozycje"
+          "hint": "Ten trudny teren nie spowalnia tokenów o tych nastawieniach.",
+          "label": "Ignorowane nastawienia"
         },
         "magical": {
           "hint": "Ten trudny teren jest tworzony przez efekt magiczny.",
@@ -4410,7 +4410,7 @@
         },
         "tiles": {
           "ids": {
-            "label": "Pola"
+            "label": "Kafelki"
           }
         },
         "time": {
@@ -4438,7 +4438,7 @@
         "Variable": "Zmienny (czas obrotu o 90˚)"
       },
       "Warning": {
-        "RecursiveRegion": "Nie można obrócić tego samego obszaru, który zawiera to zachowanie."
+        "RecursiveRegion": "Nie można obrócić tego samego regionu, który zawiera to zachowanie."
       }
     }
   },
@@ -4447,7 +4447,7 @@
       "AddModifier": "Dodaj modyfikator z renomy",
       "DeleteModifier": "Usuń modyfikator z renomy"
     },
-    "Empty": "Brak modyfikatorów ze sławy. Użyj przycisku <i class=\"fas fa-plus\"></i> powyżej, aby dodać nowy.",
+    "Empty": "Brak modyfikatorów renomy. Użyj przycisku <i class=\"fas fa-plus\"></i> powyżej, aby dodać nowy.",
     "FIELDS": {
       "modifiers": {
         "element": {
@@ -4483,20 +4483,20 @@
     },
     "HitDice": {
       "AutoSpend": {
-        "Hint": "Automatycznie wydawaj Kości Wytrzymałości, aż się skończą lub zdrowie będzie pełne.",
+        "Hint": "Automatycznie wydawaj Kości punktów wytrzymałości, aż się skończą lub zdrowie będzie pełne.",
         "Label": "Automatyczne wydawanie KW"
       },
-      "None": "Brak Kości Wytrzymałości do rzucenia podczas tego odpoczynku.",
+      "None": "Brak Kości punktów wytrzymałości do rzucenia podczas tego odpoczynku.",
       "Select": "Wybierz kości do rzutu"
     },
     "Label": "Odpoczynek",
     "Long": {
       "Abbreviation": "DO",
       "Hint": {
-        "Group": "Przy długim odpoczynku członkowie grupy zregenerują PW, Kości wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów.",
-        "GroupLegacy": "Przy długim odpoczynku członkowie grupy zregenerują PW, połowę wszystkich Kości Wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów.",
-        "Normal": "Przy długim odpoczynku zregenerujesz PW, Kości wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów.",
-        "NormalLegacy": "Przy długim odpoczynku zregenerujesz PW, połowę wszystkich Kości Wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów."
+        "Group": "Przy długim odpoczynku członkowie grupy zregenerują PW, Kości punktów wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów.",
+        "GroupLegacy": "Przy długim odpoczynku członkowie grupy zregenerują PW, połowę wszystkich Kości punktów wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów.",
+        "Normal": "Przy długim odpoczynku zregenerujesz PW, Kości punktów wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów.",
+        "NormalLegacy": "Przy długim odpoczynku zregenerujesz PW, połowę wszystkich Kości punktów wytrzymałości, zasoby klasowe, ładunki użycia przedmiotów i komórki czarów."
       },
       "Label": "Długi Odpoczynek",
       "LabelShort": "Dł. Odp.",
@@ -4529,14 +4529,14 @@
     "Short": {
       "Abbreviation": "KO",
       "Hint": {
-        "Group": "Podczas krótkiego odpoczynku członkowie grupy mogą wydać Kości Wytrzymałości i odzyskać ładunki użyć przedmiotów.",
-        "Normal": "Podczas krótkiego odpoczynku możesz wydać pozostałe Kości Wytrzymałości i odzyskać ładunki użyć przedmiotów."
+        "Group": "Podczas krótkiego odpoczynku członkowie grupy mogą wydać Kości punktów wytrzymałości i odzyskać ładunki użyć przedmiotów.",
+        "Normal": "Podczas krótkiego odpoczynku możesz wydać pozostałe Kości punktów wytrzymałości i odzyskać ładunki użyć przedmiotów."
       },
       "Label": "Krótki Odpoczynek",
       "LabelShort": "Kr. odpoczynek",
       "Recovery": "Odzyskanie po krótkim odpoczynku",
       "Result": {
-        "Full": "{name} kończy krótki odpoczynek, wydając {dice} Kości Wytrzymałości, aby odzyskać {health} Punktów Wytrzymałości.",
+        "Full": "{name} kończy krótki odpoczynek. Wydaje {dice} i odzyskuje {health}.",
         "Short": "{name} kończy krótki odpoczynek."
       }
     },
@@ -4761,11 +4761,11 @@
       }
     },
     "Range": {
-      "Label": "Rzut na zasięg",
+      "Label": "Zakres rzutu",
       "Maximum": "Maksymalny rzut",
       "Minimum": "Minimalny rzut"
     },
-    "Section": "Rzuty na {label}",
+    "Section": "Rzuty ({label})",
     "Status": "Status"
   },
   "DND5E.Roll": "Rzut",
@@ -4843,13 +4843,13 @@
       "effects": {
         "onSave": {
           "label": "Zawsze stosuj",
-          "hint": "Efekt ten będzie zawsze stosowany, nawet jeśli cel zda rzut obronny."
+          "hint": "Efekt ten będzie zawsze stosowany, nawet jeśli cel odniesie sukces w rzucie obronnym."
         }
       },
       "save": {
         "label": "Szczegóły rzutu obronnego",
         "ability": {
-          "label": "Cechy wyzwań",
+          "label": "Cechy rzutu obronnego",
           "hint": "Cechy, na które można wykonać rzut obronny."
         },
         "bonus": {
@@ -4863,7 +4863,7 @@
           },
           "calculation": {
             "label": "Obliczanie ST",
-            "hint": "Metoda lub zdolność używana do obliczania stopnia trudności."
+            "hint": "Metoda lub Cecha używana do obliczania stopnia trudności."
           },
           "formula": {
             "label": "Wzór rzutu na ST",
@@ -4887,7 +4887,7 @@
       "many": "Rzutów obronnych"
     }
   },
-  "DND5E.SaveGlobalBonusHint": "Premia ta dotyczy wszystkich rzutów obronnych wykonywaych przez tego Aktora.",
+  "DND5E.SaveGlobalBonusHint": "Premia ta dotyczy wszystkich rzutów obronnych wykonywanych przez tego Aktora.",
   "DND5E.Scroll": {
     "CreateFrom": "Stwórz zwój z czaru {spell}",
     "CreateScroll": "Stwórz zwój",
@@ -4907,7 +4907,7 @@
   "DND5E.SensesConfigHint": "Skonfiguruj wszelkie specjalne zdolności oparte na zmysłach, które posiada ten Aktor.",
   "DND5E.SenseDarkvision": "Widzenie w ciemności",
   "DND5E.SenseBlindsight": "Ślepowidzenie",
-  "DND5E.SenseTremorsense": "Wyczucie drgań",
+  "DND5E.SenseTremorsense": "Wyczuwanie drgań",
   "DND5E.SenseTruesight": "Prawdziwe widzenie",
   "DND5E.SenseUnits": "Jednostki",
   "DND5E.SenseSpecial": "Specjalne zmysły",
@@ -5034,7 +5034,7 @@
   "DND5E.SkillBonuses": "Premie do umiejętności",
   "DND5E.SkillBonusPassive": "Premia pasywna",
   "DND5E.SkillConfigurationHint": "Skonfiguruj biegłości i premie umiejętności.",
-  "DND5E.SkillGlobalBonusCheckHint": "Tą premię stosuje się do wszystkich testów umiejętności wykonywanych przez tego Aktora.",
+  "DND5E.SkillGlobalBonusCheckHint": "Tę premię stosuje się do wszystkich testów umiejętności wykonywanych przez tego Aktora.",
   "DND5E.SkillModifierHint": "Modyfikator z {skill}",
   "DND5E.SkillPassiveHint": "Pasywna {skill}",
   "DND5E.SkillPassiveSpecificHint": "Pasywna {ability} ({skill})",
@@ -5096,14 +5096,14 @@
   "DND5E.SpeedSpecial": "Ruch specjalny",
   "DND5E.SPELL": {
     "Embed": {
-      "CastingTimeTrigger": "{castingTime}, które zajmują {trigger}",
+      "CastingTimeTrigger": "{castingTime}, którą wykonujesz, {trigger}",
       "Tag": {
         "Cantrip": "Sztuczka szkoły {school}",
         "CantripLegacy": "Sztuczka szkoły {school}",
         "Classes": "{levelSchool} ({classes})",
-        "Leveled": "{Level}. krąg szkoły {school}",
-        "LeveledLegacy": "{levelOrdinal}-krąg szkoły {school}",
-        "Ritual": "{levelSchool} (ritual)"
+        "Leveled": "{level}. krąg szkoły {school}",
+        "LeveledLegacy": "{levelOrdinal} krąg szkoły {school}",
+        "Ritual": "{levelSchool} (rytuał)"
       }
     }
   },
@@ -5113,7 +5113,7 @@
   "DND5E.SpellAttackBonus": "Premia do ataku czarem",
   "DND5E.SpellCantrip": "Sztuczka",
   "DND5E.SpellCastConsume": "Zużyć komórkę czarów?",
-  "DND5E.SpellCastNoSlots": "Nie masz dostępnych komórek czarów {level}. poziomu, by rzucić {name}",
+  "DND5E.SpellCastNoSlots": "Nie masz dostępnych komórek czarów ({level}), by rzucić {name}",
   "DND5E.SpellCastNoSlotsLeft": "Nie masz dostępnych komórek czarów by rzucić {name}!",
   "DND5E.SpellCastTime": "Czas rzucania",
   "DND5E.SpellCastUpcast": "Rzut z kręgu",
@@ -5123,7 +5123,7 @@
   "DND5E.SPELLCASTING": {
     "METHODS": {
       "AtWill": {
-        "label": "Natychmiastowy"
+        "label": "Do woli"
       },
       "Innate": {
         "label": "Wrodzone czarowanie"
@@ -5201,8 +5201,8 @@
   "DND5E.SpellLevel7": "7. krąg",
   "DND5E.SpellLevel8": "8. krąg",
   "DND5E.SpellLevel9": "9. krąg",
-  "DND5E.SpellLevelSpell": "{level}. ({n} komórek)",
-  "DND5E.SpellLevelPact": "Komórka paktu [{level}. krąg] ({n} komórek)",
+  "DND5E.SpellLevelSpell": "{level} (komórki: {n})",
+  "DND5E.SpellLevelPact": "Komórka paktu [{level}. krąg] (komórki: {n})",
   "DND5E.SpellMaterials": "Komponenty materialne",
   "DND5E.SpellMaterialsConsumed": "Zużyj komponenty",
   "DND5E.SpellMaterialsCost": "Koszt komponentów",
@@ -5210,7 +5210,7 @@
   "DND5E.SpellMaterialsSupply": "Zapas komponentów",
   "DND5E.SpellName": "Nazwa czaru",
   "DND5E.SpellNone": "Brak",
-  "DND5E.SpellPrepAtWill": "Natychmiastowy",
+  "DND5E.SpellPrepAtWill": "Do woli",
   "DND5E.SpellPrepInnate": "Wrodzone czarowanie",
   "DND5E.SpellPrepRitual": "Tylko jako rytuał",
   "DND5E.SpellPrepPrepared": "Przygotowany",
@@ -5229,15 +5229,15 @@
   "DND5E.SpellProgOverride": "Nadpisz komórki czarów",
   "DND5E.SpellProgPact": "Magia Paktu",
   "DND5E.SpellProgThird": "Częściowo czarujący",
-  "DND5E.SpellProgression": "Postęp czaru",
+  "DND5E.SpellProgression": "Rozwój rzucania czarów",
   "DND5E.SpellsSearch": "Szukaj czarów",
   "DND5E.SpellSchool": "Szkoła magii",
   "DND5E.SpellScroll": "Magiczny zwój z czarem",
   "DND5E.SpellSlotExpended": "Wydana komórka czarów",
-  "DND5E.SpellSlotN.one": "{n} komórka czarów",
-  "DND5E.SpellSlotN.two": "{n} komórka czarów",
-  "DND5E.SpellSlotN.few": "{n} komórek czarów",
-  "DND5E.SpellSlotN.other": "{n} komórka czarów",
+  "DND5E.SpellSlotN.one": "{n}. komórka czarów",
+  "DND5E.SpellSlotN.two": "{n}. komórka czarów",
+  "DND5E.SpellSlotN.few": "{n}. komórka czarów",
+  "DND5E.SpellSlotN.other": "{n}. komórka czarów",
   "DND5E.SpellSlotTemporary": "Tymczasowa komórka czarów",
   "DND5E.SpellSlotsN.one": "Komórki {n}. kręgu",
   "DND5E.SpellSlotsN.two": "Komórki {n}. kręgu",
@@ -5309,8 +5309,8 @@
           "hint": "Dodatkowe obrażenia zadawane przez ataki tej istoty."
         },
         "hd": {
-          "label": "Bonusowe Kości Wytrzymałości",
-          "hint": "Dodatkowe Kości wytrzymałości dodane ponad te pochodzące ze wzoru rzutu na HP w statystykach istoty. Mogą być używane tylko podczas przyzywania aktorów NPC."
+          "label": "Dodatkowe Kości punktów wytrzymałości",
+          "hint": "Dodatkowe Kości punktów wytrzymałości dodane ponad te pochodzące ze wzoru rzutu na PW w statystykach istoty. Mogą być używane tylko podczas przyzywania aktorów BN."
         },
         "healing": {
           "label": "Premia do leczenia",
@@ -5318,7 +5318,7 @@
         },
         "hp": {
           "label": "Premia do Punktów wytrzymałości",
-          "hint": "Dodatkowe Punkty Wytrzymałości dodawane istocie ponad to, co określono w jej bloku statystyk."
+          "hint": "Dodatkowe Punkty wytrzymałości dodawane istocie ponad to, co określono w jej bloku statystyk."
         },
         "saveDamage": {
           "label": "Premia do obrażeń wymagających rzutu obronnego",
@@ -5344,7 +5344,7 @@
       "match": {
         "ability": {
           "label": "Dopasuj Cechę",
-          "hint": "Specyficzna zdolność do użycia podczas dopasowywania ataków i ST rzutów obronnych."
+          "hint": "Konkretna Cecha używana podczas dopasowywania ataków i ST rzutów obronnych."
         },
         "attacks": {
           "label": "Dopasuj ataki",
@@ -5360,7 +5360,7 @@
         },
         "saves": {
           "label": "Dopasuj rzuty obronne",
-          "hint": "Zmodyfikuj wartości rzutów obronnych przyzwanej istoty, aby odpowiadały wartościom przyzywającego."
+          "hint": "Zmodyfikuj ST rzutów obronnych przeciw zdolnościom przyzwanej istoty, aby odpowiadały ST przyzywającego."
         }
       },
       "profiles": {
@@ -5405,7 +5405,7 @@
         },
         "mode": {
           "label": "Tryb",
-          "hint": "Określa, w jaki sposób określane są istoty, które mają zostać przyzwane.",
+          "hint": "Określa, w jaki sposób wskazywane są istoty, które mają zostać przyzwane.",
           "CR": "Według stopnia wyzwania i rodzaju istoty",
           "Direct": "Według bezpośredniego odnośnika"
         },
@@ -5426,7 +5426,7 @@
     },
     "CreatureChanges": {
       "Label": "Zmiany w istocie",
-      "Hint": "Zmiany, które zostaną wprowadzone w przyzwanej istocie. Wszelkie odnośniki @ użyte w poniższych wzorach będą oparte na statystykach istoty przyzywającej. Do statystyk przyzwanych istot można odwoływać się za pomocą @summon (np. @summon.attributes.hd.max, aby odwołać się do liczby Kości Wytrzymałości istoty)."
+      "Hint": "Zmiany, które zostaną wprowadzone w przyzwanej istocie. Wszelkie odnośniki @ użyte w poniższych wzorach będą oparte na statystykach istoty przyzywającej. Do statystyk przyzwanych istot można odwoływać się za pomocą @summon (np. @summon.attributes.hd.max, aby odwołać się do liczby Kości punktów wytrzymałości istoty)."
     },
     "DamageChanges": {
       "Label": "Zmiany w obrażeniach"
@@ -5444,7 +5444,7 @@
       },
       "ChallengeRatingLabel": "Stopień wyzwania {cr} lub niższy",
       "DropHint": "Upuść istotę tutaj",
-      "Empty": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej aby stworzyć profil.",
+      "Empty": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej, aby stworzyć profil.",
       "EmptyDrop": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej, aby dodać profil lub upuść istotę, aby ją przyzwać."
     },
     "SECTIONS": {
@@ -5454,7 +5454,7 @@
     },
     "Title": "Przyzwanie",
     "Warning": {
-      "NoOwnership": "Musisz mieć własność '{actor}', aby go przyzwać.",
+      "NoOwnership": "Musisz mieć prawa właściciela aktora '{actor}', aby go przyzwać.",
       "NoProfile": "Nie można znaleźć profilu przyzwania {profileId} w '{item}'.",
       "PlaceTokens": "Błąd podczas umieszczania istot przyzwanych na scenie.",
       "Wildcard": "Musisz mieć uprawnienia \"Użyj przeglądarki plików\", aby przyzywać istoty ze zmiennymi grafikami."
@@ -5496,7 +5496,7 @@
     },
     "Title": "Spis treści",
     "Type": {
-      "Appendix": "Załącznik",
+      "Appendix": "Dodatek",
       "Chapter": "Rozdział",
       "Header": "Nagłówek",
       "Special": "Specjalny"
@@ -5536,7 +5536,7 @@
           },
           "type": {
             "label": "Typ celu",
-            "hint": "Rodzaj celów, które mogą zostać objęte (np. istoty, przedmioty, pola)."
+            "hint": "Rodzaj celów, które mogą zostać objęte (np. istoty, obiekty, przestrzenie)."
           }
         },
         "override": {
@@ -5559,7 +5559,7 @@
           },
           "height": {
             "label": "Wysokość obszaru",
-            "hint": "Wysokość cylindra, jeśli dotyczy."
+            "hint": "Wysokość walca, jeśli dotyczy."
           },
           "size": {
             "label": "Rozmiar obszaru",
@@ -5579,7 +5579,7 @@
           },
           "width": {
             "label": "Szerokość obszaru",
-            "hint": "Szerokość linii, jeśli dotyczy."
+            "hint": "Szerokość prostej, jeśli dotyczy."
           }
         }
       }
@@ -5618,7 +5618,7 @@
           "one": "stożek",
           "other": "stożków",
           "oneSized": "Stożek {sizes}",
-          "otherSized": "{Number} stożków {sizes}",
+          "otherSized": "{number} stożków {sizes}",
           "few": "stożki",
           "many": "stożków"
         }
@@ -5707,7 +5707,7 @@
         "Label": "Obiekt",
         "Counted": {
           "any": "dowolne obiekty",
-          "each": "każdy objekt",
+          "each": "każdy obiekt",
           "every": "wszystkie obiekty",
           "one": "obiekt",
           "other": "obiektów",
@@ -5732,7 +5732,7 @@
           "one": "pierścień",
           "other": "pierścieni",
           "oneSized": "Pierścień {sizes}",
-          "otherSized": "{number} Pierścienie {sizes}",
+          "otherSized": "{number} pierścieni {sizes}",
           "few": "pierścienie",
           "many": "pierścieni"
         }
@@ -5859,7 +5859,7 @@
   "DND5E.TargetPl": "Cele",
   "DND5E.TargetType": "Typ celu",
   "DND5E.TargetTypeArea": "Obszar",
-  "DND5E.TargetTypeIndividual": "Jednostka",
+  "DND5E.TargetTypeIndividual": "Pojedyncze cele",
   "DND5E.TargetUnits": "Jednostki działania obszarowego",
   "DND5E.TargetValue": "Docelowa odległość lub ilość",
   "DND5E.TargetWidth": "Szerokość prostej",
@@ -5890,7 +5890,7 @@
       "LightDimRadius": "Promień słabego światła"
     },
     "LockScale": {
-      "Hint": "Zapobiegaj dostosowywaniu skali tokena, jeśli rozmiar aktora jest Mały.",
+      "Hint": "Zapobiegaj dostosowywaniu skali tokena, jeśli aktor ma rozmiar Mały.",
       "Label": "Zablokuj skalę"
     },
     "LockSize": {
@@ -6163,7 +6163,7 @@
       },
       "ChallengeRatingLabel": "Stopień wyzwania {cr} lub niższy",
       "DropHint": "Upuść istotę tutaj",
-      "Empty": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej aby stworzyć profil.",
+      "Empty": "Kliknij przycisk <i class=\"fas fa-plus\"></i> powyżej, aby stworzyć profil.",
       "Label": "Profil przemiany"
     },
     "SECTIONS": {
@@ -6178,7 +6178,7 @@
           "Label": "Wszystkie efekty"
         },
         "Background": {
-          "Label": "Efekty w tle"
+          "Label": "Efekty pochodzenia"
         },
         "Class": {
           "Label": "Efekty klasowe"
@@ -6249,7 +6249,7 @@
           "Label": "Biegłość w posługiwaniu się wyposażeniem"
         },
         "Health": {
-          "Label": "Punkty wytrzymałości i Kości wytrzymałości"
+          "Label": "Punkty wytrzymałości i Kości punktów wytrzymałości"
         },
         "Languages": {
           "Label": "Języki"
@@ -6259,11 +6259,11 @@
           "Label": "Cechy umysłowe"
         },
         "Physical": {
-          "Hint": "Zachowaj wartości Siły, Zręczności i Wytrzymałości.",
+          "Hint": "Zachowaj wartości Siły, Zręczności i Kondycji.",
           "Label": "Cechy fizyczne"
         },
         "Proficiency": {
-          "Label": "Premia do biegłości"
+          "Label": "Premia z biegłości"
         },
         "Resistances": {
           "Label": "Odporności na obrażenia"
@@ -6285,7 +6285,7 @@
           "Label": "Tymcz. PW"
         },
         "Vision": {
-          "Label": "Wizja"
+          "Label": "Widzenie"
         }
       },
       "Merge": {
@@ -6457,13 +6457,13 @@
           "short": {
             "one": "{number} stóp sześciennych",
             "other": "{number} stóp sześciennych",
-            "few": "{number} stóp sześciennych",
+            "few": "{number} stopy sześcienne",
             "many": "{number} stóp sześciennych"
           },
           "long": {
             "one": "{number} stopa sześcienna",
             "other": "{number} stóp sześciennych",
-            "few": "{number} stóp sześciennych",
+            "few": "{number} stopy sześcienne",
             "many": "{number} stóp sześciennych"
           }
         }
@@ -6524,8 +6524,8 @@
             "many": "{number} tn"
           },
           "long": {
-            "one": "{number} tona",
-            "other": "{number} ton",
+            "one": "{number} tona imperialna",
+            "other": "{number} ton imperialnych",
             "few": "{number} tony imperialne",
             "many": "{number} ton imperialnych"
           }
@@ -6659,7 +6659,7 @@
         }
       }
     },
-    "Hint": "Wykonaj dowolny rzut lub wskaż, ze wykonano inną akcję, która nie jest z pośród pozostałych typów aktywności.",
+    "Hint": "Wykonaj dowolny rzut lub wskaż, że wykonano inną akcję, która nie pasuje do pozostałych typów aktywności.",
     "Title": "Użycie"
   },
   "DND5E.Value": "Wartość",
@@ -6675,19 +6675,19 @@
         "Increase": "Zwiększ"
       },
       "Drop": {
-        "Animal": "Upuść zwierze zaprzęgowe",
-        "Crew": "Upuść załogę",
-        "Passengers": "Upuść pasażerów"
+        "Animal": "Upuść tutaj zwierzę zaprzęgowe",
+        "Crew": "Upuść tutaj załogę",
+        "Passengers": "Upuść tutaj pasażerów"
       },
       "Uncrew": "Usuń załogę"
     },
     "Actions": {
       "Ordinal": {
-        "one": "{n} Akcja",
-        "two": "{n} Akcja",
-        "few": "{n} Akcje",
-        "other": "{n} Akcja",
-        "many": "{n} Akcji"
+        "one": "{n}. Akcja",
+        "two": "{n}. Akcja",
+        "few": "{n}. Akcja",
+        "other": "{n}. Akcja",
+        "many": "{n}. Akcja"
       }
     },
     "Activation": {
@@ -6699,7 +6699,7 @@
       "Assigned": "Przydzielony",
       "Label": "Załoga",
       "Passengers": "Pasażerowie",
-      "Unassigned": "Nie przydzielony"
+      "Unassigned": "Nieprzydzielony"
     },
     "FIELDS": {
       "attributes": {
@@ -6779,7 +6779,7 @@
         "hp": {
           "label": "Punkty wytrzymałości",
           "conditions": {
-            "label": "Stany wpływające na HP"
+            "label": "Stany wpływające na PW"
           },
           "dt": {
             "label": "Próg obrażeń"
@@ -6832,7 +6832,7 @@
   "DND5E.VsDC": "kontra ST.",
   "DND5E.Vulnerabilities": "Podatności",
   "DND5E.WarnBadACFormula": "Podany wzór rzutu na KP '{formula}' nie mógł zostać obliczony.",
-  "DND5E.WarnCantAddMultipleAdvancements": "Obecnie nie jest możliwe dodanie na raz wielu przedmiotów z awansami do Aktora. Dodaj je pojedynczo.",
+  "DND5E.WarnCantAddMultipleAdvancements": "Obecnie nie jest możliwe dodanie naraz wielu przedmiotów z awansami do Aktora. Dodaj je pojedynczo.",
   "DND5E.WarnMultipleArmor": "Założono więcej niż jedną zbroję, kalkulacja KP może być nieprawidłowa.",
   "DND5E.WarnMultipleShields": "Wyposażono więcej niż jedną tarczę, kalkulacja KP może być nieprawidłowa.",
   "DND5E.WEAPON": {
@@ -6888,11 +6888,11 @@
       },
       "mastery": {
         "label": "Mistrzostwo",
-        "hint": "Specjalna zdolność broni odblokowana dla postaci, które posiadają Mistrzostwo Broni lub powiązaną zdolność."
+        "hint": "Specjalna zdolność broni odblokowana dla postaci, które posiadają Mistrzostwo broni lub powiązaną zdolność."
       }
     },
     "Mastery": {
-      "Label": "Mistrzostwo Broni",
+      "Label": "Mistrzostwo broni",
       "Flavor": "Mistrzostwo",
       "Cleave": "Szerokie cięcie",
       "Graze": "Draśnięcie",
@@ -6909,7 +6909,7 @@
   "DND5E.WeaponMartialM": "Żołnierska biała",
   "DND5E.WeaponMartialProficiency": "Żołnierskie",
   "DND5E.WeaponMartialR": "Żołnierska dystansowa",
-  "DND5E.WeaponNatural": "Natualna (atak wręcz)",
+  "DND5E.WeaponNatural": "Naturalna (atak wręcz)",
   "DND5E.WeaponSiege": "Broń oblężnicza",
   "DND5E.WeaponSimpleM": "Prosta biała",
   "DND5E.WeaponSimpleProficiency": "Proste",
@@ -6970,12 +6970,12 @@
     "DamageLong": "obrażenia {damage}",
     "DamageShort": "{formula} {type}",
     "DC": "ST {dc} {check}",
-    "DCPassiveShort": "ST {dc} pasywnego {check}",
-    "DCPassiveLong": "pasywny {check} wynik {dc} lub wyższy",
+    "DCPassiveShort": "pasywna wartość {dc}: {check}",
+    "DCPassiveLong": "pasywna wartość {dc} lub wyższa: {check}",
     "ItemActivity": "{item} ({activity})",
     "NoActorWarning": "Nie znaleziono wybranego ani przypisanego Aktora do wykonania tego rzutu.",
-    "PassiveShort": "pasywny {check}",
-    "PassiveLong": "wynik pasywny {check}",
+    "PassiveShort": "pasywna wartość: {check}",
+    "PassiveLong": "pasywna wartość: {check}",
     "RequestRoll": "Żądaj rzutu",
     "RollRequest": "Żądanie rzutu",
     "SaveShort": "{save}",
@@ -7014,7 +7014,7 @@
     "StatusAntimagic": "Antymagia",
     "StatusBleeding": "Krwawienie",
     "StatusBloodied": "Zakrwawiony",
-    "StatusBurning": "Palący się",
+    "StatusBurning": "Płonący",
     "StatusBurrowing": "Ryjący",
     "StatusConcentrating": "Skoncentrowany",
     "StatusCursed": "Przeklęty",
@@ -7023,10 +7023,10 @@
     "StatusDodging": "Unikający",
     "StatusEncumbered": "Obciążony",
     "StatusEthereal": "Eteryczny",
-    "StatusExceedingCarryingCapacity": "Przekroczenie nośności",
+    "StatusExceedingCarryingCapacity": "Przekroczenie udźwigu",
     "StatusFalling": "Spadający",
     "StatusFlying": "Latający",
-    "StatusHalfCover": "Połowa osłony",
+    "StatusHalfCover": "Połowiczna osłona",
     "StatusHeavilyEncumbered": "Mocno obciążony",
     "StatusHiding": "Ukrywający się",
     "StatusHovering": "Unoszący się",
@@ -7038,7 +7038,7 @@
     "StatusSuffocation": "Duszenie",
     "StatusSurprised": "Zaskoczony",
     "StatusThreeQuartersCover": "Osłona na trzy czwarte",
-    "StatusTotalCover": "Osłona całkowita",
+    "StatusTotalCover": "Całkowita osłona",
     "StatusTransformed": "Przekształcony"
   },
   "TYPES.JournalEntryPage.class": "Podsumowanie klasy",
@@ -7064,7 +7064,7 @@
           },
           "subclass": {
             "label": "Wprowadzenie do podklasy",
-            "hint": "Wstęp, który będzie wyświetlany przed archetypami tej klasy."
+            "hint": "Wstęp, który będzie wyświetlany przed podklasami tej klasy."
           },
           "value": {
             "label": "Wprowadzenie",
@@ -7090,20 +7090,20 @@
       "Features": {
         "DescriptionLegacy": "Jako {lowercaseName} zyskujesz następujące korzyści, które są podsumowane w tabeli {name}.",
         "DescriptionModern": "Jako {name} otrzymujesz następujące korzyści z klasy po osiągnięciu określonych poziomów {name}. Te zdolności są wymienione w tabeli korzyści {name}.",
-        "Header": "Właściwości klasy",
+        "Header": "Zdolności klasy",
         "Name": "Poziom {level}: {name}"
       },
       "HitPoints": {
         "Header": "Punkty wytrzymałości",
-        "HitDiceLegacy": "<strong>Kości wytrzymałości:</strong> {dice} na poziom {class}",
+        "HitDiceLegacy": "<strong>Kości punktów wytrzymałości:</strong> {dice} na poziom {class}",
         "HitDiceModern": "{dice} na poziom {class}",
         "Level1": "<strong>Punkty wytrzymałości na 1. poziomie:</strong> {max} + twój modyfikator z Kondycji",
         "LevelX": "<strong>Punkty wytrzymałości na wyższych poziomach:</strong> {dice} (lub {average}) + twój modyfikator z Kondycji na poziom {class} powyżej 1"
       },
       "ItemHint": "Upuść klasę tutaj",
       "NoValidClass": "Nie wybrano prawidłowej klasy, naciśnij przycisk edycji, aby dodać klasę.",
-      "OptionalFeaturesCaption": "Opcjonalne właściwości klasy",
-      "OptionalFeaturesDescription": "Następująca sekcja zawiera opcjonalne właściwości {class}. Właściwości te nie są przyznawane automatycznie i możesz wybrać jedną, niektóre lub wszystkie z nich według uznania MP.",
+      "OptionalFeaturesCaption": "Opcjonalne zdolności klasy",
+      "OptionalFeaturesDescription": "Ta sekcja zawiera opcjonalne zdolności: {class}. Zdolności te nie są przyznawane automatycznie i możesz wybrać jedną, niektóre lub wszystkie z nich według uznania MP.",
       "SpellSlotLevel": "Krąg komórki czarów",
       "SpellSlots": "Komórki czarów",
       "SpellSlotsPerSpellLevel": "—Komórki poszczególnych kręgów—",
@@ -7114,7 +7114,7 @@
       },
       "SubclassHint": "Upuść podklasy tutaj",
       "TableCaption": "{class}",
-      "TableOptionalCaption": "Opcjonalne właściwości {class}",
+      "TableOptionalCaption": "Opcjonalne zdolności: {class}",
       "Traits": {
         "Caption": "Podstawowe cechy {class}",
         "Header": "Biegłości"
@@ -7132,7 +7132,7 @@
         "None": "Bez grupowania",
         "School": "Według szkoły"
       },
-      "IdentifierHint": "Identyfikator powinien być zgodny z identyfikatorem zdefiniowanym w powiązanym dokumencie, jeśli dotyczy. Na przykład podczas tworzenia listy czarów dla klasy Maga, identyfikatorem powinien być \"mag\".",
+      "IdentifierHint": "Identyfikator powinien być zgodny z identyfikatorem zdefiniowanym w powiązanym dokumencie, jeśli dotyczy. Na przykład podczas tworzenia listy czarów dla klasy Maga, identyfikatorem powinien być \"wizard\".",
       "Type": {
         "Label": "Rodzaj listy czarów",
         "Other": "Bez kategorii"
@@ -7149,7 +7149,7 @@
         "description": {
           "value": {
             "label": "Wprowadzenie",
-            "hint": "Opis podklasy, która będzie wyświetlana przed listami zdolności."
+            "hint": "Opis podklasy, który będzie wyświetlany przed listą zdolności."
           }
         },
         "item": {
@@ -7171,8 +7171,8 @@
   "KEYBINDINGS.DND5E.SkipDialogDisadvantage": "Pomiń okno dialogowe (rzut z Utrudnieniem/Nie krytyk)",
   "KEYBINDINGS.DND5E.SkipDialogNormal": "Pomiń monit",
   "KEYBINDINGS.DND5E.ToggleSheetMode": "Przełącz tryb karty",
-  "MACRO.5eMissingTargetWarn": "Twój Aktor '{actor}' nie ma {type} z nazwą '{name}'.",
-  "MACRO.5eMultipleTargetsWarn": "Twój Aktor '{actor}' ma więcej niż jeden {type} z nazwą '{name}'. Zostanie wybrany pierwszy dopasowany.",
+  "MACRO.5eMissingTargetWarn": "Twój Aktor '{actor}' nie ma elementu ({type}) o nazwie '{name}'.",
+  "MACRO.5eMultipleTargetsWarn": "Twój Aktor '{actor}' ma więcej niż jeden element ({type}) o nazwie '{name}'. Zostanie wybrany pierwszy dopasowany.",
   "MACRO.5eNoActorSelected": "Nie znaleziono żadnego wybranego ani przypisanego Aktora, do którego można by przypisać makro.",
   "MACRO.5eUnownedWarn": "Możesz tworzyć przyciski makro tylko dla posiadanych przedmiotów",
   "MIGRATION.DND5E": {
@@ -7182,7 +7182,7 @@
       "Refresh": "Odświeżanie kompendium {compendium}."
     },
     "World": {
-      "Begin": "Stosowanie migracji systemu D&D 5e dla wersji {version}. Prosimy o cierpliwość i nie wyłączanie gry lub serwera.",
+      "Begin": "Stosowanie migracji systemu D&D 5e dla wersji {version}. Prosimy o cierpliwość i niewyłączanie gry ani serwera.",
       "Complete": "Zakończono migrację systemu D&D 5e do wersji {version}!"
     },
     "Warning": {
@@ -7222,7 +7222,7 @@
         "Name": "Synchronizuj zmysły z widzeniem tokenu",
         "Hint": "Automatycznie skonfiguruj zasięg widzenia tokena, tryb widzenia i tryby wykrywania na podstawie zmysłów aktora.",
         "Notice": "Widzenie i wykrywanie są zsynchronizowane ze {senses} tego aktora.",
-        "Senses": "zmysły"
+        "Senses": "zmysłami"
       }
     },
     "BLOODIED": {
@@ -7292,7 +7292,7 @@
       },
       "MultiplyModifiers": {
         "Name": "Mnożenie modyfikatorów",
-        "Hint": "Uczyń trafienia krytyczne bardziej śmiercionośnymi, mnożąc modyfikatory nieoparte na kościach dodawanych do rzutów."
+        "Hint": "Uczyń trafienia krytyczne bardziej śmiercionośnymi, mnożąc oprócz wyrzuconych kości także modyfikatory."
       }
     },
     "DEFAULTSKILLS": {
@@ -7377,7 +7377,7 @@
     },
     "RULESVERSION": {
       "Name": "Wersja zasad",
-      "Hint": "Zmień obsługę różnych zasad między zestawem zasad na rok 2024 a zestawem na rok 2014.",
+      "Hint": "Zmień obsługę różnych zasad między zasadami z 2024 i z 2014 roku.",
       "Legacy": "Starsze zasady (2014)",
       "Modern": "Nowe zasady (2024)"
     },
@@ -7401,12 +7401,12 @@
         "Hint": "Włącz automatyczne śledzenie obciążenia i stosowanie stanów dla postaci niosących zbyt wiele.",
         "Name": "Śledzenie obciążenia",
         "None": "Brak",
-        "Normal": "Normalne (maksymalna nośność)",
+        "Normal": "Normalne (maksymalny udźwig)",
         "Variant": "Wariant (obciążony i mocno obciążony)"
       },
       "HonorScore": {
-        "Hint": "Włącz używanie opcjonalnego systemu honoru.",
-        "Name": "Punkty honoru"
+        "Hint": "Włącz używanie opcjonalnej Cechy Honor.",
+        "Name": "Wartość Cechy Honor"
       },
       "LevelingMode": {
         "Hint": "Określ, w jaki sposób gracze zyskują nowe poziomy.",
@@ -7429,7 +7429,7 @@
         "Normal": "Podręcznik Gracza (DO: 8 godzin, KO: 1 godzina)"
       },
       "SanityScore": {
-        "Hint": "Włącz używanie opcjonalnego systemu Poczytalności.",
+        "Hint": "Włącz używanie opcjonalnej Cechy Poczytalność.",
         "Name": "Wartość Cechy Poczytalność"
       }
     },
