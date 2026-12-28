@@ -9,9 +9,9 @@
 
 Spolszczenie systemu dnd5e oraz kompendiów SRD dla edycji 5e i 5.5e.
 
-Przekład obejmuje interfejs, klasy, czary, potwory, ekwipunek oraz reguły z podstawowych zestawów danych dla obu edycji.
+Po polsku są karty postaci i cały interfejs systemu, a w kompendiach klasy, czary, ekwipunek, potwory i zasady gry.
 
-Moduł oferuje również możliwość podglądu oryginalnego, angielskiego tytułu oraz szybkiego przełączania opisu z polskiego na angielski bezpośrednio z poziomu otwartej karty (bez konieczności jej zamykania).
+Potrzebujesz oryginału? Na otwartej karcie podejrzysz angielską nazwę i jednym kliknięciem przełączysz opis na angielski, a potem z powrotem na polski.
 
 ## Status tłumaczenia
 * **Core (interfejs i mechanika systemu):** gotowe w 100%
