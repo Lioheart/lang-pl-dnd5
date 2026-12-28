@@ -2,35 +2,35 @@
     "label": "Tabele losowe",
     "entries": {
         "0UVk1kE4Nz7qMSlj": {
-            "name": "Blue",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> The layer is destroyed if it takes at least 25 Fire damage.</p>"
+            "name": "Niebieski",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 cold]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Warstwa zostaje zniszczona, jeśli otrzyma co najmniej 25 obrażeń od Ognia.</p>"
         },
         "6ofDupJRAkCwQL5d": {
-            "name": "Yellow",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> The layer is destroyed if it takes at least 60 force damage.</p>"
+            "name": "Żółty",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 lightning]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Warstwa zostaje zniszczona, jeśli otrzyma co najmniej 60 obrażeń od Mocy.</p>"
         },
         "7h9jMXFIxBKzjivk": {
-            "name": "Łotr",
+            "name": "Niegodziwiec",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]"
         },
         "8oHL5jQ0fXbXGpuf": {
-            "name": "Strony Świata",
+            "name": "Strony świata",
             "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbgenCardinalDi]"
         },
         "93Y3C0JT1dJtoFwW": {
-            "name": "Void",
+            "name": "Pustka",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]"
         },
         "9isSpLlYLL5h2Aoa": {
-            "name": "Łotr",
+            "name": "Niegodziwiec",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]"
         },
         "9roEeqKHIauLWYsP": {
-            "name": "Indigo",
-            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>"
+            "name": "Indygo",
+            "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Restrained] i na końcu każdej swojej tury wykonuje rzut obronny [[/save con]]. Po trzech sukcesach stan się kończy. Po trzech porażkach cel ma stan &amp;Reference[Petrified], dopóki nie uwolni go efekt taki jak czar <em>Większe przywrócenie</em>. Sukcesy i porażki nie muszą następować po sobie. Zapisuj jedne i drugie, dopóki cel nie uzbiera trzech tego samego rodzaju.</p>"
         },
         "AEVEm8pwZd8HZEaf": {
-            "name": "Key",
+            "name": "Klucz",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]"
         },
         "Alignment": {
@@ -66,7 +66,7 @@
             }
         },
         "Ammunition of Slaying: Creature Type": {
-            "name": "Ammunition of Slaying: Creature Type",
+            "name": "Amunicja zguby: rodzaj istoty",
             "results": {
                 "1-10": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.4GIkMFeZQHZnfjvq]"
@@ -113,58 +113,58 @@
             }
         },
         "Amulet of the Planes Destination": {
-            "name": "Amulet of the Planes Destination",
+            "name": "Amulet obieżysfera: miejsce docelowe",
             "results": {
                 "1-60": {
-                    "description": "Random location on the plane you named"
+                    "description": "Losowe miejsce w sferze, którą wskazałeś"
                 },
                 "61-70": {
-                    "description": "Random location on an Inner Plane determined by rolling [[/r 1d6]]: on a 1 , the Plane of Air; on a 2 , the Plane of Earth; on a 3 , the Plane of Fire; on a 4 , the Plane of Water; on a 5 , the Feywild; on a 6 , the Shadowfell"
+                    "description": "Losowe miejsce w jednej ze Sfer Wewnętrznych, określone rzutem [[/r 1d6]]: przy 1 Sfera Powietrza, przy 2 Sfera Ziemi, przy 3 Sfera Ognia, przy 4 Sfera Wody, przy 5 Feywild, przy 6 Shadowfell"
                 },
                 "71-80": {
-                    "description": "Random location on an Outer Plane determined by rolling [[/r 1d8]]: on a 1 , Arborea; on a 2 , Arcadia; on a 3 , the Beastlands; on a 4 , Bytopia; on a 5 , Elysium; on a 6 , Mechanus; on a 7 , Mount Celestia; on an 8 , Ysgard"
+                    "description": "Losowe miejsce w jednej ze Sfer Zewnętrznych, określone rzutem [[/r 1d8]]: przy 1 Arborea, przy 2 Arkadia, przy 3 Ziemie Bestii, przy 4 Bytopia, przy 5 Elizjum, przy 6 Mechanus, przy 7 Góra Celestia, przy 8 Ysgard"
                 },
                 "81-90": {
-                    "description": "Random location on an Outer Plane determined by rolling [[/r 1d8]]: on a 1 , the Abyss; on a 2 , Acheron; on a 3 , Carceri; on a 4 , Gehenna; on a 5 , Hades; on a 6 , Limbo; on a 7 , the Nine Hells; on an 8 , Pandemonium"
+                    "description": "Losowe miejsce w jednej ze Sfer Zewnętrznych, określone rzutem [[/r 1d8]]: przy 1 Otchłań, przy 2 Acheron, przy 3 Carceri, przy 4 Gehenna, przy 5 Hades, przy 6 Limbo, przy 7 Dziewięć Piekieł, przy 8 Pandemonium"
                 },
                 "91-100": {
-                    "description": "Random location on the Astral Plane"
+                    "description": "Losowe miejsce w Sferze Astralnej"
                 }
             }
         },
         "Animated Object Catalysts": {
-            "name": "Animated Object Catalysts",
-            "description": "<p>The Object Was Animated By …</p>",
+            "name": "Katalizatory ożywionych przedmiotów",
+            "description": "<p>Kto lub co ożywiło przedmiot?</p>",
             "results": {
                 "1-1": {
-                    "description": "A Celestial or Fiend using the object to protect or torment a mortal."
+                    "description": "Niebianin lub Czart, który używa przedmiotu do ochrony lub dręczenia śmiertelnika."
                 },
                 "2-2": {
-                    "description": "A combination of magic and technology, such as alchemy or alien science."
+                    "description": "Połączenie magii i techniki, na przykład alchemii lub obcej nauki."
                 },
                 "3-3": {
-                    "description": "The essence of someone transformed by a supernatural trickster."
+                    "description": "Esencja kogoś, kogo przemienił nadprzyrodzony psotnik."
                 },
                 "4-4": {
-                    "description": "Fey as part of their games or wiles."
+                    "description": "Fey, dla zabawy albo jako podstęp."
                 },
                 "5-5": {
-                    "description": "A magic-user in need of a guardian or servant."
+                    "description": "Użytkownik magii, który potrzebował strażnika lub sługi."
                 },
                 "6-6": {
-                    "description": "Happenstance, with the item gaining a semblance of life after a hundred years of use."
+                    "description": "Przypadek: po stu latach używania przedmiot nabrał pozorów życia."
                 },
                 "7-7": {
-                    "description": "The song of a magical instrument."
+                    "description": "Pieśń magicznego instrumentu."
                 },
                 "8-8": {
-                    "description": "A spirit possessing the object."
+                    "description": "Duch, który opętał przedmiot."
                 },
                 "9-9": {
-                    "description": "Wild magic, a spell that went awry, or a chaotic Artifact."
+                    "description": "Dzika magia, nieudany czar albo chaotyczny Artefakt."
                 },
                 "10-10": {
-                    "description": "The will of a powerful psychic being."
+                    "description": "Wola potężnej istoty psionicznej."
                 }
             }
         },
@@ -173,7 +173,7 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmApe00000000000]"
         },
         "Armor of Resistance Type": {
-            "name": "Armor of Resistance Type",
+            "name": "Pancerz odporności: typ obrażeń",
             "results": {
                 "1-1": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.YreDFSu9z9mGCWt1]"
@@ -212,8 +212,8 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAxeBeak0000000]"
         },
         "b1ryx7FwWLGwgQiQ": {
-            "name": "Indigo",
-            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p><p><em>Additional Effects:</em> Spells can’t be cast through this layer, which is destroyed by Bright Light shed by the <em>Daylight</em> spell.</p>"
+            "name": "Indygo",
+            "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Restrained] i na końcu każdej swojej tury wykonuje rzut obronny [[/save con]]. Po trzech sukcesach stan się kończy. Po trzech porażkach cel ma stan &amp;Reference[Petrified], dopóki nie uwolni go efekt taki jak czar <em>Większe przywrócenie</em>. Sukcesy i porażki nie muszą następować po sobie. Zapisuj jedne i drugie, dopóki cel nie uzbiera trzech tego samego rodzaju.</p><p><em>Dodatkowe efekty:</em> Przez tę warstwę nie można rzucać czarów, a niszczy ją Jasne światło emitowane przez czar <em>Światło dnia</em>.</p>"
         },
         "Baboon": {
             "name": "Pawian",
@@ -224,43 +224,43 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBadger00000000]"
         },
         "Bag of Beans Effect": {
-            "name": "Bag of Beans Effect",
+            "name": "Efekty Worka fasolek",
             "results": {
                 "1-1": {
-                    "description": "[[/r 5d4#Toadstools]] toadstools sprout. If a creature eats a toadstool, roll [[/r 1d2#Toadstool side-effect]]{any die}. On an odd roll, the eater must succeed on a [[/save ability=con dc=15 format=long]] or take [[/damage 5d6 type=poison]] damage and have the &amp;Reference[Poisoned] condition for 1 hour. On an even roll, the eater gains [[/healing 5d6 type=temphp]] for 1 hour."
+                    "description": "Wyrasta [[/r 5d4#Muchomory]] muchomorów. Jeśli istota zje muchomora, rzuć [[/r 1d2#Skutek zjedzenia muchomora]]{dowolną kością}. Przy wyniku nieparzystym istota musi wykonać udany [[/save ability=con dc=15 format=long]], inaczej otrzymuje obrażenia [[/damage 5d6 type=poison]] i ma stan &amp;Reference[Poisoned] przez 1 godzinę. Przy wyniku parzystym istota zyskuje [[/healing 5d6 type=temphp]]{5k6 Tymczasowych punktów wytrzymałości} na 1 godzinę."
                 },
                 "2-10": {
-                    "description": "A geyser erupts and spouts water, beer, mayonnaise, tea, vinegar, wine, or oil (DM’s choice) 30 feet into the air for [[/r 1d4#Geyser duration (minutes)]] minutes."
+                    "description": "Wytryska gejzer i przez [[/r 1d4#Czas trwania gejzeru (min)]] min. tryska na wysokość 30 stóp wodą, piwem, majonezem, herbatą, octem, winem albo oliwą (do wyboru MP)."
                 },
                 "11-20": {
-                    "description": "A @UUID[Compendium.dnd5e.actors24.Actor.mmTreant00000000]{Treant} sprouts. Roll [[/r 1d2#Treant alignment]]{any die}. On an odd roll, the treant is Chaotic Evil. On an even roll, the treant is Chaotic Good."
+                    "description": "Wyrasta @UUID[Compendium.dnd5e.actors24.Actor.mmTreant00000000]{Drzewiec}. Rzuć [[/r 1d2#Charakter drzewca]]{dowolną kością}. Przy wyniku nieparzystym drzewiec jest Chaotyczny Zły, a przy parzystym Chaotyczny Dobry."
                 },
                 "21-30": {
-                    "description": "An animate but immobile stone statue in your likeness rises and makes verbal threats against you. If you leave it and others come near, it describes you as the most heinous of villains and directs the newcomers to find and attack you. If you are on the same plane of existence as the statue, it knows where you are. The statue becomes inanimate after 24 hours."
+                    "description": "Wyrasta ożywiony, lecz nieruchomy kamienny posąg na twoje podobieństwo i rzuca pod twoim adresem słowne groźby. Jeśli go zostawisz, a ktoś inny się zbliży, posąg opisuje cię jako najohydniejszego z łotrów i nakłania przybyszów, by cię odnaleźli i zaatakowali. Jeśli jesteś w tej samej sferze egzystencji co posąg, wie on, gdzie jesteś. Po 24 godzinach posąg przestaje być ożywiony."
                 },
                 "31-40": {
-                    "description": "A campfire with green flames springs forth and burns for 24 hours or until it is extinguished."
+                    "description": "Rozpala się ognisko o zielonych płomieniach, które płonie przez 24 godziny albo do czasu, aż ktoś je zgasi."
                 },
                 "41-50": {
-                    "description": "Three @UUID[Compendium.dnd5e.actors24.Actor.mmShriekerFungus]{Shrieker Fungi} sprout."
+                    "description": "Wyrastają trzy @UUID[Compendium.dnd5e.actors24.Actor.mmShriekerFungus]{Wrzaskuny grzyby}."
                 },
                 "51-60": {
-                    "description": "[[/r 1d4 + 4#Bright-pink toads]] bright-pink @UUID[Compendium.dnd5e.actors24.Actor.mmFrog0000000000]{toads} crawl forth. Whenever a toad is touched, it transforms into a Large or smaller monster of the DM’s choice that acts in accordance with its alignment and nature. The monster remains for 1 minute, then disappears in a puff of bright-pink smoke."
+                    "description": "Wypełza [[/r 1d4 + 4#Jaskraworóżowe ropuchy]] jaskraworóżowych @UUID[Compendium.dnd5e.actors24.Actor.mmFrog0000000000]{ropuch}. Gdy ktoś dotknie ropuchy, zmienia się ona w wybranego przez MP potwora rozmiaru Duży lub mniejszego, który postępuje zgodnie ze swoim charakterem i naturą. Potwór pozostaje przez 1 minutę, a potem znika w obłoku jaskraworóżowego dymu."
                 },
                 "61-70": {
-                    "description": "A hungry @UUID[Compendium.dnd5e.actors24.Actor.mmBulette0000000]{Bulette} burrows up and attacks."
+                    "description": "Spod ziemi wygrzebuje się głodna @UUID[Compendium.dnd5e.actors24.Actor.mmBulette0000000]{Buletta} i atakuje."
                 },
                 "71-80": {
-                    "description": "A fruit tree grows. It has [[/r 1d10 + 20#Pieces of fruit]] fruit, [[/gmr 1d8#Fruits acting as Potions]] of which act as randomly determined potions. The tree vanishes after 1 hour. Picked fruit remains, retaining any magic for 30 days."
+                    "description": "Wyrasta drzewo owocowe. Rośnie na nim [[/r 1d10 + 20#Liczba owoców]] owoców, z których [[/gmr 1d8#Owoce działające jak mikstury]] działa jak losowo określone mikstury. Po 1 godzinie drzewo znika. Zerwane owoce zostają i zachowują swoją magię przez 30 dni."
                 },
                 "81-90": {
-                    "description": "A nest of [[/r 1d4 + 3#Rainbow-colored eggs]] rainbow-colored eggs springs up. Any creature that eats an egg makes a [[/save ability=con dc=20 format=long]]. On a successful save, a creature permanently increases its lowest ability score by 1, randomly choosing among equally low scores. On a failed save, the creature takes [[/damage 10d6 type=force]] damage from an internal explosion."
+                    "description": "Pojawia się gniazdo z [[/r 1d4 + 3#Tęczowe jaja]] tęczowymi jajami. Każda istota, która zje jajo, wykonuje [[/save ability=con dc=20 format=long]]. Po udanym rzucie istota na stałe zwiększa o 1 swoją najniższą wartość cechy (przy remisie wybiera losowo jedną z najniższych). Po nieudanym rzucie istota otrzymuje obrażenia [[/damage 10d6 type=force]] od wybuchu w swoim wnętrzu."
                 },
                 "91-95": {
-                    "description": "A pyramid with a 60-foot-square base bursts upward. Inside is a burial chamber containing a @UUID[Compendium.dnd5e.actors24.Actor.mmMummy000000000]{Mummy} , a @UUID[Compendium.dnd5e.actors24.Actor.mmMummyLord00000]{Mummy Lord} , or some other Undead of the DM’s choice. Its sarcophagus contains treasure of the DM’s choice."
+                    "description": "Z ziemi wyrasta piramida o kwadratowej podstawie o boku 60 stóp. W środku jest komora grobowa, w której spoczywa @UUID[Compendium.dnd5e.actors24.Actor.mmMummy000000000]{Mumia}, @UUID[Compendium.dnd5e.actors24.Actor.mmMummyLord00000]{Mumia władca} albo inny Nieumarły wybrany przez MP. W jego sarkofagu leży skarb wybrany przez MP."
                 },
                 "96-100": {
-                    "description": "A giant beanstalk sprouts, growing to a height of the DM’s choice. The top leads where the DM chooses, such as to a great view, a cloud giant’s castle, or another plane of existence."
+                    "description": "Wyrasta olbrzymia łodyga fasoli i sięga wysokości wybranej przez MP. Jej wierzchołek prowadzi tam, gdzie zdecyduje MP: na przykład do miejsca ze wspaniałym widokiem, do zamku giganta chmurowego albo do innej sfery egzystencji."
                 }
             }
         },
@@ -269,26 +269,26 @@
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtBalance000]"
         },
         "Bandit Motivations": {
-            "name": "Bandit Motivations",
-            "description": "<p>The Bandit …</p>",
+            "name": "Motywacje bandytów",
+            "description": "<p>Bandyta…</p>",
             "results": {
                 "1-1": {
-                    "description": "Fights only oppressors."
+                    "description": "Walczy tylko z ciemiężcami."
                 },
                 "2-2": {
-                    "description": "Is an ex-soldier who was discarded by their nation and now takes what they were promised."
+                    "description": "To były żołnierz, którego porzucił własny naród, więc teraz bierze to, co mu obiecano."
                 },
                 "3-3": {
-                    "description": "Is in a gang that views nonmembers as foes."
+                    "description": "Należy do gangu, który każdego spoza swojego grona uważa za wroga."
                 },
                 "4-4": {
-                    "description": "Hesitantly serves a villainous leader."
+                    "description": "Z oporami służy nikczemnemu przywódcy."
                 },
                 "5-5": {
-                    "description": "Secretly works for a government or a regional ruler to sow chaos."
+                    "description": "Potajemnie pracuje dla rządu lub miejscowego władcy, by siać chaos."
                 },
                 "6-6": {
-                    "description": "Takes what they need to survive."
+                    "description": "Bierze to, czego potrzebuje, żeby przeżyć."
                 }
             }
         },
@@ -309,10 +309,10 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBrownBear00000]"
         },
         "Candle of Invocation: Outer Plane Destination": {
-            "name": "Candle of Invocation: Outer Plane Destination",
+            "name": "Świeca inwokacji: docelowa Sfera Zewnętrzna",
             "results": {
                 "1-5": {
-                    "description": "Abyss"
+                    "description": "Otchłań"
                 },
                 "6-10": {
                     "description": "Acheron"
@@ -321,10 +321,10 @@
                     "description": "Arborea"
                 },
                 "18-25": {
-                    "description": "Arcadia"
+                    "description": "Arkadia"
                 },
                 "26-33": {
-                    "description": "Beastlands"
+                    "description": "Ziemie Bestii"
                 },
                 "34-41": {
                     "description": "Bytopia"
@@ -333,7 +333,7 @@
                     "description": "Carceri"
                 },
                 "47-54": {
-                    "description": "Elysium"
+                    "description": "Elizjum"
                 },
                 "55-59": {
                     "description": "Gehenna"
@@ -348,10 +348,10 @@
                     "description": "Mechanus"
                 },
                 "78-85": {
-                    "description": "Mount Celestia"
+                    "description": "Góra Celestia"
                 },
                 "86-90": {
-                    "description": "Nine Hells"
+                    "description": "Dziewięć Piekieł"
                 },
                 "91-95": {
                     "description": "Pandemonium"
@@ -362,45 +362,45 @@
             }
         },
         "Carpet of Flying: Size, Capacity, and Speed": {
-            "name": "Carpet of Flying: Size, Capacity, and Speed",
+            "name": "Latający dywan: rozmiar, udźwig i szybkość",
             "results": {
                 "1-20": {
-                    "description": "3 × 5 ft. | 200 lb. capacity | 80 ft. Fly speed"
+                    "description": "3 × 5 stóp | udźwig 200 funtów | Szybkość lotu 80 stóp"
                 },
                 "21-55": {
-                    "description": "4 × 6 ft. | 400 lb. capacity | 60 ft. Fly speed"
+                    "description": "4 × 6 stóp | udźwig 400 funtów | Szybkość lotu 60 stóp"
                 },
                 "56-80": {
-                    "description": "5 × 7 ft. | 600 lb. capacity | 40 ft. Fly speed"
+                    "description": "5 × 7 stóp | udźwig 600 funtów | Szybkość lotu 40 stóp"
                 },
                 "81-100": {
-                    "description": "6 × 9 ft. | 800 lb. capacity | 30 ft. Fly speed"
+                    "description": "6 × 9 stóp | udźwig 800 funtów | Szybkość lotu 30 stóp"
                 }
             }
         },
         "cbfHzGC7oLI48i1F": {
-            "name": "Violet",
-            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p><p><em>Additional Effects:</em> This layer is destroyed by <em>Dispel Magic</em>.</p>"
+            "name": "Fioletowy",
+            "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Blinded] i na początku twojej następnej tury wykonuje rzut obronny [[/save wis]]. Przy udanym rzucie stan się kończy. Przy nieudanym rzucie stan się kończy, a istota teleportuje się do innej sfery egzystencji (wybór MP).</p><p><em>Dodatkowe efekty:</em> Tę warstwę niszczy <em>Rozproszenie magii</em>.</p>"
         },
         "ckQqX5zhGyji2SBo": {
-            "name": "Star",
+            "name": "Gwiazda",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]"
         },
         "Comet": {
-            "name": "Comet",
+            "name": "Kometa",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtComet00000]"
         },
         "Communication": {
             "name": "Komunikacja",
             "results": {
                 "1-6": {
-                    "description": "The item communicates by transmitting emotion to the creature carrying or wielding it&lt;."
+                    "description": "Przedmiot porozumiewa się, przekazując emocje istocie, która go nosi lub trzyma."
                 },
                 "7-9": {
-                    "description": "The item speaks one or more languages."
+                    "description": "Przedmiot mówi co najmniej jednym językiem."
                 },
                 "10-10": {
-                    "description": "The item speaks one or more languages. In addition, the item can communicate telepathically with any creature that carries or wields it."
+                    "description": "Przedmiot mówi co najmniej jednym językiem. Ponadto potrafi porozumiewać się telepatycznie z każdą istotą, która go nosi lub trzyma."
                 }
             }
         },
@@ -415,7 +415,7 @@
                     "description": "Cel nie porusza się ani nie wykonuje akcji."
                 },
                 "7-8": {
-                    "description": "Cel nie porusza się i wykonuje akcję Atak, aby wykonać jeden atak w zwarciu przeciwko losowej istocie w zasięgu. Jeśli żadna nie znajduje się w zasięgu, cel nie podejmuje żadnej akcji."
+                    "description": "Cel nie porusza się i wykonuje akcję Ataku, aby wykonać jeden atak wręcz przeciwko losowej istocie w zasięgu. Jeśli żadna nie znajduje się w zasięgu, cel nie podejmuje żadnej akcji."
                 },
                 "9-10": {
                     "description": "Cel wybiera swoje zachowanie."
@@ -423,110 +423,110 @@
             }
         },
         "Cult Symbols": {
-            "name": "Cult Symbols",
+            "name": "Symbole kultów",
             "results": {
                 "1-1": {
-                    "description": "<strong>The symbol is</strong> an alchemical sign"
+                    "description": "<strong>Symbol to</strong> znak alchemiczny"
                 },
                 "2-2": {
-                    "description": "<strong>The symbol is</strong> an animal"
+                    "description": "<strong>Symbol to</strong> zwierzę"
                 },
                 "3-3": {
-                    "description": "<strong>The symbol is</strong> a celestial body"
+                    "description": "<strong>Symbol to</strong> ciało niebieskie"
                 },
                 "4-4": {
-                    "description": "<strong>The symbol is</strong> a deity’s icon"
+                    "description": "<strong>Symbol to</strong> znak bóstwa"
                 },
                 "5-5": {
-                    "description": "<strong>The symbol is</strong> an element"
+                    "description": "<strong>Symbol to</strong> żywioł"
                 },
                 "6-6": {
-                    "description": "<strong>The symbol is</strong> an eye"
+                    "description": "<strong>Symbol to</strong> oko"
                 },
                 "7-7": {
-                    "description": "<strong>The symbol is</strong> a geometric shape"
+                    "description": "<strong>Symbol to</strong> figura geometryczna"
                 },
                 "8-8": {
-                    "description": "<strong>The symbol is</strong> a letter or number"
+                    "description": "<strong>Symbol to</strong> litera lub liczba"
                 },
                 "9-9": {
-                    "description": "<strong>The symbol is</strong> part of a monster"
+                    "description": "<strong>Symbol to</strong> część ciała potwora"
                 },
                 "10-10": {
-                    "description": "<strong>The symbol is</strong> a skull"
+                    "description": "<strong>Symbol to</strong> czaszka"
                 }
             }
         },
         "Cult Symbols - Depictions": {
-            "name": "Cult Symbols - Depictions",
+            "name": "Symbole kultów: sposób przedstawienia",
             "results": {
                 "1-1": {
-                    "description": "<strong>Depicted as</strong> A calendar or map"
+                    "description": "<strong>Przedstawiony jako</strong> kalendarz lub mapa"
                 },
                 "2-2": {
-                    "description": "<strong>Depicted as</strong> A crest or as heraldry"
+                    "description": "<strong>Przedstawiony jako</strong> herb lub znak heraldyczny"
                 },
                 "3-3": {
-                    "description": "<strong>Depicted as</strong> An elaborate diagram"
+                    "description": "<strong>Przedstawiony jako</strong> skomplikowany diagram"
                 },
                 "4-4": {
-                    "description": "<strong>Depicted as</strong> A metaphorical image"
+                    "description": "<strong>Przedstawiony jako</strong> obraz metaforyczny"
                 },
                 "5-5": {
-                    "description": "<strong>Depicted as</strong> A mystical being"
+                    "description": "<strong>Przedstawiony jako</strong> istota mistyczna"
                 },
                 "6-6": {
-                    "description": "<strong>Depicted as</strong> Part of an equation"
+                    "description": "<strong>Przedstawiony jako</strong> część równania"
                 },
                 "7-7": {
-                    "description": "<strong>Depicted as</strong> A repeating pattern"
+                    "description": "<strong>Przedstawiony jako</strong> powtarzający się wzór"
                 },
                 "8-8": {
-                    "description": "<strong>Depicted as</strong> A series of scratches"
+                    "description": "<strong>Przedstawiony jako</strong> szereg zadrapań"
                 },
                 "9-9": {
-                    "description": "<strong>Depicted as</strong> A simple pictogram"
+                    "description": "<strong>Przedstawiony jako</strong> prosty piktogram"
                 },
                 "10-10": {
-                    "description": "<strong>Depicted as</strong> A weapon or tool"
+                    "description": "<strong>Przedstawiony jako</strong> broń lub narzędzie"
                 }
             }
         },
         "Cultist Agendas": {
-            "name": "Cultist Agendas",
-            "description": "<p>The Cultist Strives To …</p>",
+            "name": "Cele kultystów",
+            "description": "<p>Kultysta dąży do tego, by…</p>",
             "results": {
                 "1-1": {
-                    "description": "Bring about the end of a dominant order, an age, or the world."
+                    "description": "Doprowadzić do końca panującego porządku, epoki lub świata."
                 },
                 "2-2": {
-                    "description": "Expand their faith though mind control or supernatural coercion."
+                    "description": "Szerzyć wiarę przez kontrolę umysłów lub nadprzyrodzony przymus."
                 },
                 "3-3": {
-                    "description": "Burn away the comfortable lies of reality, revealing forgotten or terrible truths."
+                    "description": "Wypalić wygodne kłamstwa rzeczywistości i odsłonić zapomniane lub straszliwe prawdy."
                 },
                 "4-4": {
-                    "description": "Make global changes, like sinking the land or awakening volcanoes."
+                    "description": "Zmienić oblicze świata, na przykład zatopić lądy lub przebudzić wulkany."
                 },
                 "5-5": {
-                    "description": "Remake life on a mass scale, altering other creatures’ bodies or spiritual beings."
+                    "description": "Przeobrazić życie na masową skalę, zmieniając ciała lub dusze innych istot."
                 },
                 "6-6": {
-                    "description": "Summon their deity or its herald, weapon, or realm into their world."
+                    "description": "Przyzwać do swojego świata bóstwo, jego zwiastuna, broń lub krainę."
                 }
             }
         },
         "D9Z08jw6cnu1UMjo": {
-            "name": "Key",
+            "name": "Klucz",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000]"
         },
         "DAzY7u6xTitMeoB6": {
-            "name": "Skull",
+            "name": "Czaszka",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]"
         },
         "Deck of Illusions": {
             "name": "Talia iluzji",
-            "description": "<p>Stat blocks for these creatures (except the card drawer) appear in Monsters.</p>",
+            "description": "<p>Bloki statystyk tych istot (oprócz osoby, która dobrała kartę) znajdziesz w dziale Potwory.</p>",
             "results": {
                 "1-3": {
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]"
@@ -625,7 +625,7 @@
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]"
                 },
                 "97-100": {
-                    "description": "The card drawer"
+                    "description": "Osoba, która wyciągnęła kartę"
                 }
             }
         },
@@ -634,30 +634,30 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDireWolf000000]"
         },
         "Donjon": {
-            "name": "Donjon",
+            "name": "Loch",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtDonjon0000]"
         },
         "Doppelganger Deceptions": {
-            "name": "Doppelganger Deceptions",
-            "description": "<p>The Doppelganger Schemes To …</p>",
+            "name": "Podstępy doppelgangerów",
+            "description": "<p>Doppelganger knuje, by…</p>",
             "results": {
                 "1-1": {
-                    "description": "Cause chaos within the temple of a deity that cursed it to live without a true form."
+                    "description": "Wywołać chaos w świątyni bóstwa, które przeklęło go życiem bez prawdziwej postaci."
                 },
                 "2-2": {
-                    "description": "Conceal evidence of a vast conspiracy."
+                    "description": "Ukryć dowody wielkiego spisku."
                 },
                 "3-3": {
-                    "description": "Control a community through fear by posing as a legendary bogeyman."
+                    "description": "Rządzić społecznością za pomocą strachu, udając legendarne straszydło."
                 },
                 "4-4": {
-                    "description": "Replace a noble to enjoy a decadent lifestyle."
+                    "description": "Zająć miejsce szlachcica i pławić się w luksusie."
                 },
                 "5-5": {
-                    "description": "Spy on wizards to learn how to complete its own botched magical creation."
+                    "description": "Szpiegować magów i dowiedzieć się, jak dokończyć własne, niedopracowane magiczne stworzenie."
                 },
                 "6-6": {
-                    "description": "Take an influential position, acting as a sleeper agent for a doppelganger invasion."
+                    "description": "Objąć wpływowe stanowisko i działać jako uśpiony agent inwazji doppelgangerów."
                 }
             }
         },
@@ -670,26 +670,26 @@
             "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspDwarf000000]"
         },
         "DYdvoPQwjzkQAmOz": {
-            "name": "Yellow",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "name": "Żółty",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 lightning]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
         },
         "Efreeti Bottle": {
             "name": "Ifryt w butelce",
-            "description": "<p>The first time the @UUID[Compendium.dnd5e.equipment24.Item.dmgEfreetiBottle]{bottle} is opened, the DM rolls on the following table to determine what happens.</p>",
+            "description": "<p>Przy pierwszym otwarciu @UUID[Compendium.dnd5e.equipment24.Item.dmgEfreetiBottle]{butelki} MP rzuca w poniższej tabeli, by ustalić, co się dzieje.</p>",
             "results": {
                 "1-1": {
-                    "description": "Ifryt atakuje. Po 5 rundach walki ifryt znika, a butelka traci swoje magiczne właściwości."
+                    "description": "Ifryt cię atakuje. Po 5 rundach walki ifryt znika, a butelka traci swoje magiczne właściwości."
                 },
                 "2-9": {
-                    "description": "The efreeti understands your languages and obeys your commands for 1 hour, after which it returns to the bottle, and a new stopper contains it. The stopper can’t be removed for 24 hours. The next two times the bottle is opened, the same effect occurs. If the bottle is opened a fourth time, the efreeti escapes and disappears, and the bottle loses its magic."
+                    "description": "Ifryt rozumie twoje języki i przez 1 godzinę wykonuje twoje rozkazy, a potem wraca do butelki, którą zamyka nowy korek. Korka nie da się wyjąć przez 24 godziny. Przy dwóch kolejnych otwarciach butelki dzieje się to samo. Jeśli butelka zostanie otwarta po raz czwarty, ifryt ucieka i znika, a butelka traci magię."
                 },
                 "10-10": {
-                    "description": "The efreeti understands your languages and can cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Wish}</em> once for you. It disappears when it grants the wish or after 1 hour, and the bottle loses its magic."
+                    "description": "Ifryt rozumie twoje języki i może raz rzucić dla ciebie czar <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]</em>. Znika, gdy spełni życzenie, albo po 1 godzinie, a butelka traci magię."
                 }
             }
         },
         "EiuOGVBwrd5dzY1O": {
-            "name": "Ruin",
+            "name": "Ruina",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]"
         },
         "Elf": {
@@ -697,11 +697,11 @@
             "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspElf00000000]"
         },
         "Fates": {
-            "name": "Fates",
+            "name": "Mojry",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFates00000]"
         },
         "Feather Tokens": {
-            "name": "Tokeny z piór",
+            "name": "Pierzaste amulety",
             "results": {
                 "1-20": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]"
@@ -724,65 +724,65 @@
             }
         },
         "Fire Elemental Compositions": {
-            "name": "Fire Elemental Compositions",
-            "description": "<p>The Fire Elemental’s Body Features …</p>",
+            "name": "Postacie żywiołaków ognia",
+            "description": "<p>W ciele żywiołaka ognia widać…</p>",
             "results": {
                 "1-1": {
-                    "description": "Colorful, superheated gases."
+                    "description": "Barwne, rozgrzane do granic gazy."
                 },
                 "2-2": {
-                    "description": "A column of diabolical or divine flame."
+                    "description": "Słup diabelskiego lub boskiego płomienia."
                 },
                 "3-3": {
-                    "description": "Crackling shapes that look like animals, fiends, skeletons, sprites, or other beings."
+                    "description": "Trzaskające kształty zwierząt, czartów, szkieletów, chochlików lub innych istot."
                 },
                 "4-4": {
-                    "description": "Flames that are predominantly white, blue, or a more unusual color."
+                    "description": "Płomienie w większości białe, niebieskie lub bardziej niezwykłego koloru."
                 },
                 "5-5": {
-                    "description": "The form of a calm or tormented humanoid."
+                    "description": "Postać spokojnego lub udręczonego humanoida."
                 },
                 "6-6": {
-                    "description": "Smoke that forms eerie shapes or symbols."
+                    "description": "Dym układający się w niesamowite kształty lub symbole."
                 },
                 "7-7": {
-                    "description": "Soot that smells like cedar, cloves, incense, or burning meat."
+                    "description": "Sadzę pachnącą cedrem, goździkami, kadzidłem lub palonym mięsem."
                 },
                 "8-8": {
-                    "description": "Swirls of cinders and burning debris."
+                    "description": "Wiry żużlu i płonących szczątków."
                 }
             }
         },
         "Fool": {
-            "name": "Fool",
+            "name": "Głupiec",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFool000000]"
         },
         "Gelatinous Cube Debris": {
-            "name": "Gelatinous Cube Debris",
-            "description": "<p>Floating in the Gelatinous Cube Is A …</p>",
+            "name": "Resztki w galaretowatym sześcianie",
+            "description": "<p>W galaretowatym sześcianie unosi się…</p>",
             "results": {
                 "1-1": {
-                    "description": "Chest or recently trapped mimic."
+                    "description": "Skrzynia albo niedawno uwięziony mimik."
                 },
                 "2-2": {
-                    "description": "Collection of bubbles or rocks resembling eyes."
+                    "description": "Skupisko bąbli lub kamieni przypominających oczy."
                 },
                 "3-3": {
-                    "description": "Key to a nearby door or coffer."
+                    "description": "Klucz do pobliskich drzwi lub szkatuły."
                 },
                 "4-4": {
-                    "description": "Remarkable weapon in need of repair."
+                    "description": "Niezwykła broń, która wymaga naprawy."
                 },
                 "5-5": {
-                    "description": "Skeleton belonging to a famous adventurer."
+                    "description": "Szkielet sławnego poszukiwacza przygód."
                 },
                 "6-6": {
-                    "description": "Tablet bearing a mysterious message."
+                    "description": "Tabliczka z tajemniczą wiadomością."
                 }
             }
         },
         "Gem": {
-            "name": "Gem",
+            "name": "Klejnot",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtGem0000000]"
         },
         "Giant Badger": {
@@ -826,7 +826,7 @@
             "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspGoliath0000]"
         },
         "Gray Bag of Tricks": {
-            "name": "Gray Bag of Tricks",
+            "name": "Szara torba sztuczek",
             "results": {
                 "1-1": {
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWeasel00000000]"
@@ -859,41 +859,41 @@
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000]"
         },
         "Halfling": {
-            "name": "Nizołek",
+            "name": "Niziołek",
             "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHalfling000]"
         },
         "Hat of Many Spells": {
-            "name": "Hat of Many Spells",
+            "name": "Kapelusz wielu czarów",
             "results": {
                 "1-50": {
-                    "description": "You cast a random spell determined by rolling [[/r 1d10]]: on a 1, @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Enlarge/Reduce} (enlarge effect); on a 2, Enlarge/Reduce (reduce effect); on a 3, @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Faerie Fire}; on a 4, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Fireball}; on a 5, @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Gust of Wind}; on a 6, @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibility} (cast on yourself); on a 7, @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Lightning Bolt}; on an 8, @UUID[Compendium.dnd5e.spells24.Item.phbPhantasmalFor]{Phantasmal Force}; on a 9, @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polymorph}; on a 10, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Stinking Cloud}."
+                    "description": "Rzucasz losowy czar, określony rzutem [[/r 1d10]]: przy 1 @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed] (efekt powiększenia), przy 2 Powiększenie/Pomniejszenie (efekt pomniejszenia), przy 3 @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire], przy 4 @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00], przy 5 @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind], przy 6 @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili] (rzucona na siebie), przy 7 @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB], przy 8 @UUID[Compendium.dnd5e.spells24.Item.phbPhantasmalFor], przy 9 @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0], przy 10 @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]."
                 },
                 "51-55": {
-                    "description": "You have the &amp;Reference[Stunned] condition until the end of your next turn, believing something awesome just happened."
+                    "description": "Do końca twojej następnej tury masz stan &amp;Reference[Stunned], w przekonaniu, że właśnie wydarzyło się coś niesamowitego."
                 },
                 "56-60": {
-                    "description": "A harmless swarm of butterflies fills a 10-foot Cube within 30 feet of yourself. The swarm disperses after 1 minute."
+                    "description": "Nieszkodliwy rój motyli wypełnia Sześcian o boku 10 stóp w obrębie 30 stóp od ciebie. Po 1 minucie rój się rozprasza."
                 },
                 "61-65": {
-                    "description": "You pull a nonmagical object out of the hat. Roll [[/r 1d4]] to determine the object: on a 1, a vial of @UUID[Compendium.dnd5e.equipment24.Item.phbagAcid0000000]{Acid}; on a 2, a @UUID[Compendium.dnd5e.equipment24.Item.phbagAlchemistsF]{flask of Alchemist’s Fire}; on a 3, a @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Crowbar}; on a 4, a lit @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{Torch}."
+                    "description": "Wyciągasz z kapelusza niemagiczny obiekt. Rzuć [[/r 1d4]], by go określić: przy 1 fiolka @UUID[Compendium.dnd5e.equipment24.Item.phbagAcid0000000]{Kwasu}, przy 2 flaszka @UUID[Compendium.dnd5e.equipment24.Item.phbagAlchemistsF]{Ognia alchemicznego}, przy 3 @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Łom}, przy 4 zapalona @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{Pochodnia}."
                 },
                 "66-70": {
-                    "description": "You suffer a bout of “magic sickness” and have the &amp;Reference[Poisoned] condition for 1 hour."
+                    "description": "Dopada cię „magiczna choroba” i przez 1 godzinę masz stan &amp;Reference[Poisoned]."
                 },
                 "71-75": {
-                    "description": "Masz stan &amp;Reference[Petrified] do końca twojej następnej tury."
+                    "description": "Masz stan &amp;Reference[Petrified] do końca swojej następnej tury."
                 },
                 "76-80": {
-                    "description": "You pull a nonmagical object out of the hat. Roll [[/r 1d4]] to determine the object: on a 1, a @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Dagger}; on a 2, a @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Rope} with a @UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{Grappling Hook} tied to one end; on a 3, a bag of @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{Caltrops}; on a 4, a gem worth 50 GP."
+                    "description": "Wyciągasz z kapelusza niemagiczny obiekt. Rzuć [[/r 1d4]], by go określić: przy 1 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Sztylet}, przy 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Lina} z @UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{Hakiem wspinaczkowym} przywiązanym do jednego końca, przy 3 worek @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{Kolczatek}, przy 4 klejnot o wartości 50 SZ."
                 },
                 "81-85": {
-                    "description": "A creature appears in an unoccupied space as close to you as possible. The creature isn’t under your control and acts as it normally would, and it disappears after 1 hour or when it drops to 0 Hit Points. Roll [[/r 1d4]] to determine the creature: on a 1, a @UUID[Compendium.dnd5e.actors24.Actor.mmCamel000000000]{Camel}; on a 2, a @UUID[Compendium.dnd5e.actors24.Actor.mmConstrictorSna]{Constrictor Snake}; on a 3, an @UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{Elephant}; on a 4, a @UUID[Compendium.dnd5e.actors24.Actor.mmMule0000000000]{Mule}."
+                    "description": "Jak najbliżej ciebie, w niezajętym miejscu, pojawia się istota. Nie jest pod twoją kontrolą i zachowuje się tak, jak zwykle. Znika po 1 godzinie albo gdy jej Punkty wytrzymałości spadną do 0. Rzuć [[/r 1d4]], by ją określić: przy 1 @UUID[Compendium.dnd5e.actors24.Actor.mmCamel000000000]{Wielbłąd}, przy 2 @UUID[Compendium.dnd5e.actors24.Actor.mmConstrictorSna]{Wąż dusiciel}, przy 3 @UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{Słoń}, przy 4 @UUID[Compendium.dnd5e.actors24.Actor.mmMule0000000000]{Muł}."
                 },
                 "86-90": {
-                    "description": "A Hostile @UUID[Compendium.dnd5e.actors24.Actor.PcZ0QjIG6bHpffp9]{Swarm of Bats} flies out of the hat, occupies your space, and attacks you."
+                    "description": "Z kapelusza wylatuje Wrogi @UUID[Compendium.dnd5e.actors24.Actor.PcZ0QjIG6bHpffp9]{Rój nietoperzy}, zajmuje twoje miejsce i cię atakuje."
                 },
                 "91-95": {
-                    "description": "A vertical, 10-foot-diameter, two-way portal to another plane of existence opens in an unoccupied space within 30 feet of you and remains open until the end of your next turn. The DM determines where it leads."
+                    "description": "W niezajętym miejscu w obrębie 30 stóp od ciebie otwiera się pionowy, dwukierunkowy portal o średnicy 10 stóp, prowadzący do innej sfery egzystencji. Pozostaje otwarty do końca twojej następnej tury. To, dokąd prowadzi, określa MP."
                 },
                 "96-100": {
                     "description": "Wyciągasz z kapelusza magiczny przedmiot. Rzuć [[/r 1d6]], by określić jego rzadkość: przy 1–3 — Powszechny, przy 4–5 — Niespotykany, przy 6 — Rzadki. Przedmiot wybiera MP; znika on po 1 godzinie, jeśli wcześniej nie zostanie zużyty ani zniszczony."
@@ -901,19 +901,19 @@
             }
         },
         "Horn of Valhalla: Type and Requirement": {
-            "name": "Horn of Valhalla: Type and Requirement",
+            "name": "Róg z Valhalli: rodzaj i wymaganie",
             "results": {
                 "1-40": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSilverHornOfV]{Silver} (2 spirits); No requirement"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSilverHornOfV]{Srebrny} (2 duchy); brak wymagań"
                 },
                 "41-75": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBrassHornOfVa]{Brass} (3 spirits); Proficiency with all Simple weapons"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBrassHornOfVa]{Mosiężny} (3 duchy); biegłość we wszystkich broniach Prostych"
                 },
                 "76-90": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBronzeHornOfV]{Bronze} (4 spirits); Training with all Medium armor"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBronzeHornOfV]{Spiżowy} (4 duchy); wyszkolenie w noszeniu wszystkich pancerzy średnich"
                 },
                 "91-100": {
-                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Iron} (5 spirits); Proficiency with all Martial weapons"
+                    "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Żelazny} (5 duchów); biegłość we wszystkich broniach Żołnierskich"
                 }
             }
         },
@@ -922,44 +922,44 @@
             "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspHuman000000]"
         },
         "imEKznlZEE0rSsLx": {
-            "name": "Flames",
+            "name": "Płomienie",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]"
         },
         "Incubus Nightmares": {
-            "name": "Incubus Nightmares",
-            "description": "<p>The Incubus’s Victim Has Dreams Of …</p>",
+            "name": "Koszmary od inkuba",
+            "description": "<p>Ofierze inkuba śni się…</p>",
             "results": {
                 "1-1": {
-                    "description": "An angry family member or authority figure."
+                    "description": "Rozgniewany krewny lub ktoś, kto ma nad nią władzę."
                 },
                 "2-2": {
-                    "description": "Being chased through the wilderness."
+                    "description": "Ucieczka przed pościgiem przez dzicz."
                 },
                 "3-3": {
-                    "description": "Being devoured by animals or monsters."
+                    "description": "Pożarcie przez zwierzęta lub potwory."
                 },
                 "4-4": {
-                    "description": "Falling, drowning, or suffocating."
+                    "description": "Spadanie, tonięcie lub duszenie się."
                 },
                 "5-5": {
-                    "description": "A ruinous public embarrassment."
+                    "description": "Druzgocąca publiczna kompromitacja."
                 },
                 "6-6": {
-                    "description": "A shadowy intruder or monstrous silhouette."
+                    "description": "Mroczny intruz lub potworna sylwetka."
                 },
                 "7-7": {
-                    "description": "A traumatic past event."
+                    "description": "Traumatyczne wydarzenie z przeszłości."
                 },
                 "8-8": {
-                    "description": "A visitor with an eerie or enigmatic message."
+                    "description": "Gość z niepokojącą lub zagadkową wiadomością."
                 }
             }
         },
         "Iron Flask Contents": {
-            "name": "Iron Flask Contents",
+            "name": "Zawartość Żelaznej manierki",
             "results": {
                 "1-50": {
-                    "description": "No creature"
+                    "description": "Brak istoty"
                 },
                 "51-51": {
                     "description": "Arcanaloth"
@@ -980,7 +980,7 @@
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDjinni00000000]"
                 },
                 "62-63": {
-                    "description": "Efreeti@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Efreeti}"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Ifryt}"
                 },
                 "64-65": {
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]"
@@ -1055,83 +1055,83 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmJackal00000000]"
         },
         "jAjDgUISYpf5GnE5": {
-            "name": "Orange",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 acid]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> Magical ranged attacks can’t pass through this layer, which is destroyed by a strong wind (such as the one created by <em>Gust of Wind</em>).</p>"
+            "name": "Pomarańczowy",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 acid]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Magiczne ataki dystansowe nie mogą przejść przez tę warstwę, która zostaje zniszczona przez silny wiatr (na przykład stworzony przez <em>Poryw wiatru</em>).</p>"
         },
         "JpUuNwaf83gmUwV4": {
             "name": "Tabela podjęzyków",
             "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]"
         },
         "JT3pbm7yJ23CiCqT": {
-            "name": "Euryale",
+            "name": "Euriale",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
         },
         "kGl8BbIhwg7Ptesu": {
-            "name": "Flames",
+            "name": "Płomienie",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]"
         },
         "Level 1-4": {
-            "name": "Level 1-4",
+            "name": "Poziomy 1-4",
             "results": {
                 "1-54": {
-                    "description": "Wspólny"
+                    "description": "Powszechny"
                 },
                 "55-91": {
                     "description": "Niespotykany"
                 },
                 "92-100": {
-                    "description": "Rare"
+                    "description": "Rzadki"
                 }
             }
         },
         "Level 11-16": {
-            "name": "Level 11-16",
+            "name": "Poziomy 11-16",
             "results": {
                 "1-11": {
-                    "description": "Wspólny"
+                    "description": "Powszechny"
                 },
                 "12-34": {
                     "description": "Niespotykany"
                 },
                 "35-70": {
-                    "description": "Rare"
+                    "description": "Rzadki"
                 },
                 "71-93": {
-                    "description": "Very Rare"
+                    "description": "Bardzo rzadki"
                 },
                 "94-100": {
-                    "description": "Legendary"
+                    "description": "Legendarny"
                 }
             }
         },
         "Level 17-20": {
-            "name": "Level 17-20",
+            "name": "Poziomy 17-20",
             "results": {
                 "1-20": {
-                    "description": "Rare"
+                    "description": "Rzadki"
                 },
                 "21-64": {
-                    "description": "Very Rare"
+                    "description": "Bardzo rzadki"
                 },
                 "65-100": {
-                    "description": "Legendary"
+                    "description": "Legendarny"
                 }
             }
         },
         "Level 5-10": {
-            "name": "Level 5-10",
+            "name": "Poziomy 5-10",
             "results": {
                 "1-30": {
-                    "description": "Wspólny"
+                    "description": "Powszechny"
                 },
                 "31-81": {
                     "description": "Niespotykany"
                 },
                 "82-98": {
-                    "description": "Rare"
+                    "description": "Rzadki"
                 },
                 "99-100": {
-                    "description": "Very Rare"
+                    "description": "Bardzo rzadki"
                 }
             }
         },
@@ -1140,55 +1140,55 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLion0000000000]"
         },
         "Mage Roles": {
-            "name": "Mage Roles",
-            "description": "<p>The Mage Is …</p>",
+            "name": "Role magów",
+            "description": "<p>Ten mag to…</p>",
             "results": {
                 "1-1": {
-                    "description": "An astronomer who draws magic from stars."
+                    "description": "Astronom, który czerpie magię z gwiazd."
                 },
                 "2-2": {
-                    "description": "An author who writes about the occult."
+                    "description": "Autor piszący o okultyzmie."
                 },
                 "3-3": {
-                    "description": "A magical engineer who creates wonders."
+                    "description": "Magiczny inżynier, który tworzy cuda."
                 },
                 "4-4": {
-                    "description": "An oracle who interprets omens."
+                    "description": "Wyrocznia odczytująca omeny."
                 },
                 "5-5": {
-                    "description": "A prodigy with a remarkable magical heritage."
+                    "description": "Cudowne dziecko o niezwykłym magicznym dziedzictwie."
                 },
                 "6-6": {
-                    "description": "A psion whose powers manifest as spells."
+                    "description": "Psionik, którego moce objawiają się jako czary."
                 },
                 "7-7": {
-                    "description": "A scholar investigating ancient lore."
+                    "description": "Uczony badający pradawną wiedzę."
                 },
                 "8-8": {
-                    "description": "A soothsayer who advises rulers."
+                    "description": "Wróżbita, który doradza władcom."
                 },
                 "9-9": {
-                    "description": "A war mage who aids soldiers in battle."
+                    "description": "Mag bojowy wspierający żołnierzy w bitwie."
                 },
                 "10-10": {
-                    "description": "A witch who shares secret wisdom."
+                    "description": "Wiedźma, która dzieli się tajemną mądrością."
                 }
             }
         },
         "Manual of Golems: Type, Time, and Cost": {
-            "name": "Manual of Golems: Type, Time, and Cost",
+            "name": "Podręcznik do budowy golema: rodzaj, czas i koszt",
             "results": {
                 "1-5": {
-                    "description": "<strong>Golem:</strong> Clay Golem<br /><strong>Time:</strong> 30 days<br /><strong>Cost:</strong> 65,000 GP"
+                    "description": "<strong>Golem:</strong> Gliniany golem<br /><strong>Czas:</strong> 30 dni<br /><strong>Koszt:</strong> 65 000 SZ"
                 },
                 "6-17": {
-                    "description": "<strong>Golem:</strong> Flesh Golem<br /><strong>Time:</strong> 60 days<br /><strong>Cost:</strong> 50,000 GP"
+                    "description": "<strong>Golem:</strong> Golem z ciał<br /><strong>Czas:</strong> 60 dni<br /><strong>Koszt:</strong> 50 000 SZ"
                 },
                 "18-18": {
-                    "description": "<strong>Golem:</strong> Iron Golem<br /><strong>Time:</strong> 120 days<br /><strong>Cost:</strong> 100,000 GP"
+                    "description": "<strong>Golem:</strong> Żelazny golem<br /><strong>Czas:</strong> 120 dni<br /><strong>Koszt:</strong> 100 000 SZ"
                 },
                 "19-20": {
-                    "description": "<strong>Golem:</strong> Stone Golem<br /><strong>Time:</strong> 90 days<br /><strong>Cost:</strong> 80,000 GP"
+                    "description": "<strong>Golem:</strong> Kamienny golem<br /><strong>Czas:</strong> 90 dni<br /><strong>Koszt:</strong> 80 000 SZ"
                 }
             }
         },
@@ -1197,25 +1197,25 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]"
         },
         "Minotaur Mazes": {
-            "name": "Minotaur Mazes",
-            "description": "<p>The Minotaur of Baphomet Lurks In …</p>",
+            "name": "Labirynty minotaurów",
+            "description": "<p>Minotaur Baphometa czai się w miejscu takim jak…</p>",
             "results": {
                 "1-1": {
-                    "description": "A multilevel mine or sewer."
+                    "description": "Wielopoziomowa kopalnia lub kanały."
                 },
                 "2-2": {
-                    "description": "Multiple mazes connected by magic portals."
+                    "description": "Kilka labiryntów połączonych magicznymi portalami."
                 },
                 "3-3": {
-                    "description": "A poisonous swamp with labyrinthine paths."
+                    "description": "Trujące bagno z labiryntem ścieżek."
                 },
                 "4-4": {
-                    "description": "The ruins of a buried palace or temple."
+                    "description": "Ruiny zasypanego pałacu lub świątyni."
                 }
             }
         },
         "Mysterious Deck: 13 Cards": {
-            "name": "Mysterious Deck: 13 Cards",
+            "name": "Tajemnicza talia: 13 kart",
             "results": {
                 "1-8": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
@@ -1259,7 +1259,7 @@
             }
         },
         "Mysterious Deck: 22 Cards": {
-            "name": "Mysterious Deck: 22 Cards",
+            "name": "Tajemnicza talia: 22 karty",
             "results": {
                 "1-5": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtBalance000]"
@@ -1330,30 +1330,30 @@
             }
         },
         "Necklace of Prayer Beads Type": {
-            "name": "Necklace of Prayer Beads Type",
+            "name": "Naszyjnik modlitewny: rodzaje koralików",
             "results": {
                 "1-6": {
-                    "description": "Bead of Blessing: @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bless}"
+                    "description": "Koralik błogosławieństwa: @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]"
                 },
                 "7-12": {
-                    "description": "Bead of Curing: @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cure Wounds} (level 2 version)"
+                    "description": "Koralik uzdrowienia: @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds] (wersja 2. kręgu)"
                 },
                 "13-16": {
-                    "description": "Bead of Favor: @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration}"
+                    "description": "Koralik łaski: @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]"
                 },
                 "17-18": {
-                    "description": "Bead of Smiting: @UUID[Compendium.dnd5e.spells24.Item.phbsplShiningSmi]{Shining Smite}"
+                    "description": "Koralik ugodzenia: @UUID[Compendium.dnd5e.spells24.Item.phbsplShiningSmi]"
                 },
                 "19-19": {
-                    "description": "Bead of Summons: @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{Guardian of Faith}"
+                    "description": "Koralik przyzwania: @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]"
                 },
                 "20-20": {
-                    "description": "Bead of Wind Walking: @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWalk00]{Wind Walk}"
+                    "description": "Koralik wędrówki z wiatrem: @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWalk00]"
                 }
             }
         },
         "nIAzWt9uXY5U3kSz": {
-            "name": "Ruin",
+            "name": "Ruina",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000]"
         },
         "Orc": {
@@ -1361,7 +1361,7 @@
             "description": "@UUID[Compendium.dnd5e.origins24.Item.phbspOrc00000000]"
         },
         "oRpNqb5LQrTBwcdV": {
-            "name": "Throne",
+            "name": "Tron",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]"
         },
         "Owl": {
@@ -1369,20 +1369,20 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOwl00000000000]"
         },
         "Owlbear Den Features": {
-            "name": "Owlbear Den Features",
-            "description": "<p>An Owlbear Den Contains …</p>",
+            "name": "Cechy legowiska sowodźwiedzia",
+            "description": "<p>W legowisku sowodźwiedzia znajdują się…</p>",
             "results": {
                 "1-1": {
-                    "description": "Evidence of previous occupants, like bandits, wolves, or dragons."
+                    "description": "Ślady poprzednich mieszkańców, na przykład bandytów, wilków lub smoków."
                 },
                 "2-2": {
-                    "description": "Heaps of regurgitated pellets studded with coins or other treasure."
+                    "description": "Sterty wypluwek naszpikowanych monetami lub innymi skarbami."
                 },
                 "3-3": {
-                    "description": "A nest with 1d6 owlbear eggs."
+                    "description": "Gniazdo i 1k6 jaj sowodźwiedzia."
                 },
                 "4-4": {
-                    "description": "Passages through the earth or hollow trees."
+                    "description": "Przejścia prowadzące przez ziemię lub puste drzewa."
                 }
             }
         },
@@ -1391,11 +1391,11 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPanther0000000]"
         },
         "petFp3KELvvag9R3": {
-            "name": "Star",
+            "name": "Gwiazda",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtStar000000]"
         },
         "phbgenCardinalDi": {
-            "name": "Strony Świata",
+            "name": "Strony świata",
             "results": {
                 "1-1": {
                     "description": "Północ"
@@ -1424,77 +1424,77 @@
                     "description": "<strong>Język:</strong> Krasnoludzki. <strong>Pochodzenie:</strong> Krasnoludy."
                 },
                 "5-6": {
-                    "description": "<strong>Język:</strong> Elficki. <strong>Pochodzenie:</strong> Elfy."
+                    "description": "<strong>Język:</strong> Elfi. <strong>Pochodzenie:</strong> Elfy."
                 },
                 "7-7": {
-                    "description": "<strong>Język:</strong> Olbrzymi. <strong>Pochodzenie:</strong> Olbrzymy."
+                    "description": "<strong>Język:</strong> Giganci. <strong>Pochodzenie:</strong> Giganci."
                 },
                 "8-8": {
                     "description": "<strong>Język:</strong> Gnomi. <strong>Pochodzenie:</strong> Gnomy."
                 },
                 "9-9": {
-                    "description": "<strong>Język:</strong> Goblin. <strong>Pochodzenie:</strong> Goblinoidy."
+                    "description": "<strong>Język:</strong> Gobliński. <strong>Pochodzenie:</strong> Goblinoidy."
                 },
                 "10-11": {
                     "description": "<strong>Język:</strong> Niziołczy. <strong>Pochodzenie:</strong> Niziołki."
                 },
                 "12-12": {
-                    "description": "<strong>Język:</strong> Orkowy. <strong>Pochodzenie:</strong> Orkowie."
+                    "description": "<strong>Język:</strong> Orczy. <strong>Pochodzenie:</strong> Orki."
                 }
             }
         },
         "Potion Miscibility": {
-            "name": "Potion Miscibility",
+            "name": "Mieszanie się mikstur",
             "results": {
                 "1-1": {
-                    "description": "Both potions lose their effects, and the mixture creates a magical explosion in a 5-foot-radius Sphere centered on itself. Each creature in that area takes [[/damage 4d10 type=force]] damage."
+                    "description": "Obie mikstury tracą swoje działanie, a mieszanina wywołuje magiczny wybuch w Sferze o promieniu 5 stóp, której środkiem jest ona sama. Każda istota w tym obszarze otrzymuje [[/damage 4d10 type=force]] obrażeń."
                 },
                 "2-8": {
-                    "description": "Both potions lose their effects, and the mixture becomes an ingested poison of your choice (see @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.UfAEdm3LbTzvQHC5]{Poison})."
+                    "description": "Obie mikstury tracą swoje działanie, a mieszanina staje się wybraną przez ciebie trucizną pokarmową (zobacz @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.UfAEdm3LbTzvQHC5]{Truciznę})."
                 },
                 "9-15": {
-                    "description": "Both potions lose their effects."
+                    "description": "Obie mikstury tracą swoje działanie."
                 },
                 "16-25": {
-                    "description": "One potion loses its effect."
+                    "description": "Jedna mikstura traci swoje działanie."
                 },
                 "26-35": {
-                    "description": "Both potions work, but with their numerical effects and durations halved. If a potion has no numerical effect and no duration, it instead loses its effect."
+                    "description": "Obie mikstury działają, ale ich efekty liczbowe i czas trwania są zmniejszone o połowę. Jeśli mikstura nie ma efektów liczbowych ani czasu trwania, zamiast tego traci swoje działanie."
                 },
                 "36-90": {
-                    "description": "Both potions work normally."
+                    "description": "Obie mikstury działają normalnie."
                 },
                 "91-99": {
-                    "description": "Both potions work, but the numerical effects and duration of one potion are <span>doubled</span>. If neither potion has anything to double in this way, they work normally."
+                    "description": "Obie mikstury działają, ale efekty liczbowe i czas trwania jednej z nich są <span>podwojone</span>. Jeśli żadna z mikstur nie ma niczego, co dałoby się w ten sposób podwoić, obie działają normalnie."
                 },
                 "100-100": {
-                    "description": "Only one potion works, but its effects are permanent. Choose the simplest effect to make permanent or the one that seems the most fun. For example, a Potion of Healing might increase the drinker’s Hit Point maximum by [[/roll 2d4 + 2]], or a Potion of Invisibility might give the drinker the Invisible condition indefinitely. At your discretion, a Dispel Magic spell or similar magic might end this lasting effect."
+                    "description": "Działa tylko jedna mikstura, ale jej efekty są trwałe. Wybierz najprostszy efekt, który ma stać się trwały, albo ten, który wydaje się najzabawniejszy. Na przykład Mikstura leczenia może zwiększyć maksimum Punktów wytrzymałości pijącego o [[/roll 2d4 + 2]], a Mikstura niewidzialności może sprawić, że pijący ma stan Niewidzialny bezterminowo. Według twojego uznania czar Rozproszenie magii albo podobna magia może zakończyć ten trwały efekt."
                 }
             }
         },
         "Potion of Resistance Type": {
-            "name": "Potion of Resistance Type",
+            "name": "Mikstura odporności: typ obrażeń",
             "results": {
                 "1-1": {
-                    "description": "Kwas"
+                    "description": "od Kwasu"
                 },
                 "2-2": {
-                    "description": "Zimno"
+                    "description": "od Zimna"
                 },
                 "3-3": {
-                    "description": "Ogień"
+                    "description": "od Ognia"
                 },
                 "4-4": {
                     "description": "od Mocy"
                 },
                 "5-5": {
-                    "description": "Elektryczność"
+                    "description": "od Elektryczności"
                 },
                 "6-6": {
                     "description": "Nekrotyczne"
                 },
                 "7-7": {
-                    "description": "Trucizna"
+                    "description": "od Trucizny"
                 },
                 "8-8": {
                     "description": "Psychiczne"
@@ -1511,25 +1511,25 @@
             "name": "Warstwy pryzmatyczne",
             "results": {
                 "1-1": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects</em>: Nonmagical ranged attacks can’t pass through this layer, which is destroyed if it takes at least 25 Cold damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 fire]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty</em>: Niemagiczne ataki dystansowe nie mogą przejść przez tę warstwę, która zostaje zniszczona, jeśli otrzyma co najmniej 25 obrażeń od Zimna.</p>"
                 },
                 "2-2": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 acid]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> Magical ranged attacks can’t pass through this layer, which is destroyed by a strong wind (such as the one created by <em>Gust of Wind</em>).</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 acid]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Magiczne ataki dystansowe nie mogą przejść przez tę warstwę, która zostaje zniszczona przez silny wiatr (na przykład stworzony przez <em>Poryw wiatru</em>).</p>"
                 },
                 "3-3": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> The layer is destroyed if it takes at least 60 force damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 lightning]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Warstwa zostaje zniszczona, jeśli otrzyma co najmniej 60 obrażeń od Mocy.</p>"
                 },
                 "4-4": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> A <em>Passwall</em> spell, or another spell of equal or greater level that can open a portal on a solid surface, destroys this layer.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 poison]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Czar <em>Przejście w murze</em> lub inny czar tego samego lub wyższego kręgu, który może otworzyć portal na solidnej powierzchni, niszczy tę warstwę.</p>"
                 },
                 "5-5": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> The layer is destroyed if it takes at least 25 Fire damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 cold]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Warstwa zostaje zniszczona, jeśli otrzyma co najmniej 25 obrażeń od Ognia.</p>"
                 },
                 "6-6": {
-                    "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p><p><em>Additional Effects:</em> Spells can’t be cast through this layer, which is destroyed by Bright Light shed by the <em>Daylight</em> spell.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Restrained] i na końcu każdej swojej tury wykonuje rzut obronny [[/save con]]. Po trzech sukcesach stan się kończy. Po trzech porażkach cel ma stan &amp;Reference[Petrified], dopóki nie uwolni go efekt taki jak czar <em>Większe przywrócenie</em>. Sukcesy i porażki nie muszą następować po sobie. Zapisuj jedne i drugie, dopóki cel nie uzbiera trzech tego samego rodzaju.</p><p><em>Dodatkowe efekty:</em> Przez tę warstwę nie można rzucać czarów, a niszczy ją Jasne światło emitowane przez czar <em>Światło dnia</em>.</p>"
                 },
                 "7-7": {
-                    "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p><p><em>Additional Effects:</em> This layer is destroyed by <em>Dispel Magic</em>.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Blinded] i na początku twojej następnej tury wykonuje rzut obronny [[/save wis]]. Przy udanym rzucie stan się kończy. Przy nieudanym rzucie stan się kończy, a istota teleportuje się do innej sfery egzystencji (wybór MP).</p><p><em>Dodatkowe efekty:</em> Tę warstwę niszczy <em>Rozproszenie magii</em>.</p>"
                 }
             }
         },
@@ -1537,69 +1537,69 @@
             "name": "Pryzmatyczne promienie",
             "results": {
                 "1-1": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 fire]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
                 },
                 "2-2": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6]] acid damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> [[/damage 12d6]] obrażeń od Kwasu.</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
                 },
                 "3-3": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 lightning]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 lightning]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
                 },
                 "4-4": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 poison]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
                 },
                 "5-5": {
-                    "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 cold]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
                 },
                 "6-6": {
-                    "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Restrained] i na końcu każdej swojej tury wykonuje rzut obronny [[/save con]]. Po trzech sukcesach stan się kończy. Po trzech porażkach cel ma stan &amp;Reference[Petrified], dopóki nie uwolni go efekt taki jak czar <em>Większe przywrócenie</em>. Sukcesy i porażki nie muszą następować po sobie. Zapisuj jedne i drugie, dopóki cel nie uzbiera trzech tego samego rodzaju.</p>"
                 },
                 "7-7": {
-                    "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>"
+                    "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Blinded] i na początku twojej następnej tury wykonuje rzut obronny [[/save wis]]. Przy udanym rzucie stan się kończy. Przy nieudanym rzucie stan się kończy, a istota teleportuje się do innej sfery egzystencji (wybór MP).</p>"
                 },
                 "8-8": {
-                    "description": "<p>The target is struck by two rays. Roll twice, rerolling any 8.</p>"
+                    "description": "<p>W cel trafiają dwa promienie. Rzuć dwa razy, przerzucając każdą 8.</p>"
                 }
             }
         },
         "Pseudodragon Treats": {
-            "name": "Pseudodragon Treats",
-            "description": "<p>The Pseudodragon Wants …</p>",
+            "name": "Upominki dla pseudosmoka",
+            "description": "<p>Pseudosmok chce…</p>",
             "results": {
                 "1-1": {
-                    "description": "Flamboyant accessories it can wear."
+                    "description": "Krzykliwych dodatków, które mógłby nosić."
                 },
                 "2-2": {
-                    "description": "Mementos from a lost friend or master."
+                    "description": "Pamiątek po utraconym przyjacielu lub panu."
                 },
                 "3-3": {
-                    "description": "Outlandish delicacies—like axe beak-egg omelets or mammoth-milk cheese."
+                    "description": "Dziwacznych przysmaków, na przykład omletów z jaj toporodzioba lub sera z mleka mamuta."
                 },
                 "4-4": {
-                    "description": "The possessions of a sibling, rival, or master."
+                    "description": "Rzeczy należących do rodzeństwa, rywala lub pana."
                 },
                 "5-5": {
-                    "description": "Shiny gifts, from gems to abalone shells."
+                    "description": "Błyszczących prezentów, od klejnotów po muszle słuchotek."
                 },
                 "6-6": {
-                    "description": "Soft bedding and stuffed toys."
+                    "description": "Miękkiej pościeli i pluszaków."
                 },
                 "7-7": {
-                    "description": "A specific cook’s signature dessert."
+                    "description": "Popisowego deseru konkretnego kucharza."
                 },
                 "8-8": {
-                    "description": "Time-consuming beauty treatments."
+                    "description": "Czasochłonnych zabiegów upiększających."
                 },
                 "9-9": {
-                    "description": "To hear a bedtime story or favorite song."
+                    "description": "Usłyszeć bajkę na dobranoc lub ulubioną piosenkę."
                 },
                 "10-10": {
-                    "description": "Trophies and important-sounding titles."
+                    "description": "Trofeów i poważnie brzmiących tytułów."
                 }
             }
         },
         "Puzzle": {
-            "name": "Puzzle",
+            "name": "Zagadka",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtPuzzle0000]"
         },
         "pzL0RD1tg43fqDTo": {
@@ -1607,7 +1607,7 @@
             "description": "@UUID[Compendium.dnd5e.tables24.RollTable.phbSublanguageTa]"
         },
         "q7k0kww4KOcCQh8Z": {
-            "name": "Moon",
+            "name": "Księżyc",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]"
         },
         "Rat": {
@@ -1615,8 +1615,8 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRat00000000000]"
         },
         "Reincarnated Species": {
-            "name": "Gatunki, które się odrodziły",
-            "description": "<p>Rzuć [[/r 1d10]] i skorzystaj z poniższej tabeli, aby określić gatunek ciała, lub Mistrz Podziemi wybiera inną grywalną rasę.</p>",
+            "name": "Gatunki po reinkarnacji",
+            "description": "<p>Rzuć [[/r 1d10]] i skorzystaj z poniższej tabeli, aby określić gatunek ciała, lub Mistrz Podziemi wybiera inny grywalny gatunek.</p>",
             "results": {
                 "1-1": {
                     "description": "<p>Aasimar</p>"
@@ -1651,7 +1651,7 @@
             }
         },
         "Ring of Resistance: Damage Type and Gemstone": {
-            "name": "Ring of Resistance: Damage Type and Gemstone",
+            "name": "Pierścień odporności: typ obrażeń i kamień",
             "results": {
                 "1-1": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfYXWn7YguDb]"
@@ -1686,47 +1686,47 @@
             }
         },
         "rMJiKI5wApRiSebO": {
-            "name": "Throne",
+            "name": "Tron",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000]"
         },
         "Robe of Useful Items": {
             "name": "Szata przydatnych rzeczy",
             "results": {
                 "1-8": {
-                    "description": "Bag of [[/award 100GP]]"
+                    "description": "Sakiewka z [[/award 100GP]]"
                 },
                 "9-15": {
-                    "description": "Silver coffer (1 foot long, 6 inches wide and deep) worth 500 GP"
+                    "description": "Srebrna szkatułka (długa na 1 stopę, szeroka i głęboka na 6 cali) o wartości 500 SZ"
                 },
                 "16-22": {
-                    "description": "Żelazne drzwi (do 10 stóp szerokości i 10 stóp wysokości, z ryglem po jednej wybranej stronie), które można umieścić w otworze, który możesz dosięgnąć; drzwi dopasowują się do otworu, mocując się i osadzając na zawiasach"
+                    "description": "Żelazne drzwi (szerokie i wysokie na maksymalnie 10 stóp, zaryglowane po wybranej przez ciebie stronie), które możesz umieścić w otworze w swoim zasięgu; dopasowują się do otworu, same się w nim mocując i osadzając na zawiasach"
                 },
                 "23-30": {
-                    "description": "10 gems worth 100 GP each"
+                    "description": "10 klejnotów o wartości 100 SZ każdy"
                 },
                 "31-44": {
                     "description": "Drewniana drabina (24 stopy długości)"
                 },
                 "45-51": {
-                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Riding Horse} with a Riding Saddle"
+                    "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000] z siodłem wierzchowym"
                 },
                 "52-59": {
-                    "description": "Open pit (a 10-foot Cube), which you can place on the ground within 10 feet of yourself"
+                    "description": "Otwarty dół (Sześcian o boku 10 stóp), który możesz umieścić na ziemi w obrębie 10 stóp od siebie"
                 },
                 "60-68": {
-                    "description": "4 @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{Potions of Healing}"
+                    "description": "4 @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{mikstury leczenia}"
                 },
                 "69-75": {
                     "description": "@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000] (12 stóp długości)"
                 },
                 "76-83": {
-                    "description": "Spell Scroll containing one spell of level 1, 2, or 3 (your choice)"
+                    "description": "Magiczny zwój z jednym czarem 1., 2. lub 3. kręgu (do twojego wyboru)"
                 },
                 "84-90": {
-                    "description": "2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastiffs}"
+                    "description": "2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{mastify}"
                 },
                 "91-96": {
-                    "description": "Okno (2 na 4 stopy, do 2 stóp głębokości), które można umieścić na pionowej powierzchni, której możesz dosięgnąć"
+                    "description": "Okno (2 stopy na 4 stopy, głębokie na maksymalnie 2 stopy), które możesz umieścić na pionowej powierzchni w swoim zasięgu"
                 },
                 "97-100": {
                     "description": "@UUID[Compendium.dnd5e.equipment24.Item.phbagRamPortable]"
@@ -1767,125 +1767,125 @@
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSage000000]"
         },
         "Senses": {
-            "name": "Zmysł",
+            "name": "Zmysły",
             "results": {
                 "1-1": {
-                    "description": "Hearing and standard vision out to 30 feet"
+                    "description": "Słuch i zwykły wzrok na odległość do 30 stóp"
                 },
                 "2-2": {
-                    "description": "Hearing and standard vision out to 60 feet"
+                    "description": "Słuch i zwykły wzrok na odległość do 60 stóp"
                 },
                 "3-3": {
-                    "description": "Hearing and standard vision out to 120 feet"
+                    "description": "Słuch i zwykły wzrok na odległość do 120 stóp"
                 },
                 "4-4": {
-                    "description": "Hearing and Darkvision out to 120 feet"
+                    "description": "Słuch i Widzenie w ciemności na odległość do 120 stóp"
                 }
             }
         },
         "Shadow Shapes": {
-            "name": "Shadow Shapes",
-            "description": "<p>The Shadow Appears As …</p>",
+            "name": "Kształty cieni",
+            "description": "<p>Cień wygląda jak…</p>",
             "results": {
                 "1-1": {
-                    "description": "A distorted stalker that lurks in the woods."
+                    "description": "Zniekształcony prześladowca, który czai się w lesie."
                 },
                 "2-2": {
-                    "description": "A fiend that dwells near a wicked ritual site."
+                    "description": "Czart mieszkający w pobliżu miejsca niegodziwych rytuałów."
                 },
                 "3-3": {
-                    "description": "Grasping hands that haunt a miser’s home."
+                    "description": "Chciwe ręce, które nawiedzają dom skąpca."
                 },
                 "4-4": {
-                    "description": "A grim storybook character that follows those who speak its name."
+                    "description": "Ponura postać z bajki, która podąża za każdym, kto wypowie jej imię."
                 },
                 "5-5": {
-                    "description": "Its target, acting in eerie pantomime."
+                    "description": "Jego ofiara odgrywająca niesamowitą pantomimę."
                 },
                 "6-6": {
-                    "description": "An ominous priest that haunts a defiled site."
+                    "description": "Złowieszczy kapłan, który nawiedza zbezczeszczone miejsce."
                 }
             }
         },
         "Skeleton Pantomimes": {
-            "name": "Skeleton Pantomimes",
-            "description": "<p>Left to Its Own Devices, the Skeleton …</p>",
+            "name": "Pantomimy szkieletów",
+            "description": "<p>Szkielet pozostawiony sam sobie…</p>",
             "results": {
                 "1-1": {
-                    "description": "Delivers meal salvers or ages-old correspondence to the crypt of its dead master."
+                    "description": "Zanosi tace z posiłkami lub listy sprzed wieków do krypty martwego pana."
                 },
                 "2-2": {
-                    "description": "Endlessly trains in battle with other skeletons, despite being hacked to animate splinters."
+                    "description": "Bez końca ćwiczy walkę z innymi szkieletami, choć porąbano go już na ożywione drzazgi."
                 },
                 "3-3": {
-                    "description": "Mimics ways it entertained itself in life, such as acting, dancing, or reading."
+                    "description": "Naśladuje rozrywki, które lubił za życia, na przykład grę aktorską, taniec lub czytanie."
                 },
                 "4-4": {
-                    "description": "Performs a familiar task, such as cleaning, cooking, mining, or praying."
+                    "description": "Wykonuje znajomą czynność, na przykład sprząta, gotuje, kopie w kopalni lub modli się."
                 },
                 "5-5": {
-                    "description": "Repeats its final moments of life."
+                    "description": "Odgrywa ostatnie chwile swojego życia."
                 },
                 "6-6": {
-                    "description": "Stands guard at the post it protected in life."
+                    "description": "Stoi na straży posterunku, którego bronił za życia."
                 }
             }
         },
         "Special": {
             "name": "Specjalne",
-            "description": "<p>The target is struck by two rays. Roll twice, rerolling any 8.</p>"
+            "description": "<p>W cel trafiają dwa promienie. Rzuć dwa razy, przerzucając każdą 8.</p>"
         },
         "Special Purpose": {
             "name": "Specjalne przeznaczenie ",
             "results": {
                 "1-1": {
-                    "description": "<strong>Aligned.</strong> The item seeks to defeat or destroy those of a diametrically opposed alignment. Such an item is never Neutral."
+                    "description": "<strong>Wierny charakterowi.</strong> Przedmiot dąży do pokonania albo zniszczenia tych, którzy mają diametralnie przeciwny charakter. Taki przedmiot nigdy nie jest Neutralny."
                 },
                 "2-2": {
-                    "description": "<strong>Bane.</strong> The item seeks to thwart or destroy creatures of a particular type, such as Constructs, Fiends, or Undead."
+                    "description": "<strong>Zguba.</strong> Przedmiot dąży do powstrzymania albo zniszczenia istot określonego typu, takich jak Konstrukty, Czarty albo Nieumarli."
                 },
                 "3-3": {
-                    "description": "<strong>Creator Seeker.</strong> The item seeks its creator and wants to understand why it was created."
+                    "description": "<strong>Poszukiwacz stwórcy.</strong> Przedmiot poszukuje swojego stwórcy i chce zrozumieć, dlaczego powstał."
                 },
                 "4-4": {
-                    "description": "<strong>Destiny Seeker.</strong> The item believes it and its bearer have key roles to play in future events."
+                    "description": "<strong>Poszukiwacz przeznaczenia.</strong> Przedmiot jest przekonany, że on i jego posiadacz mają do odegrania kluczowe role w przyszłych wydarzeniach."
                 },
                 "5-5": {
-                    "description": "<strong>Destroyer.</strong> The item craves destruction and goads its user to fight arbitrarily."
+                    "description": "<strong>Niszczyciel.</strong> Przedmiot pragnie zniszczenia i bez powodu prowokuje swojego użytkownika do walki."
                 },
                 "6-6": {
-                    "description": "<strong>Glory Seeker.</strong> The item seeks renown as the greatest magic item in the world by winning fame or notoriety for its user."
+                    "description": "<strong>Poszukiwacz chwały.</strong> Przedmiot pragnie uznania za najwspanialszy magiczny przedmiot na świecie, więc zabiega o sławę albo niesławę swojego użytkownika."
                 },
                 "7-7": {
-                    "description": "<strong>Lore Seeker.</strong> The item craves knowledge or is determined to solve a mystery, learn a secret, or unravel a cryptic prophecy."
+                    "description": "<strong>Poszukiwacz wiedzy.</strong> Przedmiot pragnie wiedzy albo chce za wszelką cenę rozwiązać tajemnicę, poznać sekret albo rozwikłać zagadkowe proroctwo."
                 },
                 "8-8": {
-                    "description": "<strong>Protector.</strong> The item seeks to defend a particular kind of creature, such as elves or werewolves."
+                    "description": "<strong>Obrońca.</strong> Przedmiot dąży do obrony istot określonego rodzaju, na przykład elfów albo wilkołaków."
                 },
                 "9-9": {
-                    "description": "<strong>Soulmate Seeker.</strong> The item seeks another sentient magic item, perhaps one that is similar to itself."
+                    "description": "<strong>Poszukiwacz bratniej duszy.</strong> Przedmiot poszukuje innego świadomego magicznego przedmiotu, być może podobnego do siebie."
                 },
                 "10-10": {
-                    "description": "<strong>Templar.</strong> The item seeks to defend the servants and interests of a particular deity."
+                    "description": "<strong>Templariusz.</strong> Przedmiot dąży do obrony sług i interesów określonego bóstwa."
                 }
             }
         },
         "Sphere of Annihilation Interaction Results": {
-            "name": "Sphere of Annihilation Interaction Results",
+            "name": "Kula anihilacji: skutki zetknięcia",
             "results": {
                 "1-50": {
                     "description": "Kula ulega zniszczeniu."
                 },
                 "51-85": {
-                    "description": "Kula wlatuje do portalu albo przestrzeni pozawymiarowej."
+                    "description": "Kula przechodzi przez portal albo do przestrzeni pozawymiarowej."
                 },
                 "86-100": {
-                    "description": "A spatial rift sends the sphere and each creature and object within 180 feet of the sphere to a random plane of existence."
+                    "description": "Rozdarcie przestrzeni przenosi kulę oraz każdą istotę i każdy obiekt w obrębie 180 stóp od niej do losowej sfery egzystencji."
                 }
             }
         },
         "sT9ULq3ZPnBuh0AY": {
-            "name": "Skull",
+            "name": "Czaszka",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000]"
         },
         "Standard Languages": {
@@ -1897,78 +1897,78 @@
             }
         },
         "Stirge Roosts": {
-            "name": "Stirge Roosts",
-            "description": "<p>Between Hunts, the Stirge Lurks In …</p>",
+            "name": "Kryjówki żądlaków",
+            "description": "<p>Między łowami żądlak czai się w miejscu takim jak…</p>",
             "results": {
                 "1-1": {
-                    "description": "The attic or furniture of a ruined building."
+                    "description": "Strych lub meble w zrujnowanym budynku."
                 },
                 "2-2": {
-                    "description": "A cave or narrow crevice."
+                    "description": "Jaskinia lub wąska szczelina."
                 },
                 "3-3": {
-                    "description": "A hollow tree or thicket."
+                    "description": "Puste drzewo lub gęstwina."
                 },
                 "4-4": {
-                    "description": "The remains of a gigantic, dead creature."
+                    "description": "Szczątki gigantycznej, martwej istoty."
                 }
             }
         },
         "Stone Golem Orders": {
-            "name": "Stone Golem Orders",
-            "description": "<p>The Stone Golem Follows Orders To …</p>",
+            "name": "Rozkazy kamiennych golemów",
+            "description": "<p>Kamienny golem ma rozkaz…</p>",
             "results": {
                 "1-1": {
-                    "description": "Allow only those wearing ritual garb to pass."
+                    "description": "Przepuszczać tylko tych, którzy noszą rytualne szaty."
                 },
                 "2-2": {
-                    "description": "Cast Slow on and aid in apprehending anyone who touches a city’s prized relic."
+                    "description": "Rzucić Spowolnienie na każdego, kto dotknie cennej relikwii miasta, i pomóc w jego schwytaniu."
                 },
                 "3-3": {
-                    "description": "Destroy a dam or bridge at the command of one bearing a ruler’s medallion of office."
+                    "description": "Zniszczyć tamę lub most na polecenie tego, kto nosi medalion urzędu władcy."
                 },
                 "4-4": {
-                    "description": "Obey whoever places a missing crest in its chest, then deactivate for a year."
+                    "description": "Słuchać tego, kto umieści brakujący herb w jego piersi, a potem na rok zastygnąć."
                 },
                 "5-5": {
-                    "description": "Reveal a hidden passage to those who recite a leader’s final words."
+                    "description": "Odsłonić ukryte przejście przed tymi, którzy wyrecytują ostatnie słowa przywódcy."
                 },
                 "6-6": {
-                    "description": "Watch for and do battle with the type of monster that slew the hero it resembles."
+                    "description": "Wypatrywać potworów tego rodzaju, który zabił przedstawianego przez golema bohatera, i walczyć z nimi."
                 }
             }
         },
         "Succubus Temptations": {
-            "name": "Succubus Temptations",
-            "description": "<p>The Succubus Manipulates Its Target By …</p>",
+            "name": "Pokusy sukuba",
+            "description": "<p>Sukub manipuluje celem, bo…</p>",
             "results": {
                 "1-1": {
-                    "description": "Adopting the form of a lost loved one."
+                    "description": "Przybiera postać utraconej bliskiej osoby."
                 },
                 "2-2": {
-                    "description": "Charming someone close to its target."
+                    "description": "Rzuca urok na kogoś bliskiego celowi."
                 },
                 "3-3": {
-                    "description": "Isolating them from their loved ones."
+                    "description": "Odcina go od bliskich."
                 },
                 "4-4": {
-                    "description": "Manipulating events to bring surprise fortune."
+                    "description": "Steruje wydarzeniami tak, by przyniosły mu nieoczekiwane szczęście."
                 },
                 "5-5": {
-                    "description": "Posing as a flattering underling."
+                    "description": "Udaje schlebiającego mu podwładnego."
                 },
                 "6-6": {
-                    "description": "Taking the form of one in need of protection."
+                    "description": "Przybiera postać kogoś, kto potrzebuje ochrony."
                 }
             }
         },
         "sxKB8VQEBh0roKnc": {
-            "name": "Moon",
+            "name": "Księżyc",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000]"
         },
         "t0CrtbVhYtW3a7Lt": {
-            "name": "Red",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects</em>: Nonmagical ranged attacks can’t pass through this layer, which is destroyed if it takes at least 25 Cold damage.</p>"
+            "name": "Czerwony",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 fire]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty</em>: Niemagiczne ataki dystansowe nie mogą przejść przez tę warstwę, która zostaje zniszczona, jeśli otrzyma co najmniej 25 obrażeń od Zimna.</p>"
         },
         "Talons": {
             "name": "Szpony",
@@ -2004,47 +2004,47 @@
             }
         },
         "Teleport Mishap": {
-            "name": "Nieudany Teleport",
-            "description": "<p><strong>Obrażenia przy wpadce:</strong> [[/damage 3d10 type=force]]</p><p><strong>Odległość odchylenia od celu:</strong> [[/r 2d12#Miles]]{2k12 mil} [[/r 1d8#Direction]]{Kierunek}</p>",
+            "name": "Wyniki teleportacji",
+            "description": "<p><strong>Obrażenia przy wypadku:</strong> [[/damage 3d10 type=force]]</p><p><strong>Odległość od celu:</strong> [[/r 2d12#Miles]]{2k12 mil} [[/r 1d8#Direction]]{Kierunek}</p>",
             "results": {
                 "1-5": {
-                    "description": "<strong>Bardzo dobrze znane:</strong> Wpadka"
+                    "description": "<strong>Bardzo znajomy:</strong> Wypadek"
                 },
                 "1-33": {
-                    "description": "<strong>Widziane od niechcenia:</strong> Nieszczęście"
+                    "description": "<strong>Widziany przelotnie:</strong> Wypadek"
                 },
                 "1-43": {
-                    "description": "<strong>Obejrzane lub opisane:</strong> Nieszczęście"
+                    "description": "<strong>Widziany raz lub opisany:</strong> Wypadek"
                 },
                 "1-50": {
-                    "description": "<strong>Fałszywy cel podróży:</strong> Nieszczęście"
+                    "description": "<strong>Fałszywy cel:</strong> Wypadek"
                 },
                 "1-100": {
-                    "description": "<strong>Powiązany obiekt:</strong> Na celu"
+                    "description": "<strong>Połączony obiekt:</strong> Na celu"
                 },
                 "6-13": {
-                    "description": "<strong>Bardzo dobrze znane:</strong> Podobny obszar"
+                    "description": "<strong>Bardzo znajomy:</strong> Podobny obszar"
                 },
                 "14-24": {
-                    "description": "<strong>Bardzo dobrze znane:</strong> Odchylenie od celu"
+                    "description": "<strong>Bardzo znajomy:</strong> Poza celem"
                 },
                 "25-100": {
-                    "description": "<strong>Bardzo dobrze znane:</strong> Na celu"
+                    "description": "<strong>Bardzo znajomy:</strong> Na celu"
                 },
                 "34-43": {
-                    "description": "<strong>Widziany od niechcenia:</strong> Podobny obszar"
+                    "description": "<strong>Widziany przelotnie:</strong> Podobny obszar"
                 },
                 "44-53": {
-                    "description": "<strong>Obejrzane lub opisane:</strong> Podobny obszar"
+                    "description": "<strong>Widziany raz lub opisany:</strong> Podobny obszar"
                 },
                 "51-100": {
-                    "description": "<strong>Fałszywy cel podróży:</strong> Podobny obszar"
+                    "description": "<strong>Fałszywy cel:</strong> Podobny obszar"
                 },
                 "54-73": {
-                    "description": "<strong>Wyświetlone lub opisane:</strong> Poza celem"
+                    "description": "<strong>Widziany raz lub opisany:</strong> Poza celem"
                 },
                 "74-100": {
-                    "description": "<strong>Wyświetlone lub opisane:</strong> Na celowniku"
+                    "description": "<strong>Widziany raz lub opisany:</strong> Na celu"
                 }
             }
         },
@@ -2075,10 +2075,10 @@
                     "description": "Mosiężny pierścień, który nigdy nie matowieje"
                 },
                 "6-6": {
-                    "description": "Stare szachy wykonane ze szkła"
+                    "description": "Stara figurka szachowa wykonana ze szkła"
                 },
                 "7-7": {
-                    "description": "Para kości do gry w z kostnych stawów, z czaszką na ściance, na której normalnie widniałoby sześć oczek"
+                    "description": "Para kości do gry z kostek dłoni, z symbolem czaszki na ściance, na której normalnie widniałoby sześć oczek"
                 },
                 "8-8": {
                     "description": "Mały posążek przedstawiający koszmarne stworzenie, które sprowadza niepokojące sny, gdy śpisz w jego pobliżu"
@@ -2093,7 +2093,7 @@
                     "description": "Bryłka o wadze 1 uncji wykonana z nieznanego materiału"
                 },
                 "12-12": {
-                    "description": "Mała lalka z tkaniny nabijana igłami"
+                    "description": "Mała szmaciana laleczka z powbijanymi igłami"
                 },
                 "13-13": {
                     "description": "Ząb nieznanej bestii"
@@ -2153,7 +2153,7 @@
                     "description": "Srebrna odznaka w kształcie pięcioramiennej gwiazdy"
                 },
                 "32-32": {
-                    "description": "Nóż należący do krewnego"
+                    "description": "Nóż, który należał do twojego krewnego"
                 },
                 "33-33": {
                     "description": "Szklana fiolka wypełniona obciętymi paznokciami"
@@ -2162,7 +2162,7 @@
                     "description": "Prostokątne metalowe urządzenie z dwiema małymi miseczkami na jednym końcu, które iskrzy, gdy zamoknie"
                 },
                 "35-35": {
-                    "description": "Biała, cekinowa rękawica w rozmiarze ludzkiej dłoni"
+                    "description": "Biała rękawiczka z cekinami, pasująca na człowieka"
                 },
                 "36-36": {
                     "description": "Kamizelka ze stu drobnymi kieszonkami"
@@ -2177,16 +2177,16 @@
                     "description": "Pusta szklana fiolka o zapachu perfum"
                 },
                 "40-40": {
-                    "description": "Klejnot, który dla wszystkich poza tobą wygląda jak bryła węgla"
+                    "description": "Klejnot, który dla wszystkich poza tobą wygląda jak bryłka węgla"
                 },
                 "41-41": {
                     "description": "Strzęp materiału ze starego sztandaru"
                 },
                 "42-42": {
-                    "description": "Insygnia rangi należąca do zaginionego legionisty"
+                    "description": "Insygnia rangi zaginionego legionisty"
                 },
                 "43-43": {
-                    "description": "Srebrny dzwonek bez kołatki"
+                    "description": "Srebrny dzwonek bez serca"
                 },
                 "44-44": {
                     "description": "Mechaniczny kanarek zamknięty w lampie"
@@ -2195,10 +2195,10 @@
                     "description": "Miniaturowa szkatułka wyrzeźbiona tak, by wyglądała, jakby miała wiele nóżek u spodu"
                 },
                 "46-46": {
-                    "description": "Martwa chochlikowata istotka zamknięta w przezroczystej szklanej butelce"
+                    "description": "Martwy chochlik zamknięty w przezroczystej szklanej butelce"
                 },
                 "47-47": {
-                    "description": "Metalowa puszka bez żadnego otworu, która wydaje dźwięki, jakby była wypełniona cieczą, piaskiem, pająkami lub potłuczonym szkłem (do wyboru)"
+                    "description": "Metalowa puszka bez żadnego otworu, która wydaje dźwięki, jakby była wypełniona cieczą, piaskiem, pająkami lub potłuczonym szkłem (do twojego wyboru)"
                 },
                 "48-48": {
                     "description": "Szklana kula wypełniona wodą, w której pływa mechaniczna złota rybka"
@@ -2240,7 +2240,7 @@
                     "description": "Szklane oko"
                 },
                 "61-61": {
-                    "description": "Broszka z wizerunkiem ohydnej osoby"
+                    "description": "Kamea z wizerunkiem ohydnej osoby"
                 },
                 "62-62": {
                     "description": "Srebrna czaszka wielkości monety"
@@ -2282,7 +2282,7 @@
                     "description": "Wachlarz, który po rozłożeniu ukazuje śpiącego kota"
                 },
                 "75-75": {
-                    "description": "Zestaw kościanych fajek"
+                    "description": "Zestaw kościanych piszczałek"
                 },
                 "76-76": {
                     "description": "Czterolistna koniczyna wciśnięta między karty książki o manierach i etykiecie"
@@ -2339,7 +2339,7 @@
                     "description": "Pusta butelka po winie z ozdobną etykietą o treści: „Winnica Maga Win, Tłoczony Czerwony Smok, 331422-W”"
                 },
                 "94-94": {
-                    "description": "Płytka mozaiki z wielobarwną, błyszczącą powierzchnią"
+                    "description": "Płytka mozaiki z wielobarwną, szkliwioną powierzchnią"
                 },
                 "95-95": {
                     "description": "Skamieniała mysz"
@@ -2362,142 +2362,142 @@
             }
         },
         "trQNDzdEF19fadQK": {
-            "name": "Jester",
+            "name": "Błazen",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]"
         },
         "Tzf8H1DJyFsmBqaN": {
-            "name": "Jester",
+            "name": "Błazen",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtJester0000]"
         },
         "uA69bAczU0ATdEt4": {
-            "name": "Green",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects:</em> A <em>Passwall</em> spell, or another spell of equal or greater level that can open a portal on a solid surface, destroys this layer.</p>"
+            "name": "Zielony",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 poison]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p><p><em>Dodatkowe efekty:</em> Czar <em>Przejście w murze</em> lub inny czar tego samego lub wyższego kręgu, który może otworzyć portal na solidnej powierzchni, niszczy tę warstwę.</p>"
         },
         "v5WZsl3D7AcVp8kv": {
-            "name": "Euryale",
+            "name": "Euriale",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000]"
         },
         "Vampire Resting Places": {
-            "name": "Vampire Resting Places",
-            "description": "<p>The Vampire’s Resting Place Is …</p>",
+            "name": "Miejsca spoczynku wampira",
+            "description": "<p>Miejsce spoczynku wampira to…</p>",
             "results": {
                 "1-1": {
-                    "description": "Among the roots of a dead tree."
+                    "description": "Plątanina korzeni martwego drzewa."
                 },
                 "2-2": {
-                    "description": "At the bottom of a stagnant pool."
+                    "description": "Dno zastałego stawu."
                 },
                 "3-3": {
-                    "description": "A coffin filled with grave dirt."
+                    "description": "Trumna wypełniona ziemią z grobu."
                 },
                 "4-4": {
-                    "description": "A large pot full of blood or vinegar."
+                    "description": "Wielki gar pełen krwi lub octu."
                 },
                 "5-5": {
-                    "description": "A space accessible only by shape-shifting."
+                    "description": "Przestrzeń dostępna tylko dla tych, którzy zmieniają kształt."
                 },
                 "6-6": {
-                    "description": "Within a statue or suit of armor."
+                    "description": "Wnętrze posągu lub zbroi."
                 }
             }
         },
         "VJ0WNUsuWtNqlr7M": {
-            "name": "Green",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 poison]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "name": "Zielony",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 poison]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
         },
         "Wand of Wonder Effects": {
-            "name": "Wand of Wonder Effects",
-            "description": "<p>A roll table of effects for the @UUID[Compendium.dnd5e.equipment24.Item.dmgWandOfWonder0]{Wand of Wonder} which implements the effects as activities where possible.</p>",
+            "name": "Efekty Różdżki cudów",
+            "description": "<p>Tabela efektów @UUID[Compendium.dnd5e.equipment24.Item.dmgWandOfWonder0]{Różdżki cudów}; w miarę możliwości efekty działają tu jako aktywności.</p>",
             "results": {
                 "1-20": {
-                    "description": "You cast a spell originating from the chosen point. Roll 1d10 to determine the spell: on a 1–2, @UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Darkness}; on a 3–4, @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Faerie Fire}; on a 5–6, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Fireball}; on a 7–8, @UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]{Slow}; on a 9–10, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Stinking Cloud}."
+                    "description": "Rzucasz czar, którego źródłem jest wybrany punkt. Rzuć 1k10, by określić czar: przy 1–2 @UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00], przy 3–4 @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire], przy 5–6 @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00], przy 7–8 @UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000], przy 9–10 @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]."
                 },
                 "21-25": {
-                    "description": "Nothing happens at the chosen point of origin. Instead, you have the &amp;Reference[Stunned] condition until the start of your next turn, believing something awesome just happened."
+                    "description": "W wybranym punkcie nic się nie dzieje. Zamiast tego do początku twojej następnej tury masz stan &amp;Reference[Stunned], w przekonaniu, że właśnie wydarzyło się coś niesamowitego."
                 },
                 "26-30": {
-                    "description": "You cast @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Gust of Wind}. The Line created by the spell extends from you to the chosen point of origin."
+                    "description": "Rzucasz czar @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]. Prosta tworzona przez czar biegnie od ciebie do wybranego punktu."
                 },
                 "31-35": {
-                    "description": "Nothing happens at the chosen point of origin. Instead, you take [[/damage 1d6 type=psychic]] damage."
+                    "description": "W wybranym punkcie nic się nie dzieje. Zamiast tego otrzymujesz obrażenia [[/damage 1d6 type=psychic]]."
                 },
                 "36-40": {
-                    "description": "Heavy rain falls for 1 minute in a 120-foot-high, 60-foot-radius Cylinder centered on the chosen point of origin. During that time, the area of effect is &amp;Reference[Lightly Obscured]."
+                    "description": "Przez 1 minutę w Walcu o wysokości 120 stóp i promieniu 60 stóp ze środkiem w wybranym punkcie pada ulewny deszcz. W tym czasie obszar działania ma &amp;Reference[Lightly Obscured]{Ograniczoną widoczność}."
                 },
                 "41-45": {
-                    "description": "A cloud of 600 oversized butterflies fills a 60-foot-high, 30-foot-radius Cylinder centered on the chosen point of origin. The butterflies remain for 10 minutes, during which time the area of effect is &amp;Reference[Heavily Obscured]."
+                    "description": "Chmara 600 ogromnych motyli wypełnia Walec o wysokości 60 stóp i promieniu 30 stóp ze środkiem w wybranym punkcie. Motyle pozostają przez 10 minut, a w tym czasie obszar działania jest &amp;Reference[Heavily Obscured]{Pozbawiony widoczności}."
                 },
                 "46-50": {
-                    "description": "You cast @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Lightning Bolt}. The Line created by the spell extends from you to the chosen point of origin."
+                    "description": "Rzucasz czar @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]. Prosta tworzona przez czar biegnie od ciebie do wybranego punktu."
                 },
                 "51-55": {
-                    "description": "The creature closest to the chosen point of origin is enlarged as if you had cast @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Enlarge/Reduce} on it. If the target isn’t you and can’t be affected by that spell, you become the target instead."
+                    "description": "Istota najbliższa wybranemu punktowi zostaje powiększona tak, jakby rzucono na nią czar @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]. Jeśli celem nie jesteś ty, a czar nie może na niego zadziałać, celem stajesz się ty."
                 },
                 "56-60": {
-                    "description": "A magically formed creature appears in an unoccupied space as close to the chosen point of origin as possible. The creature isn’t under your control, acts as it normally would, and disappears after 1 hour or when it drops to 0 Hit Points. Roll [[/r 1d4]] to determine which creature appears. On a 1, a Rhinoceros appears; on a 2, an Elephant appears; and on a 3–4, a Rat appears."
+                    "description": "Jak najbliżej wybranego punktu, w niezajętym miejscu, pojawia się magicznie stworzona istota. Nie jest pod twoją kontrolą, zachowuje się tak, jak zwykle, i znika po 1 godzinie albo gdy jej Punkty wytrzymałości spadną do 0. Rzuć [[/r 1d4]], by określić, jaka istota się pojawia: przy 1 nosorożec, przy 2 słoń, a przy 3–4 szczur."
                 },
                 "61-64": {
-                    "description": "Grass covers a 60-foot-radius circle of ground, with the center of that circle as close to the chosen point of origin as possible. Grass that’s already there grows to ten times its normal size and remains overgrown for 1 minute."
+                    "description": "Trawa pokrywa ziemię w kole o promieniu 60 stóp, którego środek jest jak najbliżej wybranego punktu. Trawa, która już tam rośnie, staje się dziesięć razy większa niż zwykle i pozostaje wybujała przez 1 minutę."
                 },
                 "65-68": {
-                    "description": "An object of the DM’s choice disappears into the Ethereal Plane. The object must be neither worn nor carried, within 120 feet of the chosen point of origin, and no larger than 10 feet in any dimension. If there are no such objects in range, nothing happens."
+                    "description": "Obiekt wybrany przez MP znika w Sferze Eterycznej. Obiekt nie może być noszony ani niesiony, musi być w obrębie 120 stóp od wybranego punktu i nie może przekraczać 10 stóp w żadnym wymiarze. Jeśli w zasięgu nie ma takiego obiektu, nic się nie dzieje."
                 },
                 "69-72": {
-                    "description": "Nothing happens at the chosen point of origin. Instead, you shrink as if you had cast @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Enlarge/Reduce} on yourself and remain in that state for 1 minute."
+                    "description": "W wybranym punkcie nic się nie dzieje. Zamiast tego kurczysz się tak, jakbyś rzucił na siebie czar @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed], i pozostajesz w tym stanie przez 1 minutę."
                 },
                 "73-77": {
-                    "description": "Leaves grow from the creature nearest to the chosen point of origin. Unless they are picked off, the leaves turn brown and fall off after 24 hours."
+                    "description": "Z istoty najbliższej wybranemu punktowi wyrastają liście. Jeśli nikt ich nie oskubie, po 24 godzinach brązowieją i opadają."
                 },
                 "78-82": {
-                    "description": "Nothing happens at the chosen point of origin. Instead, a burst of colorful, shimmering light extends from you in a 30-foot Emanation. Each creature in the area must succeed on a [[/save con 15]] saving throw or have the &amp;Reference[Blinded] condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success."
+                    "description": "W wybranym punkcie nic się nie dzieje. Zamiast tego rozchodzi się od ciebie wybuch barwnego, migotliwego światła w Emanacji o promieniu 30 stóp. Każda istota w tym obszarze musi odnieść sukces w rzucie obronnym [[/save con 15]], inaczej ma stan &amp;Reference[Blinded] przez 1 minutę. Istota powtarza rzut na końcu każdej swojej tury, kończąc na sobie efekt w przypadku sukcesu."
                 },
                 "83-87": {
-                    "description": "Nothing happens at the chosen point of origin. Instead, you cast @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibility} on yourself."
+                    "description": "W wybranym punkcie nic się nie dzieje. Zamiast tego rzucasz na siebie czar @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]."
                 },
                 "88-92": {
-                    "description": "Nothing happens at the chosen point of origin. Instead, a stream of [[/r 1d4*10 #Gems]] gems, each worth 1 GP, shoots from the wand’s tip in a Line 30 feet long and 5 feet wide toward the chosen point of origin. Each gem deals [[/damage 1 type=bludgeoning]] damage, and the total damage of the gems is divided equally among all creatures in the Line."
+                    "description": "W wybranym punkcie nic się nie dzieje. Zamiast tego z końca różdżki w stronę wybranego punktu wystrzeliwuje strumień [[/r 1d4*10 #Klejnoty]] klejnotów, każdy o wartości 1 SZ, w Prostej o długości 30 stóp i szerokości 5 stóp. Każdy klejnot zadaje obrażenia [[/damage 1 type=bludgeoning]], a łączne obrażenia od klejnotów rozkładają się równo na wszystkie istoty w Prostej."
                 },
                 "93-97": {
-                    "description": "You cast @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polymorph}, targeting the creature closest to the chosen point of origin. Roll [[/r 1d4]] to determine the target’s new form. On a 1, the new form is a Black Bear; on a 2, the new form is a Giant Wasp; on a 3–4, the new form is a Frog."
+                    "description": "Rzucasz czar @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0] na istotę najbliższą wybranemu punktowi. Rzuć [[/r 1d4]], by określić nową postać celu: przy 1 niedźwiedź czarny, przy 2 olbrzymia osa, przy 3–4 żaba."
                 },
                 "98-100": {
-                    "description": "The creature closest to the chosen point of origin makes a [[/save con 15]] saving throw. On a failed save, the creature has the &amp;Reference[Restrained] condition and begins to turn to stone. While Restrained in this way, the creature repeats the save at the end of its next turn. On a successful save, the effect ends. On a failed save, the creature has the &amp;Reference[Petrified] condition instead of the Restrained condition. The petrification lasts until the creature is freed by the @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration} spell or similar magic."
+                    "description": "Istota najbliższa wybranemu punktowi wykonuje rzut obronny [[/save con 15]]. Po nieudanym rzucie ma stan &amp;Reference[Restrained] i zaczyna zamieniać się w kamień. Gdy jest Unieruchomiona przez ten efekt, powtarza rzut na końcu swojej następnej tury. Po udanym rzucie efekt się kończy. Po nieudanym rzucie istota zamiast stanu Unieruchomiony ma stan &amp;Reference[Petrified]. Skamienienie trwa, dopóki istoty nie uwolni czar @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes] lub podobna magia."
                 }
             }
         },
         "Warrior Roles": {
-            "name": "Warrior Roles",
-            "description": "<p>The Warrior Is …</p>",
+            "name": "Role wojowników",
+            "description": "<p>Ten wojownik to…</p>",
             "results": {
                 "1-1": {
-                    "description": "A bodyguard who protects a noble."
+                    "description": "Ochroniarz, który strzeże szlachcica."
                 },
                 "2-2": {
-                    "description": "A cavalry officer with an unusual steed."
+                    "description": "Oficer kawalerii z niezwykłym wierzchowcem."
                 },
                 "3-3": {
-                    "description": "A crusader who fights for a divine cause."
+                    "description": "Krzyżowiec walczący w boskiej sprawie."
                 },
                 "4-4": {
-                    "description": "A duelist who claims to be unbeatable."
+                    "description": "Szermierz, który twierdzi, że nikt go nie pokona."
                 },
                 "5-5": {
-                    "description": "A gate guard who asks nonsensical questions."
+                    "description": "Strażnik bramy zadający bezsensowne pytania."
                 },
                 "6-6": {
-                    "description": "A grizzled veteran who trains new recruits."
+                    "description": "Siwy weteran, który szkoli nowych rekrutów."
                 },
                 "7-7": {
-                    "description": "A hunter skilled at slaying specific monsters."
+                    "description": "Łowca wyspecjalizowany w zabijaniu konkretnych potworów."
                 },
                 "8-8": {
-                    "description": "A retired general who is weary of battle."
+                    "description": "Emerytowany generał, który ma dość bitew."
                 },
                 "9-9": {
-                    "description": "A volunteer with a homemade weapon."
+                    "description": "Ochotnik z bronią domowej roboty."
                 },
                 "10-10": {
-                    "description": "A young mercenary trying to prove their skill."
+                    "description": "Młody najemnik, który chce dowieść swoich umiejętności."
                 }
             }
         },
@@ -2506,68 +2506,79 @@
             "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWeasel00000000]"
         },
         "WN6avNTrKLMyCRVD": {
-            "name": "Sun",
+            "name": "Słońce",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]"
         },
         "Wraith Manifestations": {
-            "name": "Wraith Manifestations",
-            "description": "<p>The Wraith Embodies …</p>",
+            "name": "Manifestacje upiorów",
+            "description": "<p>Upiór jest ucieleśnieniem…</p>",
             "results": {
                 "1-1": {
-                    "description": "The blasphemous magic of a cursed location."
+                    "description": "Bluźnierczej magii przeklętego miejsca."
                 },
                 "2-2": {
-                    "description": "The exorcised evil of a redeemed villain."
+                    "description": "Zła wypędzonego z nawróconego złoczyńcy."
                 },
                 "3-3": {
-                    "description": "A legendary villain who returns once a century."
+                    "description": "Legendarnego złoczyńcy, który powraca raz na sto lat."
                 },
                 "4-4": {
-                    "description": "Locals’ fear of a superstition or legend."
+                    "description": "Lęku miejscowych przed przesądem lub legendą."
                 },
                 "5-5": {
-                    "description": "The memory of a tragedy."
+                    "description": "Wspomnienia tragedii."
                 },
                 "6-6": {
-                    "description": "A profane idea or foul piece of lore."
+                    "description": "Bluźnierczej idei lub plugawej wiedzy."
                 },
                 "7-7": {
-                    "description": "The torment of one or more suffering souls."
+                    "description": "Męki jednej lub wielu cierpiących dusz."
                 },
                 "8-8": {
-                    "description": "The viciousness of a profane Artifact."
+                    "description": "Okrucieństwa bluźnierczego Artefaktu."
                 },
                 "9-9": {
-                    "description": "The vile dreams of a slumbering god."
+                    "description": "Plugawych snów śpiącego boga."
                 },
                 "10-10": {
-                    "description": "The voracity of a life-hungry realm, such as the Shadowfell or Negative Plane."
+                    "description": "Żarłoczności krainy złaknionej życia, takiej jak Shadowfell lub Sfera Energii Negatywnej."
                 }
             }
         },
         "WtYqe4zm1DJyXmI5": {
-            "name": "Orange",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6]] acid damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "name": "Pomarańczowy",
+            "description": "<p><em>Nieudany rzut:</em> [[/damage 12d6]] obrażeń od Kwasu.</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
         },
         "XoGa3OMCvqVJ1iUS": {
-            "name": "Sun",
+            "name": "Słońce",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]"
         },
         "xzCuVY29JwIHHgbB": {
-            "name": "Void",
+            "name": "Pustka",
             "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]"
         },
         "xZgEE34Oi8lV3z8S": {
-            "name": "Blue",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 cold]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "name": "Niebieski",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 cold]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
         },
         "Yh9bG6idhWWwUmdS": {
-            "name": "Red",
-            "description": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>"
+            "name": "Czerwony",
+            "description": "<p><em>Nieudany rzut:</em> Obrażenia [[/damage 12d6 fire]].</p><p><em>Udany rzut:</em> Połowa obrażeń.</p>"
         },
         "YRy23VFeS34ZU0kN": {
-            "name": "Violet",
-            "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>"
+            "name": "Fioletowy",
+            "description": "<p><em>Nieudany rzut:</em> Cel ma stan &amp;Reference[Blinded] i na początku twojej następnej tury wykonuje rzut obronny [[/save wis]]. Przy udanym rzucie stan się kończy. Przy nieudanym rzucie stan się kończy, a istota teleportuje się do innej sfery egzystencji (wybór MP).</p>"
         }
+    },
+    "folders": {
+        "Bag of Tricks": "Torby sztuczek",
+        "Creating a Character": "Tworzenie postaci",
+        "Item-Specific Tables": "Tabele poszczególnych przedmiotów",
+        "Magic Items": "Magiczne przedmioty",
+        "Monster Details": "Szczegóły potworów",
+        "Mysterious Deck": "Tajemnicza talia",
+        "Random Magic Item Rarity by Level": "Losowa rzadkość magicznych przedmiotów według poziomu",
+        "Sentient Item Attributes": "Cechy świadomych przedmiotów",
+        "Spells": "Czary"
     }
 }
