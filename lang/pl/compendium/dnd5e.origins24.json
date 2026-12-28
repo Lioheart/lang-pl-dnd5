@@ -136,7 +136,7 @@
         },
         "Acolyte": {
             "name": "Akolita",
-            "description": "<p><strong>Wartości Cech:</strong> Inteligencja, Mądrość, Charyzma</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Wtajemniczony (Kleryk)}</p><p><strong>Biegłości w Umiejętnościach:</strong> Intuicja i Religia</p><p><strong>Biegłość w Narzędziach:</strong> Przybory Kaligraficzne</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Przybory Kaligraficzne}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Księga (modlitwy)}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Symbol Wiary}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamin} (10 arkuszy), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Szata}, 8 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgAcolyte0000 inline classes=\"free-rules-embed\"]</p>",
+            "description": "<p><strong>Wartości cech:</strong> Inteligencja, Mądrość, Charyzma</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Wtajemniczony (Kleryk)}</p><p><strong>Biegłości w umiejętnościach:</strong> Intuicja i Religia</p><p><strong>Biegłość w narzędziach:</strong> Materiały kaligraficzne</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Materiały kaligraficzne}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Księga (modlitwy)}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Symbol wiary}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamin} (10 arkuszy), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Szata}, 8 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgAcolyte0000 inline classes=\"free-rules-embed\"]</p>",
             "advancement": {
                 "Background Ability Score Improvement": {
                     "title": "Zwiększenie cechy z pochodzenia",
@@ -144,11 +144,11 @@
                 },
                 "Background Proficiencies": {
                     "title": "Biegłość z pochodzenia",
-                    "hint": "Twoje Pochodzenie zapewnia ci biegłość w Intuicji i Religii. Dodatkowo zapewnia ci biegłość w Przyborach Kaligraficznych."
+                    "hint": "Twoje pochodzenie zapewnia ci biegłość w Intuicji i Religii. Dodatkowo zapewnia ci biegłość w Materiałach kaligraficznych."
                 },
                 "Background Feat": {
                     "title": "Atut z pochodzenia",
-                    "hint": "Twoje Pochodzenie zapewnia ci atut Wtajemniczony (Kleryk)."
+                    "hint": "Twoje pochodzenie zapewnia ci atut Wtajemniczony (Kleryk)."
                 },
                 "Choose Languages": {
                     "title": "Wybierz języki",
@@ -158,7 +158,7 @@
         },
         "Adrenaline Rush": {
             "name": "Przypływ adrenaliny",
-            "description": "<p>Możesz wykonać akcję &amp;Reference[Dash]{Sprintu} Akcją dodatkową. Gdy to zrobisz, zyskujesz liczbę Tymczasowych punktów wytrzymałości równą twojej Premii z biegłości. Możesz użyć tej cechy liczbę razy równą twojej Premii z biegłości i odzyskujesz wszystkie zużyte użycia po zakończeniu Krótkiego lub Długiego odpoczynku.</p>",
+            "description": "<p>Możesz wykonać akcję &amp;Reference[Dash]{Sprintu} Akcją dodatkową. Gdy to zrobisz, zyskujesz liczbę Tymczasowych punktów wytrzymałości równą twojej Premii z biegłości. Możesz użyć tej cechy tyle razy, ile wynosi twoja Premia z biegłości, a wszystkie zużyte użycia odzyskujesz po zakończeniu Krótkiego lub Długiego odpoczynku.</p>",
             "requirements": "Ork",
             "activities": {
                 "Adrenaline Rush: Dash": {
@@ -180,12 +180,12 @@
         },
         "Brave": {
             "name": "Odwaga",
-            "description": "<p>Masz Ułatwienie do rzutów obronnych wykonywanych, by uniknąć stanu &amp;Reference[Frightened apply=false] lub go zakończyć.</p>",
+            "description": "<p>Masz Ułatwienie w rzutach obronnych wykonywanych, by uniknąć stanu &amp;Reference[Frightened apply=false] lub go zakończyć.</p>",
             "requirements": "Niziołek"
         },
         "Breath Weapon": {
             "name": "Zionięcie",
-            "description": "<p>Gdy wykonujesz akcję Ataku w swojej turze, możesz zastąpić jeden ze swoich ataków wybuchem magicznej energii w postaci Stożka o zasięgu 15 stóp lub Linii o długości 30 stóp i szerokości 5 stóp (kształt wybierasz za każdym razem).</p><p>Każda istota w tym obszarze musi wykonać rzut obronny na Zręczność (ST 8 + twój modyfikator Kondycji + twoja Premia z biegłości). W przypadku niepowodzenia istota otrzymuje 1k10 obrażeń typu określonego przez twoją cechę Smoczy rodowód. Przy udanym rzucie otrzymuje połowę tych obrażeń.</p><p>Obrażenia te zwiększają się o 1k10, gdy osiągniesz poziomy postaci 5 (2k10), 11 (3k10) i 17 (4k10). Możesz użyć tego Zionięcia liczbę razy równą twojej Premii z biegłości, a wszystkie zużyte użycia odzyskujesz po zakończeniu Długiego odpoczynku.</p>",
+            "description": "<p>Gdy wykonujesz akcję Ataku w swojej turze, możesz zastąpić jeden ze swoich ataków wybuchem magicznej energii w postaci Stożka o długości 15 stóp lub Linii o długości 30 stóp i szerokości 5 stóp (kształt wybierasz za każdym razem).</p><p>Każda istota w tym obszarze musi wykonać rzut obronny na Zręczność (ST 8 + twój modyfikator Kondycji + twoja Premia z biegłości). W przypadku niepowodzenia istota otrzymuje 1k10 obrażeń typu określonego przez twoją cechę Smoczy rodowód. Przy udanym rzucie istota otrzymuje połowę tych obrażeń.</p><p>Obrażenia te zwiększają się o 1k10, gdy osiągniesz poziomy postaci 5 (2k10), 11 (3k10) i 17 (4k10). Możesz użyć tego Zionięcia tyle razy, ile wynosi twoja Premia z biegłości, a wszystkie zużyte użycia odzyskujesz po zakończeniu Długiego odpoczynku.</p>",
             "requirements": "Drakoni",
             "activities": {
                 "Exhale Cone": {
@@ -239,11 +239,11 @@
         },
         "Criminal": {
             "name": "Przestępca",
-            "description": "<p><strong>Wartości Cech:</strong> Zręczność, Kondycja, Inteligencja</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftAlert000000]{Czujność}</p><p><strong>Biegłości w Umiejętnościach:</strong> Zwinne Dłonie i Skradanie</p><p><strong>Biegłość w Narzędziach:</strong> Zestaw Złodzieja</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Sztylety}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo], @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000], 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Sakiewki}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT], 16 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgCriminal000 inline classes=\"free-rules-embed\"]</p>",
+            "description": "<p><strong>Wartości cech:</strong> Zręczność, Kondycja, Inteligencja</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftAlert000000]{Czujność}</p><p><strong>Biegłości w umiejętnościach:</strong> Zwinne dłonie i Skradanie się</p><p><strong>Biegłość w narzędziach:</strong> Narzędzia złodziejskie</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Sztylety}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo], @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000], 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Sakiewki}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT], 16 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgCriminal000 inline classes=\"free-rules-embed\"]</p>",
             "advancement": {
                 "Background Ability Score Improvement": {
                     "title": "Zwiększenie cechy z pochodzenia",
-                    "hint": "Twoje pochodzenie pozwala ci zwiększyć Zręczność, Kondycję i Inteligencję; zwiększ jedną z nich o 2 i inną o 1 albo wszystkie trzy o 1. Żadne z tych zwiększeń nie może podnieść wartości cechy powyżej 20."
+                    "hint": "Twoje pochodzenie pozwala ci zwiększyć wartości Zręczności, Kondycji i Inteligencji; zwiększ jedną z nich o 2 i inną o 1 lub zwiększ wszystkie trzy o 1. Żadne z tych zwiększeń nie może podnieść wartości powyżej 20."
                 },
                 "Background Feat": {
                     "title": "Atut z pochodzenia",
@@ -251,7 +251,7 @@
                 },
                 "Background Proficiencies": {
                     "title": "Biegłość z pochodzenia",
-                    "hint": "Twoje Pochodzenie zapewnia ci biegłość w Zwinnych Dłoniach i Skradaniu. Dodatkowo zapewnia ci biegłość w Zestawie Złodzieja."
+                    "hint": "Twoje pochodzenie zapewnia ci biegłość w Zwinnych dłoniach i Skradaniu się. Dodatkowo zapewnia ci biegłość w Narzędziach złodziejskich."
                 },
                 "Choose Languages": {
                     "title": "Wybierz języki",
@@ -271,7 +271,7 @@
         },
         "Draconic Flight": {
             "name": "Smoczy lot",
-            "description": "<p>Gdy osiągniesz 5. poziom postaci, możesz skupić smoczą magię, aby tymczasowo zyskać zdolność lotu. Akcją dodatkową sprawiasz, że z twoich pleców wyrastają widmowe skrzydła, które utrzymują się przez 10 minut lub do momentu, gdy je cofniesz (nie wymaga to akcji) albo gdy uzyskasz stan Obezwładniony. W tym czasie masz Szybkość lotu równą twojej Szybkości. Twoje skrzydła wydają się być stworzone z tej samej energii, co twoje Zionięcie. Po użyciu tej cechy nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>",
+            "description": "<p>Gdy osiągniesz 5. poziom postaci, możesz skupić smoczą magię, aby tymczasowo zyskać zdolność lotu. Akcją dodatkową sprawiasz, że z twoich pleców wyrastają widmowe skrzydła, które utrzymują się przez 10 minut lub do momentu, gdy je złożysz (nie wymaga akcji) albo gdy otrzymasz stan Obezwładniony. W tym czasie masz Szybkość lotu równą twojej Szybkości. Twoje skrzydła wydają się być stworzone z tej samej energii, co twoje Zionięcie. Po użyciu tej cechy nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>",
             "activities": {
                 "Draconic Flight": {
                     "name": "Smoczy lot"
@@ -334,7 +334,7 @@
         },
         "Dwarven Resilience": {
             "name": "Krasnoludzka odporność",
-            "description": "<p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia od Trucizny. Masz też Ułatwienie do rzutów obronnych wykonywanych, by uniknąć stanu &amp;Reference[Poisoned apply=false] lub go zakończyć.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Notatka Foundry</strong></p><p>Automatycznie otrzymasz Odporność na obrażenia od Trucizny, ale nie Ułatwienie do rzutów obronnych, by uniknąć stanu Zatruty lub go zakończyć.</p></section>",
+            "description": "<p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia od Trucizny. Masz też Ułatwienie w rzutach obronnych wykonywanych, by uniknąć stanu &amp;Reference[Poisoned apply=false] lub go zakończyć.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Notatka Foundry</strong></p><p>Automatycznie otrzymasz Odporność na obrażenia od Trucizny, ale nie Ułatwienie w rzutach obronnych, by uniknąć stanu Zatruty lub go zakończyć.</p></section>",
             "requirements": "Krasnolud",
             "advancement": {
                 "S3kro3b0bq0Ks6Y8": {
@@ -366,7 +366,7 @@
         },
         "Elven Lineage": {
             "name": "Elfi rodowód",
-            "description": "<p>Należysz do rodowodu, który daje ci nadprzyrodzone zdolności. Wybierz rodowód z tabeli Elfie rodowody. Zyskujesz korzyść 1. poziomu tego rodowodu.</p><p>Gdy osiągniesz 3. i 5. poziom postaci, uczysz się czaru wyższego kręgu, jak pokazano w tabeli. Zawsze masz ten czar przygotowany. Możesz rzucić go raz bez komórki czaru i odzyskujesz możliwość rzucenia go w ten sposób po zakończeniu Długiego odpoczynku. Możesz też rzucać ten czar, używając dowolnych posiadanych komórek czarów odpowiedniego kręgu. Inteligencja, Mądrość lub Charyzma jest twoją cechą bazową dla czarów rzucanych za pomocą tej cechy (wybierasz ją razem z rodowodem).</p><table><caption><p>Elfie rodowody</p></caption><thead><tr><td><p>Rodowód</p></td><td><p>Poziom 1</p></td><td><p>Poziom 3</p></td><td><p>Poziom 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrowElfLin]</p></td><td><p>Zasięg twojego Widzenia w ciemności zwiększa się do 120 stóp. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFaerieFire]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptHighElfLin]</p></td><td><p>Znasz sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]</em>. Za każdym razem, gdy kończysz Długi odpoczynek, możesz zastąpić tę sztuczkę inną sztuczką z listy czarów Maga.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptWoodElfLin]</p></td><td><p>Twoja Szybkość zwiększa się do 35 stóp. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]</em></p></td></tr></tbody></table>",
+            "description": "<p>Należysz do rodowodu, który daje ci nadprzyrodzone zdolności. Wybierz rodowód z tabeli Elfie rodowody. Zyskujesz korzyść 1. poziomu tego rodowodu.</p><p>Gdy osiągniesz 3. i 5. poziom postaci, uczysz się czaru wyższego kręgu, jak pokazano w tabeli. Zawsze masz ten czar przygotowany. Możesz rzucić go raz bez zużywania komórki czaru i odzyskujesz tę możliwość po zakończeniu Długiego odpoczynku. Możesz też rzucać ten czar, używając dowolnych posiadanych komórek czarów odpowiedniego kręgu. Inteligencja, Mądrość lub Charyzma jest twoją cechą bazową dla czarów rzucanych za pomocą tej cechy (wybierasz ją razem z rodowodem).</p><table><caption><p>Elfie rodowody</p></caption><thead><tr><td><p>Rodowód</p></td><td><p>Poziom 1</p></td><td><p>Poziom 3</p></td><td><p>Poziom 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrowElfLin]</p></td><td><p>Zasięg twojego Widzenia w ciemności zwiększa się do 120 stóp. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFaerieFire]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptHighElfLin]</p></td><td><p>Znasz sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]</em>. Za każdym razem, gdy kończysz Długi odpoczynek, możesz zastąpić tę sztuczkę inną sztuczką z listy czarów Maga.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptWoodElfLin]</p></td><td><p>Twoja Szybkość zwiększa się do 35 stóp. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]</em></p></td></tr></tbody></table>",
             "requirements": "Elf",
             "advancement": {
                 "UXq1v36a9kxrZFZC": {
@@ -382,12 +382,12 @@
         },
         "Fiendish Legacy": {
             "name": "Czarcia spuścizna",
-            "description": "<p>Otrzymujesz spuściznę, która daje ci nadprzyrodzone zdolności. Wybierz spuściznę z tabeli Czarcia spuścizna. Zyskujesz korzyść 1. poziomu wybranej spuścizny.</p><p>Gdy osiągniesz 3. i 5. poziom postaci, uczysz się czaru wyższego kręgu, jak pokazano w tabeli. Zawsze masz ten czar przygotowany. Możesz rzucić go raz bez komórki czaru i odzyskujesz możliwość rzucenia go w ten sposób po zakończeniu Długiego odpoczynku. Możesz też rzucać ten czar, używając dowolnych posiadanych komórek czarów odpowiedniego kręgu. Inteligencja, Mądrość lub Charyzma jest twoją cechą bazową dla czarów rzucanych za pomocą tej cechy (wybierasz ją razem ze spuścizną).</p><table><caption><p>Czarcia spuścizna</p></caption><thead><tr><td><p>Rodowód</p></td><td><p>Poziom 1</p></td><td><p>Poziom 3</p></td><td><p>Poziom 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptAbyssalLeg]</p></td><td><p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia od Trucizny. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptChthonicLe]</p></td><td><p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia Nekrotyczne. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptInfernalLe]</p></td><td><p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia od Ognia. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]</em></p></td></tr></tbody></table>",
+            "description": "<p>Jesteś spadkobiercą dziedzictwa, które obdarza cię nadprzyrodzonymi zdolnościami. Wybierz spuściznę z tabeli Czarcia spuścizna. Zyskujesz korzyść 1. poziomu wybranej spuścizny.</p><p>Gdy osiągniesz 3. i 5. poziom postaci, uczysz się czaru wyższego kręgu, jak pokazano w tabeli. Zawsze masz ten czar przygotowany. Możesz rzucić go raz bez zużywania komórki czaru i odzyskujesz tę możliwość po zakończeniu Długiego odpoczynku. Możesz też rzucać ten czar, używając dowolnych posiadanych komórek czarów odpowiedniego kręgu. Inteligencja, Mądrość lub Charyzma jest twoją cechą bazową dla czarów rzucanych za pomocą tej cechy (wybierasz ją razem ze spuścizną).</p><table><caption><p>Czarcia spuścizna</p></caption><thead><tr><td><p>Rodowód</p></td><td><p>Poziom 1</p></td><td><p>Poziom 3</p></td><td><p>Poziom 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptAbyssalLeg]</p></td><td><p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia od Trucizny. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptChthonicLe]</p></td><td><p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia Nekrotyczne. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptInfernalLe]</p></td><td><p>Masz &amp;Reference[Resistance]{Odporność} na obrażenia od Ognia. Znasz też sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]</em></p></td></tr></tbody></table>",
             "requirements": "Diabelstwo",
             "advancement": {
                 "rQL2Qm4vq3c3DBDk": {
                     "title": "Wybierz spuściznę",
-                    "hint": "<p>Otrzymujesz spuściznę, która daje ci nadprzyrodzone zdolności. Wybierz spuściznę z tabeli Czarcia spuścizna.</p>"
+                    "hint": "<p>Jesteś spadkobiercą dziedzictwa, które obdarza cię nadprzyrodzonymi zdolnościami. Wybierz spuściznę z tabeli Czarcia spuścizna.</p>"
                 }
             }
         },
@@ -405,7 +405,7 @@
         },
         "Forest Gnome": {
             "name": "Gnom leśny",
-            "description": "<p>Znasz sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMinorIllus]</em>. Zawsze masz też przygotowany czar <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSpeakwithA]</em>. Możesz rzucić go bez komórki czaru liczbę razy równą twojej Premii z biegłości i odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku. Możesz też rzucać ten czar, używając dowolnych posiadanych komórek czarów.</p>",
+            "description": "<p>Znasz sztuczkę <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMinorIllus]</em>. Zawsze masz też przygotowany czar <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSpeakwithA]</em>. Możesz rzucić go bez komórki czaru tyle razy, ile wynosi twoja Premia z biegłości, i odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku. Możesz też rzucać ten czar, używając dowolnych posiadanych komórek czarów.</p>",
             "requirements": "Gnom",
             "advancement": {
                 "5ENIyYfAxcpuh426": {
@@ -435,7 +435,7 @@
         },
         "Giant Ancestry": {
             "name": "Rodowód gigantów",
-            "description": "<p>Jesteś potomkiem gigantów. Wybierz jedną z poniższych korzyści – nadprzyrodzony dar od twoich przodków; możesz użyć wybranej korzyści liczbę razy równą twojej Premii z biegłości i odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku:</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptCloudsJaun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Wędrówka chmur (Gigant chmurowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiresBurn0 caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Żar ognia (Gigant ogniowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFrostsChil caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Chłód mrozu (Gigant lodowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHillsTumbl caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Upadek wzgórza (Gigant wzgórzowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonesEndu caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Wytrzymałość kamienia (Gigant kamienny)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStormsThun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Grzmot burzy (Gigant burzowy)}</p>",
+            "description": "<p>Jesteś potomkiem gigantów. Wybierz jedną z poniższych korzyści – nadprzyrodzony dar od twoich przodków; możesz użyć wybranej korzyści tyle razy, ile wynosi twoja Premia z biegłości, a wszystkie zużyte użycia odzyskujesz po zakończeniu Długiego odpoczynku:</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptCloudsJaun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Wędrówka chmur (Gigant chmurowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiresBurn0 caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Żar ognia (Gigant ogniowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFrostsChil caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Chłód mrozu (Gigant lodowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHillsTumbl caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Upadek wzgórza (Gigant wzgórzowy)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonesEndu caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Wytrzymałość kamienia (Gigant kamienny)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStormsThun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Grzmot burzy (Gigant burzowy)}</p>",
             "requirements": "Goliat",
             "advancement": {
                 "LrdYfRLrRlgsZrNn": {
@@ -458,12 +458,12 @@
         },
         "Gnomish Cunning": {
             "name": "Gnomi spryt",
-            "description": "<p>Masz Ułatwienie do rzutów obronnych na Inteligencję, Mądrość i Charyzmę.</p>",
+            "description": "<p>Masz Ułatwienie w rzutach obronnych na Inteligencję, Mądrość i Charyzmę.</p>",
             "requirements": "Gnom",
             "effects": {
                 "Gnomish Cunning": {
                     "name": "Gnomi spryt",
-                    "description": "<p>Masz Ułatwienie do rzutów obronnych na Inteligencję, Mądrość i Charyzmę.</p>"
+                    "description": "<p>Masz Ułatwienie w rzutach obronnych na Inteligencję, Mądrość i Charyzmę.</p>"
                 }
             }
         },
@@ -474,7 +474,7 @@
             "advancement": {
                 "wC1sjM4Uf7Bc9Gg3": {
                     "title": "Wybierz rodowód",
-                    "hint": "<p>Jesteś częścią rodu, który obdarza cię nadnaturalnymi zdolnościami.</p>"
+                    "hint": "<p>Należysz do rodowodu, który daje ci nadprzyrodzone zdolności.</p>"
                 }
             }
         },
@@ -541,19 +541,19 @@
         },
         "Hill's Tumble (Hill Giant)": {
             "name": "Upadek wzgórza (Gigant wzgórzowy)",
-            "description": "<p>Kiedy trafisz Dużą lub mniejszą istotę testem ataku i zadasz mu obrażenia, możesz nadać mu stan &amp;Reference[Prone]{Powalony}.</p>",
+            "description": "<p>Kiedy trafisz Dużą lub mniejszą istotę testem ataku i zadasz jej obrażenia, możesz nadać jej stan &amp;Reference[Prone]{Powalony}.</p>",
             "requirements": "Goliat",
             "activities": {
                 "Hill's Tumble": {
                     "name": "Upadek wzgórza",
-                    "condition": "Gdy trafisz Dużą lub mniejszą istotę testem ataku i zadasz mu obrażenia",
-                    "activationCondition": "Gdy trafisz Dużą lub mniejszą istotę testem ataku i zadasz mu obrażenia"
+                    "condition": "Gdy trafisz Dużą lub mniejszą istotę testem ataku i zadasz jej obrażenia",
+                    "activationCondition": "Gdy trafisz Dużą lub mniejszą istotę testem ataku i zadasz jej obrażenia"
                 }
             }
         },
         "Human": {
             "name": "Człowiek",
-            "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHuman000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"human-traits\">Cechy człowieka</h3><p><strong>Typ istoty: </strong>Humanoid<br><strong>Rozmiar: </strong> Średni (około 4–7 stóp wzrostu) lub Mały (około 2–4 stóp wzrostu), wybierany razem z gatunkiem<br><strong>Szybkość: </strong>30 stóp</p><p>Jako Człowiek masz następujące cechy specjalne.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptResourcefu caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptSkillful00 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptVersatile0 caption=false cite=false nameStyle=inline]</p></div>",
+            "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHuman000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"human-traits\">Cechy człowieka</h3><p><strong>Typ istoty: </strong>Humanoid<br><strong>Rozmiar: </strong> Średni (około 4–7 stóp wzrostu) lub Mały (około 2–4 stóp wzrostu), wybierany przy wyborze tego gatunku<br><strong>Szybkość: </strong>30 stóp</p><p>Jako Człowiek masz następujące cechy specjalne.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptResourcefu caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptSkillful00 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptVersatile0 caption=false cite=false nameStyle=inline]</p></div>",
             "advancement": {
                 "dLxv96vt2B2KOEe2": {
                     "hint": "<p>Średni (około 4-7 stóp wzrostu) lub Mały (około 2-4 stóp wzrostu), wybierany razem z gatunkiem</p>"
@@ -594,7 +594,7 @@
         },
         "Large Form": {
             "name": "Duża postać",
-            "description": "<p>Od 5. poziomu postaci możesz Akcją dodatkową zmienić swój rozmiar na Duży, jeśli znajdujesz się w wystarczająco dużej przestrzeni. Przemiana trwa 10 minut lub do chwili, gdy ją zakończysz (nie wymaga akcji). Przez ten czas masz Ułatwienie do testów Siły, a twoja &amp;Reference[Speed]{Szybkość} zwiększa się o 10 stóp. Po użyciu tej cechy nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>",
+            "description": "<p>Od 5. poziomu postaci możesz Akcją dodatkową zmienić swój rozmiar na Duży, jeśli znajdujesz się w wystarczająco dużej przestrzeni. Przemiana trwa 10 minut lub do chwili, gdy ją zakończysz (nie wymaga akcji). Przez ten czas masz Ułatwienie w testach Siły, a twoja &amp;Reference[Speed]{Szybkość} zwiększa się o 10 stóp. Po użyciu tej cechy nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>",
             "requirements": "Goliat",
             "activities": {
                 "Enlarge": {
@@ -604,7 +604,7 @@
             "effects": {
                 "Large Form": {
                     "name": "Duża postać",
-                    "description": "<p>Przez ten czas masz Ułatwienie do testów Siły, a twoja Szybkość wzrasta o 10 stóp. Po użyciu tej cechy nie możesz jej ponownie użyć, dopóki nie zakończysz Długiego odpoczynku.</p>"
+                    "description": "<p>Przez ten czas masz Ułatwienie w testach Siły, a twoja Szybkość wzrasta o 10 stóp. Po użyciu tej cechy nie możesz jej użyć ponownie, dopóki nie zakończysz Długiego odpoczynku.</p>"
                 }
             }
         },
@@ -620,7 +620,7 @@
         },
         "Naturally Stealthy": {
             "name": "Niezauważalny",
-            "description": "<p>Możesz wykonać akcję &amp;Reference[Hide]{Ukrycie}, nawet jeśli jesteś zasłonięty jedynie przez istotę, która jest co najmniej o jeden rozmiar większa od ciebie.</p>",
+            "description": "<p>Możesz wykonać akcję &amp;Reference[Hide]{Ukrycia się}, nawet jeśli jesteś zasłonięty jedynie przez istotę, która jest co najmniej o jeden rozmiar większa od ciebie.</p>",
             "requirements": "Niziołek"
         },
         "Orc": {
@@ -647,7 +647,7 @@
         },
         "Powerful Build": {
             "name": "Potężna budowa",
-            "description": "<p>Masz Ułatwienie do każdego testu cechy wykonywanego, by zakończyć stan &amp;Reference[Grappled apply=false]. Przy określaniu udźwigu liczysz się też jako istota o jeden rozmiar większa.</p>",
+            "description": "<p>Masz Ułatwienie w każdym teście cechy wykonywanym, by zakończyć stan &amp;Reference[Grappled apply=false]. Przy określaniu udźwigu liczysz się też jako istota o jeden rozmiar większa.</p>",
             "requirements": "Goliat",
             "effects": {
                 "Powerful Build": {
@@ -693,15 +693,15 @@
         },
         "Sage": {
             "name": "Mędrzec",
-            "description": "<p><strong>Wartości Cech:</strong> Kondycja, Inteligencja, Mądrość</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Wtajemniczony} (Mag)</p><p><strong>Biegłości w Umiejętnościach:</strong> Wiedza Tajemna i Historia</p><p><strong>Biegłość w Narzędziach:</strong> Przybory Kaligraficzne</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta], @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph], @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Księga} (historia), @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00] (8 arkuszy), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000], 8 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSage0000000 inline classes=\"free-rules-embed\"]</p>",
+            "description": "<p><strong>Wartości cech:</strong> Kondycja, Inteligencja, Mądrość</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Wtajemniczony} (Mag)</p><p><strong>Biegłości w umiejętnościach:</strong> Wiedza tajemna i Historia</p><p><strong>Biegłość w narzędziach:</strong> Materiały kaligraficzne</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta], @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph], @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Księga} (historia), @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00] (8 arkuszy), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000], 8 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSage0000000 inline classes=\"free-rules-embed\"]</p>",
             "advancement": {
                 "Background Ability Score Improvement": {
                     "title": "Zwiększenie cechy z pochodzenia",
-                    "hint": "Twoje Pochodzenie pozwala ci zwiększyć wartości cech Kondycji, Inteligencji i Mądrości; zwiększ jedną z nich o 2 i inną o 1 lub zwiększ wszystkie trzy o 1. Żadne z tych zwiększeń nie może podnieść wartości cechy powyżej 20."
+                    "hint": "Twoje pochodzenie pozwala ci zwiększyć wartości Kondycji, Inteligencji i Mądrości; zwiększ jedną z nich o 2 i inną o 1 lub zwiększ wszystkie trzy o 1. Żadne z tych zwiększeń nie może podnieść wartości powyżej 20."
                 },
                 "Background Proficiencies": {
                     "title": "Biegłość z pochodzenia",
-                    "hint": "Twoje pochodzenie zapewnia ci biegłość w umiejętnościach Wiedza tajemna i Historia. Daje ci także biegłość w przyborach kaligrafa."
+                    "hint": "Twoje pochodzenie zapewnia ci biegłość w Wiedzy tajemnej i Historii. Dodatkowo zapewnia ci biegłość w Materiałach kaligraficznych."
                 },
                 "Background Feat": {
                     "title": "Atut z pochodzenia",
@@ -719,30 +719,30 @@
         },
         "Skillful": {
             "name": "Umiejętny",
-            "description": "<p>Zyskujesz biegłość w jednej umiejętności według własnego wyboru.</p>",
+            "description": "<p>Zyskujesz biegłość w jednej wybranej przez siebie umiejętności.</p>",
             "requirements": "Człowiek",
             "advancement": {
                 "xIdIaWtTj1cBERln": {
                     "title": "Umiejętny",
-                    "hint": "<p>Zyskujesz biegłość w jednej umiejętności według własnego wyboru.</p>"
+                    "hint": "<p>Zyskujesz biegłość w jednej wybranej przez siebie umiejętności.</p>"
                 }
             }
         },
         "Soldier": {
             "name": "Żołnierz",
-            "description": "<p><strong>Wartości Cech:</strong> Siła, Zręczność, Kondycja</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftSavageAttac]</p><p><strong>Biegłości w Umiejętnościach:</strong> Atletyka i Zastraszanie</p><p><strong>Biegłość w Narzędziach:</strong> <em>Wybierz jeden rodzaj</em> <em>Zestawu do gier</em> (zob. @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{rozdział 6})</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000], @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00], 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Strzał}, Zestaw do gier (taki sam jak wyżej), @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0], @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000], @UUID[Compendium.dnd5e.equipment24.Item.phbagClothesTrav], 14 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSoldier0000 inline classes=\"free-rules-embed\"]</p>",
+            "description": "<p><strong>Wartości cech:</strong> Siła, Zręczność, Kondycja</p><p><strong>Atut:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftSavageAttac]</p><p><strong>Biegłości w umiejętnościach:</strong> Atletyka i Zastraszanie</p><p><strong>Biegłość w narzędziach:</strong> <em>Wybierz jeden rodzaj</em> <em>Zestawu do gier</em> (zob. @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{rozdział 6})</p><p><strong>Wyposażenie:</strong> <em>Wybierz A lub B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000], @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00], 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Strzał}, Zestaw do gier (taki sam jak wyżej), @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0], @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000], @UUID[Compendium.dnd5e.equipment24.Item.phbagClothesTrav], 14 SZ; lub (B) 50 SZ</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSoldier0000 inline classes=\"free-rules-embed\"]</p>",
             "advancement": {
                 "Background Ability Score Improvement": {
                     "title": "Zwiększenie cechy z pochodzenia",
-                    "hint": "Twoje Pochodzenie pozwala ci zwiększyć wartości cech Siły, Zręczności i Kondycji; zwiększ jedną z nich o 2 i inną o 1 lub zwiększ wszystkie trzy o 1. Żadne z tych zwiększeń nie może podnieść wartości cechy powyżej 20."
+                    "hint": "Twoje pochodzenie pozwala ci zwiększyć wartości Siły, Zręczności i Kondycji; zwiększ jedną z nich o 2 i inną o 1 lub zwiększ wszystkie trzy o 1. Żadne z tych zwiększeń nie może podnieść wartości powyżej 20."
                 },
                 "Background Proficiencies": {
                     "title": "Biegłość z pochodzenia",
-                    "hint": "Twoje Pochodzenie zapewnia ci biegłość w Atletyce i Zastraszaniu. Dodatkowo zapewnia ci biegłość w dowolnym Zestawie Do Gier."
+                    "hint": "Twoje pochodzenie zapewnia ci biegłość w Atletyce i Zastraszaniu. Dodatkowo zapewnia ci biegłość w dowolnym Zestawie do gier."
                 },
                 "Background Feat": {
                     "title": "Atut z pochodzenia",
-                    "hint": "Twoje Pochodzenie zapewnia ci atut Brutalny napastnik."
+                    "hint": "Twoje pochodzenie zapewnia ci atut Brutalny napastnik."
                 },
                 "Choose Languages": {
                     "title": "Wybierz języki",
@@ -763,7 +763,7 @@
         },
         "Stonecunning": {
             "name": "Wiedza o kamieniu",
-            "description": "<p>Akcją dodatkową zyskujesz &amp;Reference[Tremorsense]{Wyczuwanie drgań} o zasięgu 60 stóp na 10 minut. Aby korzystać z tego Wyczuwania drgań, musisz stać na kamiennej powierzchni albo jej dotykać. Kamień może być naturalny lub obrobiony. Możesz użyć tej Akcji dodatkowej liczbę razy równą twojej Premii z biegłości i odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku.</p>",
+            "description": "<p>Akcją dodatkową zyskujesz &amp;Reference[Tremorsense]{Wyczuwanie drgań} o zasięgu 60 stóp na 10 minut. Aby korzystać z tego Wyczuwania drgań, musisz stać na kamiennej powierzchni albo jej dotykać. Kamień może być naturalny lub obrobiony. Możesz użyć tej Akcji dodatkowej tyle razy, ile wynosi twoja Premia z biegłości, i odzyskujesz wszystkie zużyte użycia po zakończeniu Długiego odpoczynku.</p>",
             "requirements": "Krasnolud",
             "activities": {
                 "Stonecunning": {
@@ -778,19 +778,19 @@
         },
         "Storm's Thunder (Storm Giant)": {
             "name": "Grzmot burzy (Gigant burzowy)",
-            "description": "<p>Kiedy otrzymasz obrażenia od istoty znajdującej się w odległości do 60 stóp od ciebie, możesz użyć Reakcji, aby zadać tej istocie 1k8 obrażeń od Dźwięku.</p>",
+            "description": "<p>Kiedy otrzymasz obrażenia od istoty w obrębie 60 stóp od ciebie, możesz użyć Reakcji, aby zadać tej istocie 1k8 obrażeń od Dźwięku.</p>",
             "requirements": "Goliat",
             "activities": {
                 "Storm's Thunder": {
                     "name": "Grzmot burzy",
-                    "condition": "Gdy otrzymujesz obrażenia od istoty znajdującej się w odległości do 60 stóp od ciebie",
-                    "activationCondition": "Gdy otrzymujesz obrażenia od istoty znajdującej się w odległości do 60 stóp od ciebie"
+                    "condition": "Gdy otrzymujesz obrażenia od istoty w obrębie 60 stóp od ciebie",
+                    "activationCondition": "Gdy otrzymujesz obrażenia od istoty w obrębie 60 stóp od ciebie"
                 }
             }
         },
         "Tiefling": {
             "name": "Diabelstwo",
-            "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"abyssal\">Otchłanna</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspAbyssalTief inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"chthonic\">Chthoniczna</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspChthonicTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"infernal\">Piekielna</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspInfernalTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Cechy Diabelstwa</h3><p><strong>Typ istoty</strong>: Humanoid<br><strong>Rozmiar:</strong> Średni (około 4–7 stóp wzrostu) lub Mały (około 3–4 stóp wzrostu), wybierany razem z gatunkiem<br><strong>Szybkość:</strong> 30 stóp</p><p>Jako Diabelstwo masz następujące cechy specjalne.</p><p><em><strong>Widzenie w ciemności.</strong></em><strong> </strong>Masz &amp;Reference[Darkvision]{Widzenie w ciemności} o zasięgu 60 stóp.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiendishLe caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptOtherworld caption=false cite=false nameStyle=inline]</p>",
+            "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"abyssal\">Otchłanna</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspAbyssalTief inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"chthonic\">Chthoniczna</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspChthonicTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"infernal\">Piekielna</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspInfernalTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Cechy Diabelstwa</h3><p><strong>Typ istoty</strong>: Humanoid<br><strong>Rozmiar:</strong> Średni (około 4–7 stóp wzrostu) lub Mały (około 3–4 stóp wzrostu), wybierany przy wyborze tego gatunku<br><strong>Szybkość:</strong> 30 stóp</p><p>Jako Diabelstwo masz następujące cechy specjalne.</p><p><em><strong>Widzenie w ciemności.</strong></em><strong> </strong>Masz &amp;Reference[Darkvision]{Widzenie w ciemności} o zasięgu 60 stóp.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiendishLe caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptOtherworld caption=false cite=false nameStyle=inline]</p>",
             "advancement": {
                 "lskxIeib6rIreZ1h": {
                     "hint": "<p>Średni (około 4-7 stóp wzrostu) lub Mały (około 3-4 stóp wzrostu)</p>"
@@ -852,7 +852,7 @@
         "Elf": "Elf",
         "Gnome": "Gnom",
         "Goliath": "Goliat",
-        "Halfling": "Nizołek",
+        "Halfling": "Niziołek",
         "Human": "Człowiek",
         "Orc": "Ork",
         "Species": "Gatunki",
