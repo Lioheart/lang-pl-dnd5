@@ -20,4 +20,4 @@ Moduł oferuje również możliwość podglądu oryginalnego, angielskiego tytu�
 
 ## Kompatybilność
 * **System gry:** `dnd5e` v6.x
-* **Foundry VTT:** v14.371+
+* **Foundry VTT:** v14.367+
